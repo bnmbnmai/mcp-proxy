@@ -1094,6 +1094,8 @@ const PUBLIC_SOURCE_MARKERS = [
   "national grass fed",
   "ams_3802",
   "ams-3802",
+  "ams_3658",
+  "ams-3658",
 ];
 
 const PUBLIC_SERIES_PREFIXES = [
@@ -1111,6 +1113,7 @@ const PUBLIC_SERIES_PREFIXES = [
   "sheep.ams_",
   "inputs.ams_",
   "fiber.ams_",
+  "livestock.ams_",
   "ibc.id.grain.",
   "ams.2914.",
 ];
@@ -4827,6 +4830,7 @@ const GROUP_LABELS: { id: string; name: string }[] = [
   { id: "pulses", name: "Pulses" },
   { id: "wool", name: "Wool" },
   { id: "inputs", name: "Inputs" },
+  { id: "livestock", name: "Federally inspected slaughter" },
 ];
 
 const SAMPLE_SERIES_IDS: readonly string[] = TICKS_MANIFEST_SAMPLE_IDS;
@@ -5000,12 +5004,12 @@ export function buildTicksManifest(resourceUrl = "https://ticks.bnm.farm/ticks")
     schema: {
       tickFields: {
         id: "string — deterministic series id",
-        group: "hay | cattle | sheep | produce | grain | dairy | hogs | pulses | wool | inputs",
+        group: "hay | cattle | sheep | produce | grain | dairy | hogs | pulses | wool | inputs | livestock",
         commodity: "string",
         label: "string",
         market: "string — geography / barn / shipping point",
         classGrade: "string",
-        unit: "$/ton | $/cwt | $/pair | $/50 lb | $/25 lb | $/bu | $/lb | $/pkg | $/head | $/gal",
+        unit: "$/ton | $/cwt | $/pair | $/50 lb | $/25 lb | $/bu | $/lb | $/pkg | $/head | $/gal | head | % | lb | million lb | thousand head",
         price: "number | null — official print only",
         lo: "number | optional",
         hi: "number | optional",

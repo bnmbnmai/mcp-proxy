@@ -18,10 +18,11 @@ export const TICKS_PUBLIC_CACHE_SOURCE = "USDA farm market prices cache";
  * Sheep/goat auction and direct prints are sheep.ams_1772 / sheep.ams_2907
  * on this same bag. Manitoba Agriculture weekly auction-mart cattle (and the
  * sheep/goat rows in that same PDF) are C$/cwt rows on this same $0.05 table.
+ * Actual slaughter (AMS_3658) is livestock.ams_3658.* on this same table.
  * Not a new path. Name them in free copy. Do not rename product.id.
  */
 export const TICKS_COMMODITY_SET =
-  "hay, cattle, sheep, grain, dairy, hogs, produce, eggs, cold storage, poultry, cotton, grocery retail, grass-fed DTC, production cost, ag energy, by-products, Missouri stocker";
+  "hay, cattle, sheep, grain, dairy, hogs, produce, eggs, cold storage, poultry, cotton, grocery retail, grass-fed DTC, production cost, ag energy, by-products, Missouri stocker, actual slaughter";
 
 /**
  * mo.gov Data Policy text required on any app that uses State of Missouri data.
