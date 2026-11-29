@@ -92,6 +92,11 @@ export const EXTRACTED_BODY_SKUS = [
   "pma-ssed",
   "cber-reviews",
   "niosh-fffipp",
+  "dhs-oig-reports",
+  "dot-oig-reports",
+  "doj-oig-reports",
+  "treasury-oig-reports",
+  "ntsb-orders",
 ] as const;
 
 export type ExtractedBodySku = (typeof EXTRACTED_BODY_SKUS)[number];
@@ -207,6 +212,11 @@ export const MSHA_FATALS_TYPE = "msha-fatals";
 export const PMA_SSED_TYPE = "pma-ssed";
 export const CBER_REVIEWS_TYPE = "cber-reviews";
 export const NIOSH_FFFIPP_TYPE = "niosh-fffipp";
+export const DHS_OIG_REPORTS_TYPE = "dhs-oig-reports";
+export const DOT_OIG_REPORTS_TYPE = "dot-oig-reports";
+export const DOJ_OIG_REPORTS_TYPE = "doj-oig-reports";
+export const TREASURY_OIG_REPORTS_TYPE = "treasury-oig-reports";
+export const NTSB_ORDERS_TYPE = "ntsb-orders";
 export const CFPB_ORDER_TYPE = "cfpb-order";
 export const OFAC_ORDER_TYPE = "ofac-order";
 export const FRB_ORDER_TYPE = "frb-order";
@@ -295,6 +305,12 @@ export const PMA_SSED_SOURCE = "https://www.accessdata.fda.gov/scripts/cdrh/cfdo
 export const CBER_REVIEWS_SOURCE =
   "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals";
 export const NIOSH_FFFIPP_SOURCE = "https://www.cdc.gov/niosh/firefighters/fffipp/";
+export const DHS_OIG_REPORTS_SOURCE = "https://www.oig.dhs.gov/reports/audits-inspections-and-evaluations";
+export const DOT_OIG_REPORTS_SOURCE = "https://www.oig.dot.gov/audits";
+export const DOJ_OIG_REPORTS_SOURCE = "https://oig.justice.gov/reports";
+export const TREASURY_OIG_REPORTS_SOURCE = "https://oig.treasury.gov/reports/audit-and-evaluation/";
+export const NTSB_ORDERS_SOURCE =
+  "https://www.ntsb.gov/legal/alj/_api/web/lists/getbyTitle('OnO%20Documents')/items";
 export const CFPB_ORDER_SOURCE = "https://www.consumerfinance.gov/enforcement/actions/";
 export const OFAC_ORDER_SOURCE = "https://ofac.treasury.gov/civil-penalties-and-enforcement-information";
 export const FRB_ORDER_SOURCE = "https://www.federalreserve.gov/supervisionreg/enforcementactions.htm";
@@ -1334,6 +1350,41 @@ export function paidNioshFffippBody<T extends CardPayload>(
   opts?: PaidBodyOpts,
 ): T & PaidBodyWindowEnvelope {
   return paidCardBody(payload, NIOSH_FFFIPP_TYPE, NIOSH_FFFIPP_SOURCE, opts);
+}
+
+export function paidDhsOigReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, DHS_OIG_REPORTS_TYPE, DHS_OIG_REPORTS_SOURCE, opts);
+}
+
+export function paidDotOigReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, DOT_OIG_REPORTS_TYPE, DOT_OIG_REPORTS_SOURCE, opts);
+}
+
+export function paidDojOigReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, DOJ_OIG_REPORTS_TYPE, DOJ_OIG_REPORTS_SOURCE, opts);
+}
+
+export function paidTreasuryOigReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, TREASURY_OIG_REPORTS_TYPE, TREASURY_OIG_REPORTS_SOURCE, opts);
+}
+
+export function paidNtsbOrdersBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, NTSB_ORDERS_TYPE, NTSB_ORDERS_SOURCE, opts);
 }
 
 export function paidIcoMpnBody<T extends CardPayload>(payload: T, opts?: PaidBodyOpts): T & PaidBodyWindowEnvelope {

@@ -25,6 +25,8 @@ export function parseIndex(body: string): Listing[] {
         if (!dMatch) continue;
         const date = isoDate(dMatch[1]);
         if (!date) continue;
+        // Skip rule: only /reports/<slug>. The Semiannual Report to Congress on this
+        // index (/semiannual-report-congress-...) is not a DOJ OIG report card.
         const aMatch = block.match(/<a href="(\/reports\/[a-z0-9-]+)"[^>]*>([\s\S]*?)<\/a>/);
         if (!aMatch) continue;
         const slug = aMatch[1].replace(/^\/reports\//, "");
