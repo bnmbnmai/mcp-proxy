@@ -408,6 +408,27 @@ import {
   PANTHER_EAGLE_PAGE,
 } from "./msha-fatals.js";
 import {
+  BODY_NEEDLE_P250015B,
+  PMA_SSED_AMOUNT_ATOMIC,
+  PMA_SSED_MANIFEST_PATH,
+  PMA_SSED_PATH,
+  collectPmaSsed,
+} from "./pma-ssed.js";
+import {
+  BODY_NEEDLE_WASKYRA,
+  CBER_REVIEWS_AMOUNT_ATOMIC,
+  CBER_REVIEWS_MANIFEST_PATH,
+  CBER_REVIEWS_PATH,
+  collectCberReviews,
+} from "./cber-reviews.js";
+import {
+  BODY_NEEDLE_F2024_04,
+  NIOSH_FFFIPP_AMOUNT_ATOMIC,
+  NIOSH_FFFIPP_MANIFEST_PATH,
+  NIOSH_FFFIPP_PATH,
+  collectNioshFffipp,
+} from "./niosh-fffipp.js";
+import {
   FORM_483_AMOUNT_ATOMIC,
   FORM_483_MANIFEST_PATH,
   FORM_483_PATH,
@@ -1146,6 +1167,9 @@ async function main(): Promise<void> {
     assert.ok(spec.paths["/mspb-decisions"]?.get?.["x-payment-info"]);
     assert.ok(spec.paths["/ferc-issuances"]?.get?.["x-payment-info"]);
     assert.ok(spec.paths["/cftc-reparations"]?.get?.["x-payment-info"]);
+    assert.ok(spec.paths["/pma-ssed"]?.get?.["x-payment-info"]);
+    assert.ok(spec.paths["/cber-reviews"]?.get?.["x-payment-info"]);
+    assert.ok(spec.paths["/niosh-fffipp"]?.get?.["x-payment-info"]);
     assert.equal(
       Object.keys(spec.paths).filter((p) => spec.paths[p].get?.["x-payment-info"]).length,
       PUBLIC_BAZAAR_SKUS.length,
@@ -1399,6 +1423,9 @@ async function main(): Promise<void> {
       MSPB_DECISIONS_PATH,
       FERC_ISSUANCES_PATH,
       CFTC_REPARATIONS_PATH,
+      PMA_SSED_PATH,
+      CBER_REVIEWS_PATH,
+      NIOSH_FFFIPP_PATH,
     ]);
     assert.equal(shop.products.find((p) => p.path === TICKS_PATH)?.priceUsdc, "0.05");
     assert.ok(!shop.products.some((p) => p.path === FORM_483_PATH));
@@ -10712,6 +10739,106 @@ async function main(): Promise<void> {
     },
   );
 
+  const officialDir = dirname(fileURLToPath(import.meta.url));
+  const pmaDir = mkdtempSync(join(tmpdir(), "pma-ssed-door-"));
+  const cberDir = mkdtempSync(join(tmpdir(), "cber-reviews-door-"));
+  const nioshDir = mkdtempSync(join(tmpdir(), "niosh-fffipp-door-"));
+  const prevPma = process.env.PMA_SSED_DIR;
+  const prevCber = process.env.CBER_REVIEWS_DIR;
+  const prevNiosh = process.env.NIOSH_FFFIPP_DIR;
+  process.env.PMA_SSED_DIR = pmaDir;
+  process.env.CBER_REVIEWS_DIR = cberDir;
+  process.env.NIOSH_FFFIPP_DIR = nioshDir;
+  await collectPmaSsed({ htmlDir: join(officialDir, "../src/fixtures/pma-ssed"), limit: 12 });
+  await collectCberReviews({ htmlDir: join(officialDir, "../src/fixtures/cber-reviews"), limit: 8 });
+  await collectNioshFffipp({ htmlDir: join(officialDir, "../src/fixtures/niosh-fffipp"), limit: 8 });
+  if (prevPma === undefined) delete process.env.PMA_SSED_DIR;
+  else process.env.PMA_SSED_DIR = prevPma;
+  if (prevCber === undefined) delete process.env.CBER_REVIEWS_DIR;
+  else process.env.CBER_REVIEWS_DIR = prevCber;
+  if (prevNiosh === undefined) delete process.env.NIOSH_FFFIPP_DIR;
+  else process.env.NIOSH_FFFIPP_DIR = prevNiosh;
+
+  await withServer(
+    {
+      PMA_SSED_DIR: pmaDir,
+      CBER_REVIEWS_DIR: cberDir,
+      NIOSH_FFFIPP_DIR: nioshDir,
+      X402_SKIP_SETTLE: "1",
+      FORM_483_DIR: join(tmpdir(), "form-483-absent-official-doors-"),
+    },
+    async (base) => {
+      const doors = [
+        {
+          path: PMA_SSED_PATH,
+          manifest: PMA_SSED_MANIFEST_PATH,
+          amount: PMA_SSED_AMOUNT_ATOMIC,
+          id: "P250015B",
+          needle: BODY_NEEDLE_P250015B,
+          qHit: "PerQseal",
+          qMiss: "cdrh_docs",
+        },
+        {
+          path: CBER_REVIEWS_PATH,
+          manifest: CBER_REVIEWS_MANIFEST_PATH,
+          amount: CBER_REVIEWS_AMOUNT_ATOMIC,
+          id: "waskyra",
+          needle: BODY_NEEDLE_WASKYRA,
+          qHit: "WASKYRA",
+          qMiss: "190281",
+        },
+        {
+          path: NIOSH_FFFIPP_PATH,
+          manifest: NIOSH_FFFIPP_MANIFEST_PATH,
+          amount: NIOSH_FFFIPP_AMOUNT_ATOMIC,
+          id: "F2024-04",
+          needle: BODY_NEEDLE_F2024_04,
+          qHit: "Kansas",
+          qMiss: "face202404",
+        },
+      ];
+      const wk = (await (await fetch(`${base}${WELL_KNOWN_PATH}`)).json()) as { resources: string[] };
+      const llms = await (await fetch(`${base}${LLMS_PATH}`)).text();
+      const spec = (await (await fetch(`${base}${OPENAPI_PATH}`)).json()) as { paths: Record<string, unknown> };
+      for (const door of doors) {
+        const unpaid = await fetch(`${base}${door.path}`);
+        assert.equal(unpaid.status, 402, `unpaid GET ${door.path} must be 402`);
+        const body402 = (await unpaid.json()) as { accepts: { maxAmountRequired?: string }[] };
+        assert.equal(body402.accepts[0]?.maxAmountRequired, door.amount, `${door.path} page is $0.05`);
+        assert.ok(!JSON.stringify(body402).includes(door.needle), `${door.path} 402 does not leak the body needle`);
+        const unpaidId = await fetch(`${base}${door.path}?id=${door.id}`);
+        assert.equal(unpaidId.status, 402, `unpaid GET ${door.path}?id= must be 402`);
+        const id402 = (await unpaidId.json()) as { accepts: { maxAmountRequired?: string }[] };
+        assert.equal(id402.accepts[0]?.maxAmountRequired, SINGLE_DOC_AMOUNT_ATOMIC, `${door.path} id is $0.02`);
+        const manifest = await fetch(`${base}${door.manifest}`);
+        assert.equal(manifest.status, 200, `${door.manifest} is free`);
+        const man = (await manifest.json()) as { cards?: { body?: string; sourceUrl?: string; paidUrl?: string }[] };
+        const manJson = JSON.stringify(man);
+        assert.ok(!manJson.includes(door.needle));
+        assert.ok(man.cards?.every((card) => !("body" in card) && !("sourceUrl" in card) && card.paidUrl));
+        const hit = await fetch(`${base}${door.manifest}?q=${encodeURIComponent(door.qHit)}`);
+        const hitBody = (await hit.json()) as { matchCount?: number };
+        assert.ok(Number(hitBody.matchCount) >= 1, `${door.path} free ?q= hits a catalog field`);
+        const miss = await fetch(`${base}${door.manifest}?q=${encodeURIComponent(door.qMiss)}`);
+        const missBody = (await miss.json()) as { matchCount?: number };
+        assert.equal(missBody.matchCount, 0, `${door.path} free ?q= misses the source URL`);
+        const bodyMiss = await fetch(`${base}${door.manifest}?q=${encodeURIComponent(door.needle)}`);
+        const bodyMissBody = (await bodyMiss.json()) as { matchCount?: number };
+        assert.equal(bodyMissBody.matchCount, 0, `${door.path} free ?q= misses body text`);
+        assert.ok(wk.resources.some((r) => r.includes(door.path)));
+        assert.ok(llms.includes(`GET ${door.path}`));
+        assert.ok(spec.paths[door.path]);
+        assert.ok(spec.paths[door.manifest]);
+        const paid = await fetch(`${base}${door.path}?id=${door.id}`, { headers: { "X-PAYMENT": "test" } });
+        assert.equal(paid.status, 200);
+        const paidBody = (await paid.json()) as { cards: { id: string; body: string }[] };
+        assert.equal(paidBody.cards.length, 1);
+        assert.equal(paidBody.cards[0]?.id, door.id);
+        assert.ok(paidBody.cards[0]?.body.includes(door.needle));
+      }
+    },
+  );
+
   const mshaDir = mkdtempSync(join(tmpdir(), "msha-fatals-"));
   const mshaPad = Array.from({ length: 40 }, (_, i) => `Official MSHA final report paragraph ${i + 1}.`).join(" ");
   const mshaCard = (
@@ -11696,7 +11823,7 @@ async function main(): Promise<void> {
   process.env.FORM_483_DIR = join(tmpdir(), "form-483-absent-final-");
   process.env.GMP_DIR = join(tmpdir(), "gmp-absent-final-");
   process.env.GMP_MD_DIR = join(tmpdir(), "gmp-md-absent-final-");
-  assert.deepEqual(PUBLIC_BAZAAR_SKUS, ["ticks", "import-alerts", "mariners", "mariners-d11", "mariners-d7", "mariners-d8", "mariners-d1", "mariners-d5", "mariners-d9", "mariners-d14", "mariners-d17", "warning-letters", "untitled-letters", "awa", "swisspar", "pcac", "ftc-wl", "cfpb-orders", "occ-cd", "fdic-orders", "frb-orders", "ncua-orders", "fincen-orders", "ferc-orders", "ofac-orders", "bis-orders", "cftc-orders", "fifra-orders", "denovo-orders", "ttb-oic", "air-letters", "superfund-rods", "ico-mpn", "cma-ca98", "ema-referrals", "cder-reviews", "npdes-permits", "ofsted-inspections", "ofwat-enforcement", "ofgem-enforcement", "gain", "orr-enforcement", "phmsa-orders", "aaib-reports", "csb-reports", "hhs-oig-reports", "eis-reports", "fsis-humane", "epa-cafo", "fmshrc-orders", "msha-fatals", "bsee-reports", "oshrc-orders", "epa-alj", "epa-eab", "faa-civil-penalty", "stb-decisions", "oalj-decisions", "fmc-orders", "ftc-orders", "nlrb-decisions", "flra-decisions", "ecab-decisions", "fcc-eb-orders", "nmb-determinations", "eeoc-appellate", "ttab-decisions", "ibla-decisions", "ccb-determinations", "uscg-alj-decisions", "cbca-decisions", "mspb-decisions", "ferc-issuances", "cftc-reparations"]);
+  assert.deepEqual(PUBLIC_BAZAAR_SKUS, ["ticks", "import-alerts", "mariners", "mariners-d11", "mariners-d7", "mariners-d8", "mariners-d1", "mariners-d5", "mariners-d9", "mariners-d14", "mariners-d17", "warning-letters", "untitled-letters", "awa", "swisspar", "pcac", "ftc-wl", "cfpb-orders", "occ-cd", "fdic-orders", "frb-orders", "ncua-orders", "fincen-orders", "ferc-orders", "ofac-orders", "bis-orders", "cftc-orders", "fifra-orders", "denovo-orders", "ttb-oic", "air-letters", "superfund-rods", "ico-mpn", "cma-ca98", "ema-referrals", "cder-reviews", "npdes-permits", "ofsted-inspections", "ofwat-enforcement", "ofgem-enforcement", "gain", "orr-enforcement", "phmsa-orders", "aaib-reports", "csb-reports", "hhs-oig-reports", "eis-reports", "fsis-humane", "epa-cafo", "fmshrc-orders", "msha-fatals", "bsee-reports", "oshrc-orders", "epa-alj", "epa-eab", "faa-civil-penalty", "stb-decisions", "oalj-decisions", "fmc-orders", "ftc-orders", "nlrb-decisions", "flra-decisions", "ecab-decisions", "fcc-eb-orders", "nmb-determinations", "eeoc-appellate", "ttab-decisions", "ibla-decisions", "ccb-determinations", "uscg-alj-decisions", "cbca-decisions", "mspb-decisions", "ferc-issuances", "cftc-reparations", "pma-ssed", "cber-reviews", "niosh-fffipp"]);
   assert.equal(isPublicBazaarSku("warning-letters"), true);
   assert.equal(isPublicBazaarSku("untitled-letters"), true);
   assert.equal(isPublicBazaarSku("awa"), true);
@@ -11760,6 +11887,9 @@ async function main(): Promise<void> {
   assert.equal(isPublicBazaarSku("mspb-decisions"), true);
   assert.equal(isPublicBazaarSku("ferc-issuances"), true);
   assert.equal(isPublicBazaarSku("cftc-reparations"), true);
+  assert.equal(isPublicBazaarSku("pma-ssed"), true);
+  assert.equal(isPublicBazaarSku("cber-reviews"), true);
+  assert.equal(isPublicBazaarSku("niosh-fffipp"), true);
   assert.equal(isPublicBazaarSku("form-483"), false, "do not persist /form-483 to Bazaar without a cached body");
   assert.equal(isPublicBazaarSku("gmp"), false, "do not persist /gmp to Bazaar without a cached observation body");
   assert.equal(isPublicBazaarSku("gmp-md"), false, "do not persist /gmp-md to Bazaar without a cached observation body");
