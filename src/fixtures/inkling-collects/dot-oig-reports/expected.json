@@ -1,0 +1,805 @@
+{
+ "count": 100,
+ "rows": [
+  {
+   "id": "dot-oig-47444",
+   "reportNumber": null,
+   "date": "2026-11-27",
+   "title": "Summary Report on Significant Single Audit Findings Impacting DOT Programs for the 3-Month Period Ending September 30, 2026",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47444",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47443",
+   "reportNumber": null,
+   "date": "2026-11-25",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Assessment of DOT’s Information Security Program and Practices",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47443",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47429",
+   "reportNumber": null,
+   "date": "2026-11-20",
+   "title": "Audit Initiated of FAA’s Oversight of Aircraft Manufacturers and Suppliers",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47429",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47421",
+   "reportNumber": null,
+   "date": "2026-11-18",
+   "title": "Audit Initiated of DOT’s Fiscal Year 2026 Implementation of the Payment Integrity Information Act of 2019",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47421",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47422",
+   "reportNumber": null,
+   "date": "2026-11-17",
+   "title": "FAA’s Newark Area Airspace Relocation Plan Lacked Key Elements Amid Ongoing Staffing and Operational Challenges",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47422",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47419",
+   "reportNumber": null,
+   "date": "2026-11-16",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Surface Transportation Board’s Audited Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47419",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47420",
+   "reportNumber": null,
+   "date": "2026-11-16",
+   "title": "Quality Control Review of the Independent Auditors’ Report on the Department of Transportation’s Audited Consolidated Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47420",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47415",
+   "reportNumber": null,
+   "date": "2026-11-13",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Great Lakes St. Lawrence Seaway Development Corporation’s Audited Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47415",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47416",
+   "reportNumber": null,
+   "date": "2026-11-13",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the National Transportation Safety Board’s Audited Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47416",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47417",
+   "reportNumber": null,
+   "date": "2026-11-13",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Federal Aviation Administration’s Audited Consolidated Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47417",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47408",
+   "reportNumber": null,
+   "date": "2026-11-03",
+   "title": "Audit Initiated of FAA’s Safety Oversight of Helicopter Air Tour Operations",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47408",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47404",
+   "reportNumber": null,
+   "date": "2026-10-28",
+   "title": "Audit Initiated of FHWA’s Processes for Repurposing Earmarked Funds",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47404",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47398",
+   "reportNumber": null,
+   "date": "2026-10-16",
+   "title": "Audit Initiated of FAA’s Air Traffic Skills Assessment",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47398",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47391",
+   "reportNumber": null,
+   "date": "2026-09-30",
+   "title": "DOT Complied With Geospatial Data Act Requirements for Covered Agencies But Gaps in Privacy and Confidentiality Remain",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47391",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47372",
+   "reportNumber": null,
+   "date": "2026-09-29",
+   "title": "FAA’s Processes and Procedures for Design Assurance Level Assignment for Ground-Based Navigation Aids Are Insufficient",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47372",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47373",
+   "reportNumber": null,
+   "date": "2026-09-29",
+   "title": "Quality Control Review on a Single Audit of the Capital District Transportation Authority, Albany, NY",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47373",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47369",
+   "reportNumber": null,
+   "date": "2026-09-28",
+   "title": "DOT and FAA Need To Strengthen Oversight of Their Purchase Card Programs To Address Internal Control Weaknesses",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47369",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47368",
+   "reportNumber": null,
+   "date": "2026-09-23",
+   "title": "DOT Did Not Consistently Implement Privacy and Data Protection Controls Across All Operating Administrations",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47368",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47357",
+   "reportNumber": null,
+   "date": "2026-09-18",
+   "title": "Audit Initiated of United States Merchant Marine Academy Honor System Implementation",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47357",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47356",
+   "reportNumber": null,
+   "date": "2026-09-16",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Surface Transportation Board’s Information Security Program and Practices",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47356",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47346",
+   "reportNumber": null,
+   "date": "2026-09-16",
+   "title": "FAA Completes Workforce Plans That Are Mandated by Law, but Some Safety-Critical Workforces and Key Information Are Not Included in the Plans",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47346",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47334",
+   "reportNumber": null,
+   "date": "2026-08-26",
+   "title": "Summary Report on Significant Single Audit Findings Impacting DOT Programs for the 3-Month Period Ending June 30, 2026",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47334",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47335",
+   "reportNumber": null,
+   "date": "2026-08-26",
+   "title": "Quality Control Review of the Independent Service Auditors’ Report on DOT’s Enterprise Services Center’s System Organization and Controls",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47335",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47332",
+   "reportNumber": null,
+   "date": "2026-08-20",
+   "title": "Announcement Memorandum to the Secretary Regarding DOT's FY 2027 Top Management Challenges",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47332",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47329",
+   "reportNumber": null,
+   "date": "2026-08-12",
+   "title": "Audit Initiated of FRA’s Oversight of Grant Performance Periods and Fund Activity",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47329",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47325",
+   "reportNumber": null,
+   "date": "2026-08-05",
+   "title": "DOT's Fiscal Year 2025 Payment Integrity Information Act Compliance Review",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47325",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47316",
+   "reportNumber": null,
+   "date": "2026-07-09",
+   "title": "Audit Initiated of FHWA’s Oversight of States’ Progress on Meeting Safety Performance Targets for the Highway Safety Improvement Program",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47316",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47306",
+   "reportNumber": null,
+   "date": "2026-07-01",
+   "title": "Audit Initiated of FAA Air Traffic Organization’s Safety Management System and Organizational Culture",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47306",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47303",
+   "reportNumber": null,
+   "date": "2026-06-24",
+   "title": "FAA’s Use of Flight Delay Data and Analyses To Monitor NAS Performance",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47303",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47304",
+   "reportNumber": null,
+   "date": "2026-06-24",
+   "title": "Despite Implementing the National Training Initiative and Increasing Supplemental Pay, FAA Still Faces Challenges Meeting Air Traffic Controller On-the-Job Training Goals",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47304",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47297",
+   "reportNumber": null,
+   "date": "2026-06-16",
+   "title": "OST Generally Complied With Fund Transfer and Reprogramming Requirements but Did Not Sufficiently Maintain Written Authorizations for Retention Incentives and Senior Executive Bonuses",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47297",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47292",
+   "reportNumber": null,
+   "date": "2026-06-10",
+   "title": "Audit Termination Notification: Audit of FMCSA’s Motor Carrier Safety Assistance Program Process for Validating Grantees’ Reimbursement Requests",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47292",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47281",
+   "reportNumber": null,
+   "date": "2026-05-26",
+   "title": "Quality Control Review on a Single Audit of the Greater Asheville Regional Airport Authority, Fletcher, NC",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47281",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47280",
+   "reportNumber": null,
+   "date": "2026-05-22",
+   "title": "Summary Report on Significant Single Audit Findings Impacting DOT Programs for the 3-Month Period Ending March 31, 2026",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47280",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47277",
+   "reportNumber": null,
+   "date": "2026-05-13",
+   "title": "Audit Initiated of FAA's Reports on National Drug Control Program Activities",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47277",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47278",
+   "reportNumber": null,
+   "date": "2026-05-13",
+   "title": "Audit Initiated of MARAD's Oversight of U.S. Marine Highway Program Expenditures",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47278",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47267",
+   "reportNumber": null,
+   "date": "2026-04-21",
+   "title": "FAA Followed Its Policy When Responding to Fume Events in Boeing 737 MAX 8 Aircraft, But Further Assessment Is Warranted",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47267",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47252",
+   "reportNumber": null,
+   "date": "2026-04-20",
+   "title": "FAA Did Not Adequately Monitor and Enforce IIJA-Funded Contracts’ Compliance With Buy American Requirements",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47252",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47248",
+   "reportNumber": null,
+   "date": "2026-04-14",
+   "title": "FRA Can Improve Its Oversight and Management of Accountable Personal Property",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47248",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47241",
+   "reportNumber": null,
+   "date": "2026-04-06",
+   "title": "Audit Initiated of the Surface Transportation Board’s Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47241",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47239",
+   "reportNumber": null,
+   "date": "2026-04-03",
+   "title": "Audit Initiated of the National Transportation Safety Board’s Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47239",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47238",
+   "reportNumber": null,
+   "date": "2026-04-01",
+   "title": "FAA Does Not Effectively Secure Its High-Impact Systems Supporting the National Airspace System",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47238",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47233",
+   "reportNumber": null,
+   "date": "2026-03-31",
+   "title": "Audit Initiated of GLS’s Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47233",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47232",
+   "reportNumber": null,
+   "date": "2026-03-27",
+   "title": "Audit Initiated of FTA’s Oversight of Public Transit Providers’ Compliance with DOT’s Americans with Disabilities Act Requirements",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47232",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47229",
+   "reportNumber": null,
+   "date": "2026-03-24",
+   "title": "FAA Took Action To Improve Monitoring and Increase Staffing Levels at Contract Towers, but Staffing Shortages Remain",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47229",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47225",
+   "reportNumber": null,
+   "date": "2026-03-19",
+   "title": "Audit Initiated of FAA’s Oversight of the Human Intervention Motivation Study (HIMS) Program",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47225",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47226",
+   "reportNumber": null,
+   "date": "2026-03-18",
+   "title": "Summary Report on Significant Single Audit Findings Impacting DOT Programs for the 3-Month Period Ending December 31, 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47226",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47185",
+   "reportNumber": null,
+   "date": "2026-03-11",
+   "title": "Audit Initiated of FHWA’s Oversight of Puerto Rico’s Federal Highway Formula Fund Expenditures",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47185",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47183",
+   "reportNumber": null,
+   "date": "2026-03-09",
+   "title": "Audit Initiated of DOT’s Information Security Program and Practices for Fiscal Year 2026",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47183",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47156",
+   "reportNumber": null,
+   "date": "2026-03-02",
+   "title": "MARAD’s Policies and Procedures Are Not Sufficient To Assess Risk and Effectively Oversee IIJA-Funded Port Infrastructure Development Program Grants",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47156",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47155",
+   "reportNumber": null,
+   "date": "2026-02-25",
+   "title": "Quality Control Review of the Management Letter for the Department of Transportation’s Audited Consolidated Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47155",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47153",
+   "reportNumber": null,
+   "date": "2026-02-25",
+   "title": "Quality Control Review of the Management Letter for the Federal Aviation Administration’s Audited Consolidated Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47153",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47154",
+   "reportNumber": null,
+   "date": "2026-02-25",
+   "title": "Quality Control Review of the Management Letter for the Surface Transportation Board’s Audited Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47154",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47152",
+   "reportNumber": null,
+   "date": "2026-02-24",
+   "title": "Quality Control Review of the Management Letter for the National Transportation Safety Board’s Audited Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47152",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47148",
+   "reportNumber": null,
+   "date": "2026-02-23",
+   "title": "Quality Control Review of the Management Letter for the Great Lakes St. Lawrence Seaway Development Corporation’s Audited Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47148",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47141",
+   "reportNumber": null,
+   "date": "2026-02-18",
+   "title": "FAA’s Oversight of United Airlines’ Maintenance Practices Is Hindered by Inadequate Inspection Resources, Ineffective Workforce Planning, and Impediments to Accessing Air Carrier Data",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47141",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47128",
+   "reportNumber": null,
+   "date": "2026-02-18",
+   "title": "Audit Initiated of Department of Transportation Travel Card Program",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47128",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47126",
+   "reportNumber": null,
+   "date": "2026-02-17",
+   "title": "Audit Initiated of DOT's Fiscal Year 2026 Compliance With the Geospatial Data Act of 2018",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47126",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47125",
+   "reportNumber": null,
+   "date": "2026-02-13",
+   "title": "Audit Initiated of DOT’s Enterprise Services Center",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47125",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47123",
+   "reportNumber": null,
+   "date": "2026-02-13",
+   "title": "Audit Initiated of FAA’s Consolidated Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47123",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47124",
+   "reportNumber": null,
+   "date": "2026-02-13",
+   "title": "Audit Initiated of DOT’s Consolidated Financial Statements for Fiscal Years 2026 and 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47124",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47121",
+   "reportNumber": null,
+   "date": "2026-02-12",
+   "title": "Audit Initiated of DOT’s Fiscal Year 2025 Implementation of the Payment Integrity Information Act of 2019",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47121",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47120",
+   "reportNumber": null,
+   "date": "2026-02-12",
+   "title": "Audit Initiated of FAA’s Oversight of Repair Station Certification Procedures",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47120",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47122",
+   "reportNumber": null,
+   "date": "2026-02-11",
+   "title": "Summary Report on Significant Single Audit Findings Impacting DOT Programs for the 3-Month Period Ending September 30, 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47122",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47119",
+   "reportNumber": null,
+   "date": "2026-02-11",
+   "title": "Audit Initiated of FAA’s Oversight of Employee and Contractor PIV Cards at Critical Air Traffic Facilities",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47119",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47116",
+   "reportNumber": null,
+   "date": "2026-02-05",
+   "title": "Audit Initiated of Air Traffic Controller Training at the FAA Academy",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47116",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47112",
+   "reportNumber": null,
+   "date": "2026-01-30",
+   "title": "Audit Initiated of the Surface Transportation Board’s Information Security Program and Practices for Fiscal Year 2026",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47112",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47079",
+   "reportNumber": null,
+   "date": "2026-01-26",
+   "title": "Audit Initiated of FTA’s Oversight of Emergency Relief Program Recipients’ Compliance With Insurance Requirements",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47079",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47080",
+   "reportNumber": null,
+   "date": "2026-01-26",
+   "title": "Audit Initiated of FRA’s Oversight of IIJA’s Federal-State Partnership for Intercity Passenger Rail Grants",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47080",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47056",
+   "reportNumber": null,
+   "date": "2026-01-21",
+   "title": "Audit Initiated of FAA’s Oversight of the Infrastructure Investment and Jobs Act Airport Infrastructure Grant Program",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47056",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47067",
+   "reportNumber": null,
+   "date": "2026-01-21",
+   "title": "Noncompliant Contracting Practices Leave GLS Vulnerable to Inefficient and Cost-Ineffective Outcomes",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47067",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47049",
+   "reportNumber": null,
+   "date": "2026-01-16",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Federal Aviation Administration’s Audited Consolidated Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47049",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47050",
+   "reportNumber": null,
+   "date": "2026-01-16",
+   "title": "Quality Control Review of the Independent Auditors’ Report on the Department of Transportation’s Audited Consolidated Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47050",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47043",
+   "reportNumber": null,
+   "date": "2026-01-15",
+   "title": "Audit Initiated of FAA Technical Standard Orders",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47043",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47044",
+   "reportNumber": null,
+   "date": "2026-01-14",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the National Transportation Safety Board’s Audited Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47044",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47045",
+   "reportNumber": null,
+   "date": "2026-01-14",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Surface Transportation Board’s Audited Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47045",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47042",
+   "reportNumber": null,
+   "date": "2026-01-13",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Great Lakes St. Lawrence Seaway Development Corporation’s Audited Financial Statements for Fiscal Year 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47042",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47039",
+   "reportNumber": null,
+   "date": "2026-01-12",
+   "title": "Audit Termination Notification: Audit of FAA’s Cost Allocation and Revenue Estimation Model",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47039",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47024",
+   "reportNumber": null,
+   "date": "2025-12-18",
+   "title": "Audit Initiated of FHWA’s Oversight of Non-State DOT Recipients’ IIJA-funded Discretionary Grants",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47024",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47023",
+   "reportNumber": null,
+   "date": "2025-12-17",
+   "title": "Quality Control Review on a Single Audit of the Chesapeake Bay Bridge and Tunnel District, Cape Charles, VA",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47023",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47025",
+   "reportNumber": null,
+   "date": "2025-12-17",
+   "title": "FTA Did Not Verify Transit Asset Management Performance Target Progress Prior to Awarding Capital Investment Grants",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47025",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47026",
+   "reportNumber": null,
+   "date": "2025-12-17",
+   "title": "FHWA Can Improve Its Oversight of ATCMTD Reimbursements To Reduce Program Risk",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47026",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47022",
+   "reportNumber": null,
+   "date": "2025-12-15",
+   "title": "Audit Initiated of NHTSA’s Efforts to Address Behaviors and Attitudes Affecting Pedestrian Safety",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47022",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47020",
+   "reportNumber": null,
+   "date": "2025-12-10",
+   "title": "DOT Complied With Return to In-Person Work Requirements and Began Implementing Monitoring Procedures",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47020",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-47019",
+   "reportNumber": null,
+   "date": "2025-12-09",
+   "title": "DOT’s National Roadway Safety Strategy Targeted Factors Contributing to Fatalities, but DOT Can Improve How It Measures Success",
+   "pageUrl": "https://www.oig.dot.gov/library-item/47019",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46994",
+   "reportNumber": null,
+   "date": "2025-11-19",
+   "title": "FTA’s Oversight Is Insufficient To Verify Timely and Proper Spending of Hurricane Sandy Funds",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46994",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46976",
+   "reportNumber": null,
+   "date": "2025-09-30",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Assessment of DOT’s Information Security Program and Practices",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46976",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46977",
+   "reportNumber": null,
+   "date": "2025-09-30",
+   "title": "FAA Can Improve Its Guidance and Documentation Practices to More Effectively Administer the International Aviation Safety Assessment Program",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46977",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46975",
+   "reportNumber": null,
+   "date": "2025-09-29",
+   "title": "Quality Control Review on a Single Audit of the Chesapeake Bay Bridge and Tunnel District, Cape Charles, VA",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46975",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46958",
+   "reportNumber": null,
+   "date": "2025-09-24",
+   "title": "MARAD Has Made Progress on Most of the 24 NAPA Recommendations Subject to OIG Review but Faces Challenges in Fully Addressing Them",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46958",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46950",
+   "reportNumber": null,
+   "date": "2025-09-22",
+   "title": "FHWA Generally Follows Its Existing Processes To Oversee COVID-19 Relief Funding Compliance, Track Funds, and Monitor Projects",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46950",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46949",
+   "reportNumber": null,
+   "date": "2025-09-19",
+   "title": "Audit Initiated of FMCSA’s Oversight of State Commercial Driver's License Knowledge and Skills Testing Programs",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46949",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46948",
+   "reportNumber": null,
+   "date": "2025-09-17",
+   "title": "FAA’s Oversight of Infrastructure Investment and Jobs Act Funds is Hindered by Unclear Policies and Internal Control Challenges",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46948",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46946",
+   "reportNumber": null,
+   "date": "2025-09-17",
+   "title": "Audit Initiated of FRA and PHMSA’s Oversight of Rail Tank Car Facilities",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46946",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46947",
+   "reportNumber": null,
+   "date": "2025-09-17",
+   "title": "DOT Changed Its Processes To Address Rising Consumer Complaints but Can Enhance Its Procedures To Hold Airlines Accountable",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46947",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46925",
+   "reportNumber": null,
+   "date": "2025-09-03",
+   "title": "Quality Control Review of the Independent Auditor’s Report on the Surface Transportation Board’s Information Security Program and Practices",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46925",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46924",
+   "reportNumber": null,
+   "date": "2025-09-02",
+   "title": "DOT’s Working Capital Fund Is Not Fully Transparent Regarding Costs and Types of Services Provided to Customers",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46924",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46912",
+   "reportNumber": null,
+   "date": "2025-08-21",
+   "title": "Announcement Memorandum to the Secretary Regarding DOT's FY 2026 Top Management Challenges",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46912",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46919",
+   "reportNumber": null,
+   "date": "2025-08-21",
+   "title": "Summary Report on Significant Single Audit Findings Impacting DOT Programs for the 3-Month Period Ending June 30, 2025",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46919",
+   "pdfUrl": null
+  },
+  {
+   "id": "dot-oig-46911",
+   "reportNumber": null,
+   "date": "2025-08-20",
+   "title": "Quality Control Review of the Independent Service Auditors’ Report on DOT’s Enterprise Services Center’s System Organization and Controls",
+   "pageUrl": "https://www.oig.dot.gov/library-item/46911",
+   "pdfUrl": null
+  }
+ ]
+}

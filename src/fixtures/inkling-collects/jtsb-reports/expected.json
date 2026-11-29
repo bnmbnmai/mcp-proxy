@@ -1,0 +1,4175 @@
+{
+ "count": 417,
+ "rows": [
+  {
+   "id": "aa2026-5-3",
+   "reportNumber": "AA2026-5-3",
+   "kind": "accident",
+   "registration": "JA9617",
+   "date": "2026-06-25",
+   "title": "Bell 212 (Rotorcraft) JA9617 Hinoemata Village, Minamiaizu County, Fukushima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9617.pdf"
+  },
+  {
+   "id": "ai2025-8-2",
+   "reportNumber": "AI2025-8-2",
+   "kind": "serious incident",
+   "registration": "JA6686",
+   "date": "2025-10-30",
+   "title": "Aerospatiale AS332L1 (Rotorcraft) JA6686 Hamamatsu City, Shizuoka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6686(3).pdf"
+  },
+  {
+   "id": "aa2026-4-1",
+   "reportNumber": "AA2026-4-1",
+   "kind": "accident",
+   "registration": "JA2316",
+   "date": "2026-05-28",
+   "title": "Glaser-Dirks DG-400 (Motor Glider, Single-Seater) JA2316 Kitami Agricultural Airfield (Skyport Kitami), Kitami City, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2316.pdf"
+  },
+  {
+   "id": "ai2026-1-1",
+   "reportNumber": "AI2026-1-1",
+   "kind": "serious incident",
+   "registration": "JA4128",
+   "date": "2026-02-19",
+   "title": "PIPER PA-28RT-201T JA4128 Oshima Airport, Tokyo Metropolis",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4128.pdf"
+  },
+  {
+   "id": "aa2025-9-3",
+   "reportNumber": "AA2025-9-3",
+   "kind": "accident",
+   "registration": "JA332T",
+   "date": "2025-10-30",
+   "title": "Eurocopter AS332L1 (Rotorcraft) JA332T Kawasaki Town, Shibata County, Miyagi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA332T(2).pdf"
+  },
+  {
+   "id": "aa2025-8-1",
+   "reportNumber": "AA2025-8-1",
+   "kind": "accident",
+   "registration": "JA4098",
+   "date": "2025-10-02",
+   "title": "Cessna 172P JA4098 Semine Operation Site, Kurihara City, Miyagi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4098.pdf"
+  },
+  {
+   "id": "aa2026-2-1",
+   "reportNumber": "AA2026-2-1",
+   "kind": "accident",
+   "registration": "JA21YP",
+   "date": "2026-02-19",
+   "title": "Alexander Schleicher ASK21 (Glider, Two-Seater) JA21YP Near Naganoshi Glider Site, Nagano City, Nagano Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA21YP.pdf"
+  },
+  {
+   "id": "ai2025-7-3",
+   "reportNumber": "AI2025-7-3",
+   "kind": "serious incident",
+   "registration": "JA6412",
+   "date": "2025-08-28",
+   "title": "Bell 412EP (Rotorcraft) JA6412 Joetsu City, Niigata Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6412.pdf"
+  },
+  {
+   "id": "aa2026-5-1",
+   "reportNumber": "AA2026-5-1",
+   "kind": "accident",
+   "registration": "JA974A",
+   "date": "2026-06-25",
+   "title": "Agusta AW139 (Rotorcraft) JA974A At Hateruma Airport Runway, Taketomi Town, Yaeyama County, Okinawa Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA974A.pdf"
+  },
+  {
+   "id": "aa2025-6-2",
+   "reportNumber": "AA2025-6-2",
+   "kind": "accident",
+   "registration": "N404KZ",
+   "date": "2025-07-31",
+   "title": "Boeing 747-400F N404KZ Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N404KZ.pdf"
+  },
+  {
+   "id": "ai2025-8-1",
+   "reportNumber": "AI2025-8-1",
+   "kind": "serious incident",
+   "registration": "JA824H",
+   "date": "2025-10-30",
+   "title": "Eurocopter EC135P2+(Rotorcraft) JA824H On the runway at Kobe Airport, Hyogo Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA824H.pdf"
+  },
+  {
+   "id": "ai2026-2-1",
+   "reportNumber": "AI2026-2-1",
+   "kind": "serious incident",
+   "registration": "JA01DC",
+   "date": "2026-04-23",
+   "title": "Cessna 172S JA01DC Ryugasaki Airfield, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01DC.pdf"
+  },
+  {
+   "id": "ai2025-9-1",
+   "reportNumber": "AI2025-9-1",
+   "kind": "serious incident",
+   "registration": "JA02KG",
+   "date": "2025-12-18",
+   "title": "Agusta A109E (Rotorcraft) JA02KG over Yachiyo Town, Yuki County, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA02KG.pdf"
+  },
+  {
+   "id": "aa2025-4-3",
+   "reportNumber": "AA2025-4-3",
+   "kind": "accident",
+   "registration": "JA858A",
+   "date": "2025-04-24",
+   "title": "Bombardier DHC-8-402 JA858A Tsushima Airport, Tsushima City, Nagasaki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA858A.pdf"
+  },
+  {
+   "id": "aa2025-1-2",
+   "reportNumber": "AA2025-1-2",
+   "kind": "accident",
+   "registration": "JA2469",
+   "date": "2025-02-20",
+   "title": "Alexander Schleicher ASK13 (Glider, Two-Seater) JA2469 at Kitami District Temporary Operation Site, Hokkaido Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2469.pdf"
+  },
+  {
+   "id": "ai2025-5-2",
+   "reportNumber": "AI2025-5-2",
+   "kind": "serious incident",
+   "registration": "JA4101",
+   "date": "2025-06-26",
+   "title": "Cessna 172P JA4101 Fukushima City Temporary Operation Site, Fukushima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4101.pdf"
+  },
+  {
+   "id": "aa2024-7-3",
+   "reportNumber": "AA2024-7-3",
+   "kind": "accident",
+   "registration": "JA3712",
+   "date": "2024-09-26",
+   "title": "Piper PA-28-151 JA3712 Yoron Airport, Kagoshima prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3712.pdf"
+  },
+  {
+   "id": "aa2025-7-3",
+   "reportNumber": "AA2025-7-3",
+   "kind": "accident",
+   "registration": "JA212H",
+   "date": "2025-08-28",
+   "title": "Textron Aviation G58 JA212H Kobe Airport, Hyogo Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA212H.pdf"
+  },
+  {
+   "id": "aa2025-4-2",
+   "reportNumber": "AA2025-4-2",
+   "kind": "accident",
+   "registration": "JA2189",
+   "date": "2025-04-24",
+   "title": "Alexander Schleicher ASK13 (Glider, Two-Seater) JA2189 Ubuyama Village, Kumamoto Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2189(2).pdf"
+  },
+  {
+   "id": "ai2025-7-2",
+   "reportNumber": "AI2025-7-2",
+   "kind": "serious incident",
+   "registration": "JA4022",
+   "date": "2025-08-28",
+   "title": "SOCATA TB21 JA4022 Fukui Airport, Sakai City, Fukui Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4022.pdf"
+  },
+  {
+   "id": "ai2025-6-2",
+   "reportNumber": "AI2025-6-2",
+   "kind": "serious incident",
+   "registration": "JA2416",
+   "date": "2025-07-31",
+   "title": "Grob G109B (Motor Glider, Two-Seater) JA2416 Fukushima City Temporary Operation Site, Fukushima City, Fukushima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2416.pdf"
+  },
+  {
+   "id": "aa2025-7-2",
+   "reportNumber": "AA2025-7-2",
+   "kind": "accident",
+   "registration": "JA6686",
+   "date": "2025-08-28",
+   "title": "Aerospatiale AS332L1 helicopter JA6686 Aoi Ward, Shizuoka City,Shizuoka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6686(2).pdf"
+  },
+  {
+   "id": "ai2026-3-1",
+   "reportNumber": "AI2026-3-1",
+   "kind": "serious incident",
+   "registration": "JA69AN",
+   "date": "2026-08-27",
+   "title": "Boeing 737-800 JA69AN At an Altitude of About 82 M, In the Vicinity of Miho Aerodrome, Tottori Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA69AN.pdf"
+  },
+  {
+   "id": "aa2026-3-3",
+   "reportNumber": "AA2026-3-3",
+   "kind": "accident",
+   "registration": "JA843J",
+   "date": "2026-03-26",
+   "title": "Boeing 787-8 JA843J about 150 km southeast of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA843J.pdf"
+  },
+  {
+   "id": "aa2025-2-3",
+   "reportNumber": "AA2025-2-3",
+   "kind": "accident",
+   "registration": "JA891A",
+   "date": "2025-02-20",
+   "title": "Boeing 787-9 JA891A east-southeast of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA891A.pdf"
+  },
+  {
+   "id": "ai2025-5-1",
+   "reportNumber": "AI2025-5-1",
+   "kind": "serious incident",
+   "registration": "JA03FD",
+   "date": "2025-06-26",
+   "title": "Agusta AW139 JA03FD Honda Airport, Saitama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA03FD.pdf"
+  },
+  {
+   "id": "aa2026-3-2",
+   "reportNumber": "AA2026-3-2",
+   "kind": "accident",
+   "registration": "JA899A",
+   "date": "2026-03-26",
+   "title": "Boeing 787-9 JA899A east-southeast of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA899A.pdf"
+  },
+  {
+   "id": "ai2025-6-1",
+   "reportNumber": "AI2025-6-1",
+   "kind": "serious incident",
+   "registration": "JA924H",
+   "date": "2025-07-31",
+   "title": "Honda Aircraft HA-420 JA924H Oita Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA924H.pdf"
+  },
+  {
+   "id": "aa2025-10-1",
+   "reportNumber": "AA2025-10-1",
+   "kind": "accident",
+   "registration": "JA01CG",
+   "date": "2025-11-20",
+   "title": "Robinson R44 JA01CG JPD Kyoto Operation Site in Kyoto City, Kyoto Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01CG.pdf"
+  },
+  {
+   "id": "aa2025-9-2",
+   "reportNumber": "AA2025-9-2",
+   "kind": "accident",
+   "registration": "JA36HK",
+   "date": "2025-10-30",
+   "title": "Diamond Aircraft HK36R Super Dimona (Motor Glider, Two-Seater) JA36HK Hanyu Glider Port, Hanyu City, Saitama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA36HK(2).pdf"
+  },
+  {
+   "id": "ai2025-1-2",
+   "reportNumber": "AI2025-1-2",
+   "kind": "serious incident",
+   "registration": "JA4083",
+   "date": "2025-01-30",
+   "title": "Christen Industries A-1 JA4083 Hida Airpark (Operation Site), Takayama City, Gifu Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4083-2.pdf"
+  },
+  {
+   "id": "aa2024-5-1",
+   "reportNumber": "AA2024-5-1",
+   "kind": "accident",
+   "registration": "JA6977",
+   "date": "2024-07-25",
+   "title": "Bell 412EP (Rotorcraft) JA6977 Daisen Town, Saihaku District, Tottori Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6977.pdf"
+  },
+  {
+   "id": "ai2025-4-1",
+   "reportNumber": "AI2025-4-1",
+   "kind": "serious incident",
+   "registration": "JA4059",
+   "date": "2025-04-24",
+   "title": "Cessna 172P JA4059 Bibai City Farm Road Airfield, Hokkaido Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4059.pdf"
+  },
+  {
+   "id": "aa2025-2-2",
+   "reportNumber": "AA2025-2-2",
+   "kind": "accident",
+   "registration": "JA51HA",
+   "date": "2025-02-20",
+   "title": "Hawker Beechcraft G58 JA51HA Oita Airport, Oita Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA51HA.pdf"
+  },
+  {
+   "id": "ai2024-3-2",
+   "reportNumber": "AI2024-3-2",
+   "kind": "serious incident",
+   "registration": "JA58GC",
+   "date": "2024-06-27",
+   "title": "Textron Aviation G58 JA58GC Yao Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA58GC.pdf"
+  },
+  {
+   "id": "ai2024-3-1",
+   "reportNumber": "AI2024-3-1",
+   "kind": "serious incident",
+   "registration": "B-5156",
+   "date": "2024-06-27",
+   "title": "Boeing 737-800 B-5156 Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B-5156.pdf"
+  },
+  {
+   "id": "ai2024-4-1",
+   "reportNumber": "AI2024-4-1",
+   "kind": "serious incident",
+   "registration": "JA10AZ",
+   "date": "2024-08-29",
+   "title": "Cessna 172R JA10AZ Near Kohnan Airfield, Okayama City",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA10AZ.pdf"
+  },
+  {
+   "id": "ai2025-3-1",
+   "reportNumber": "AI2025-3-1",
+   "kind": "serious incident",
+   "registration": "JA614J",
+   "date": "2025-03-27",
+   "title": "Boeing 767-300 JA614J south-southwest of New Chitose Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA614J.pdf"
+  },
+  {
+   "id": "ai2025-1-1",
+   "reportNumber": "AI2025-1-1",
+   "kind": "serious incident",
+   "registration": "JA6686",
+   "date": "2025-01-30",
+   "title": "Aerospatiale AS332L1 JA6686 in Shizuoka City, Shizuoka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6686.pdf"
+  },
+  {
+   "id": "ai2025-6-3",
+   "reportNumber": "AI2025-6-3",
+   "kind": "serious incident",
+   "registration": "JA01CG,JA10AZ",
+   "date": "2025-07-31",
+   "title": "Robinson R44,Cessna 172R JA01CG,JA10AZ Kohnan Aerodrome",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01CG_JA10AZ.pdf"
+  },
+  {
+   "id": "aa2024-8-1",
+   "reportNumber": "AA2024-8-1",
+   "kind": "accident",
+   "registration": "JA5309",
+   "date": "2024-10-31",
+   "title": "Cessna T303 JA5309 Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA5309.pdf"
+  },
+  {
+   "id": "aa2024-3-2",
+   "reportNumber": "AA2024-3-2",
+   "kind": "accident",
+   "registration": "JA9678",
+   "date": "2024-05-30",
+   "title": "Aerospatiale AS332L1 (Rotorcraft) JA9678 Nantan City, Kyoto Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9678(3).pdf"
+  },
+  {
+   "id": "ai2023-8-4",
+   "reportNumber": "AI2023-8-4",
+   "kind": "serious incident",
+   "registration": "JA6718",
+   "date": "2023-12-21",
+   "title": "Aerospatiale AS355F2 (Rotorcraft) JA6718 Chubu Centrair International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6718.pdf"
+  },
+  {
+   "id": "aa2025-2-1",
+   "reportNumber": "AA2025-2-1",
+   "kind": "accident",
+   "registration": "JA7875",
+   "date": "2025-02-20",
+   "title": "R22 Beta(Rotorcraft) JA7875 Toyama City, Toyama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7875.pdf"
+  },
+  {
+   "id": "aa2025-9-1",
+   "reportNumber": "AA2025-9-1",
+   "kind": "accident",
+   "registration": "JA395A",
+   "date": "2025-10-30",
+   "title": "Textron Aviation 172S JA395A Usa City, Oita Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA395A(2).pdf"
+  },
+  {
+   "id": "aa2025-6-1",
+   "reportNumber": "AA2025-6-1",
+   "kind": "accident",
+   "registration": "JA2502",
+   "date": "2025-07-31",
+   "title": "PZL-Bielsko SZD-55-1 JA2502 Naganohara Town, Agatsuma County, Gunma Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2502.pdf"
+  },
+  {
+   "id": "aa2025-5-2",
+   "reportNumber": "AA2025-5-2",
+   "kind": "accident",
+   "registration": "JA37NH",
+   "date": "2025-06-26",
+   "title": "Eurocopter EC 135 T2 JA37NH Okayama Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA37NH.pdf"
+  },
+  {
+   "id": "aa2024-7-2",
+   "reportNumber": "AA2024-7-2",
+   "kind": "accident",
+   "registration": "JA603A",
+   "date": "2024-09-26",
+   "title": "Boeing 767-300 JA603A Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA603A.pdf"
+  },
+  {
+   "id": "ai2024-1-1",
+   "reportNumber": "AI2024-1-1",
+   "kind": "serious incident",
+   "registration": "JA2524",
+   "date": "2024-01-25",
+   "title": "PZL-Bielsko Model SZD-51-1 Junior(Glider, Single-Seater) JA2524 Naganoshi glider site, Nagano City, Nagano Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2524.pdf"
+  },
+  {
+   "id": "aa2025-4-1",
+   "reportNumber": "AA2025-4-1",
+   "kind": "accident",
+   "registration": "JA14JJ",
+   "date": "2025-04-24",
+   "title": "Airbus A320-232 JA14JJ Chubu Centrair International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA14JJ.pdf"
+  },
+  {
+   "id": "aa2023-8-3",
+   "reportNumber": "AA2023-8-3",
+   "kind": "accident",
+   "registration": "JA307J",
+   "date": "2023-11-30",
+   "title": "Boeing 737-800 JA307J Over near the sea about 80 km east-northeast of Miyazaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA307J.pdf"
+  },
+  {
+   "id": "aa2023-5-4",
+   "reportNumber": "AA2023-5-4",
+   "kind": "accident",
+   "registration": "JA01TC",
+   "date": "2023-08-31",
+   "title": "Cirrus SR20 JA01TC On Runway at Amakusa Airfield, Kumamoto Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01TC.pdf"
+  },
+  {
+   "id": "ai2023-7-1",
+   "reportNumber": "AI2023-7-1",
+   "kind": "serious incident",
+   "registration": "JA4121",
+   "date": "2023-11-30",
+   "title": "Cessna 172P JA4121 Saga Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4121.pdf"
+  },
+  {
+   "id": "aa2023-5-3",
+   "reportNumber": "AA2023-5-3",
+   "kind": "accident",
+   "registration": "JA123R",
+   "date": "2023-08-31",
+   "title": "Cessna 172R JA123R At an altitude of about 150 ft (45 m) about 0.5 nm (900 m) west of Kohnan Aerodrome, Okayama City, Okayama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA123R.pdf"
+  },
+  {
+   "id": "aa2024-6-1",
+   "reportNumber": "AA2024-6-1",
+   "kind": "accident",
+   "registration": "JA6977",
+   "date": "2024-08-29",
+   "title": "Bell 412EP (ROTORCRAFT) JA6977 Miyakonojo City, Miyazaki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6977-2.pdf"
+  },
+  {
+   "id": "aa2023-2-2",
+   "reportNumber": "AA2023-2-2",
+   "kind": "accident",
+   "registration": "JA06JC",
+   "date": "2023-03-30",
+   "title": "ATR 72-212A JA06JC A runway at Kagoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA06JC.pdf"
+  },
+  {
+   "id": "aa2025-5-1",
+   "reportNumber": "AA2025-5-1",
+   "kind": "accident",
+   "registration": "JA2177",
+   "date": "2025-06-26",
+   "title": "Scheibe SF28A Tandem Falke JA2177 Takayama city, Gifu Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2177.pdf"
+  },
+  {
+   "id": "ai2024-2-1",
+   "reportNumber": "AI2024-2-1",
+   "kind": "serious incident",
+   "registration": "JA02AH",
+   "date": "2024-02-29",
+   "title": "Eurocopter AS 350 B3 JA02AH Ono City, Fukui Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA02AH.pdf"
+  },
+  {
+   "id": "ai2023-6-4",
+   "reportNumber": "AI2023-6-4",
+   "kind": "serious incident",
+   "registration": "JA80AP",
+   "date": "2023-10-26",
+   "title": "Cessna 172S JA80AP Yao Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA80AP.pdf"
+  },
+  {
+   "id": "ai2023-8-2",
+   "reportNumber": "AI2023-8-2",
+   "kind": "serious incident",
+   "registration": "JA6113 and JA871B",
+   "date": "2023-12-21",
+   "title": "Bell 206B(ROTORCRAFT) and Textron Aviation B300C JA6113 and JA871B Noto Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6113_JA871B.pdf"
+  },
+  {
+   "id": "aa2023-7-4",
+   "reportNumber": "AA2023-7-4",
+   "kind": "accident",
+   "registration": "JA07RK",
+   "date": "2023-10-26",
+   "title": "Boeing 737-800 JA07RK At around 11,300 m (FL 370) about 56 km Southeast of Miho Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA07RK.pdf"
+  },
+  {
+   "id": "aa2023-5-2",
+   "reportNumber": "AA2023-5-2",
+   "kind": "accident",
+   "registration": "JA3969",
+   "date": "2023-08-31",
+   "title": "Cessna 172P JA3969 Yao Airport, Osaka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3969.pdf"
+  },
+  {
+   "id": "aa2026-4-2",
+   "reportNumber": "AA2026-4-2",
+   "kind": "accident",
+   "registration": "JA9727",
+   "date": "2026-05-28",
+   "title": "Aerospatiale AS350B JA9727 insekikogen Town, Jinseki District, Hiroshima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9727.pdf"
+  },
+  {
+   "id": "aa2023-7-3",
+   "reportNumber": "AA2023-7-3",
+   "kind": "accident",
+   "registration": "JA807X",
+   "date": "2023-10-26",
+   "title": "Boeing 737-800 JA807X At around FL260 over about 120 km Southwest of Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA807X.pdf"
+  },
+  {
+   "id": "aa2023-7-2",
+   "reportNumber": "AA2023-7-2",
+   "kind": "accident",
+   "registration": "JA854A",
+   "date": "2023-10-26",
+   "title": "Bombardier DHC-8-402 JA854A At FL 170 Over Yoshinogawa City, Tokushima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA854A.pdf"
+  },
+  {
+   "id": "ai2024-4-3",
+   "reportNumber": "AI2024-4-3",
+   "kind": "serious incident",
+   "registration": "JA74MD/JA02KG",
+   "date": "2024-08-29",
+   "title": "Cirrus SR22/Agusta A109E JA74MD/JA02KG Kagoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA74MD_JA02KG.pdf"
+  },
+  {
+   "id": "ai2023-8-1",
+   "reportNumber": "AI2023-8-1",
+   "kind": "serious incident",
+   "registration": "JA10FJ",
+   "date": "2023-12-21",
+   "title": "EMBRAER ERJ170-200STD JA10FJ HYAKURI AIRFIELD",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA10FJ.pdf"
+  },
+  {
+   "id": "ai2023-2-1",
+   "reportNumber": "AI2023-2-1",
+   "kind": "serious incident",
+   "registration": "JA01KT",
+   "date": "2023-02-16",
+   "title": "Scheibe SF25C JA01KT Fukui Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01KT.pdf"
+  },
+  {
+   "id": "ai2023-6-3",
+   "reportNumber": "AI2023-6-3",
+   "kind": "serious incident",
+   "registration": "JA687A",
+   "date": "2023-09-28",
+   "title": "Eurocopter EC225LP JA687A At Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA687A.pdf"
+  },
+  {
+   "id": "ai2023-6-2",
+   "reportNumber": "AI2023-6-2",
+   "kind": "serious incident",
+   "registration": "JA07RJ",
+   "date": "2023-09-28",
+   "title": "Bombardier CL-600-2C10 JA07RJ At an altitude of approx. FL 360 over Oda City, Shimane Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA07RJ.pdf"
+  },
+  {
+   "id": "aa2023-2-3",
+   "reportNumber": "AA2023-2-3",
+   "kind": "accident",
+   "registration": "JA3803",
+   "date": "2023-03-30",
+   "title": "Fuji-FA-200-160 JA3803 Ariake Sea, About 10 Km West Of Miike Port, Omuta City, Fukuoka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3803.pdf"
+  },
+  {
+   "id": "aa2023-1-1",
+   "reportNumber": "AA2023-1-1",
+   "kind": "accident",
+   "registration": "JA10TE",
+   "date": "2023-02-16",
+   "title": "Agusta Model AW139 JA10TE Iwaizumi Town, Shimohei District, Iwate Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA10TE.pdf"
+  },
+  {
+   "id": "aa2023-7-1",
+   "reportNumber": "AA2023-7-1",
+   "kind": "accident",
+   "registration": "JA603J",
+   "date": "2023-10-26",
+   "title": "Boeing 767-300 JA603J At an altitude of approx. 8,500 m(FL280) Over Nakatsugawa City, Gifu Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA603J.pdf"
+  },
+  {
+   "id": "aa2023-1-2",
+   "reportNumber": "AA2023-1-2",
+   "kind": "accident",
+   "registration": "JA2151",
+   "date": "2023-02-16",
+   "title": "Alexander Schleicher ASK13 JA2151 Kisogawa Gliding Field",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2151.pdf"
+  },
+  {
+   "id": "aa2024-4-1",
+   "reportNumber": "AA2024-4-1",
+   "kind": "accident",
+   "registration": "JA4577",
+   "date": "2024-06-27",
+   "title": "Beechcraft A36 JA4577 Iejima Airport, Okinawa Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4577.pdf"
+  },
+  {
+   "id": "ai2023-5-1",
+   "reportNumber": "AI2023-5-1",
+   "kind": "serious incident",
+   "registration": "JA90MT/JA47UK",
+   "date": "2023-07-27",
+   "title": "Textron Aviation 172S Airbus Helicopters AS365N3 JA90MT/JA47UK Kumamoto Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA90MT_JA47UK.pdf"
+  },
+  {
+   "id": "ai2023-2-2",
+   "reportNumber": "AI2023-2-2",
+   "kind": "serious incident",
+   "registration": "JA007Z",
+   "date": "2023-02-16",
+   "title": "Socata TBM700 JA007Z Yao Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA007Z.pdf"
+  },
+  {
+   "id": "aa2023-4-1",
+   "reportNumber": "AA2023-4-1",
+   "kind": "accident",
+   "registration": "JA24MC",
+   "date": "2023-06-29",
+   "title": "Airbus A320-214 JA24MC At FL 280 over Kurashiki City, Okayama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA24MC.pdf"
+  },
+  {
+   "id": "ai2023-4-2",
+   "reportNumber": "AI2023-4-2",
+   "kind": "serious incident",
+   "registration": "JA4061/JA04JC",
+   "date": "2023-04-27",
+   "title": "Cessna 172P/ATR 42-500 JA4061/JA04JC Kagoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4061_JA04JC.pdf"
+  },
+  {
+   "id": "ai2025-7-1",
+   "reportNumber": "AI2025-7-1",
+   "kind": "serious incident",
+   "registration": "JA9584",
+   "date": "2025-08-28",
+   "title": "Bell 412 JA9584 About 1,150 ft over Kiryu City, Gunma Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9584.pdf"
+  },
+  {
+   "id": "ai2022-3-1",
+   "reportNumber": "AI2022-3-1",
+   "kind": "serious incident",
+   "registration": "JA4083",
+   "date": "2022-04-28",
+   "title": "Cristen Industries A-1 JA4083 Menuma Gliding Field, in Kumagaya City, Saitama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4083.pdf"
+  },
+  {
+   "id": "aa2023-2-1",
+   "reportNumber": "AA2023-2-1",
+   "kind": "accident",
+   "registration": "JA100K",
+   "date": "2023-03-30",
+   "title": "Alexander Schleicher ASK13 (Glider, Two-Seater) JA100K Shinshinotsu Gliding Field, Shinshinotsu-Mura, Ishikari-Gun, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA100K.pdf"
+  },
+  {
+   "id": "aa2026-3-1",
+   "reportNumber": "AA2026-3-1",
+   "kind": "accident",
+   "registration": "JA11AM",
+   "date": "2025-03-26",
+   "title": "Schempp-Hirth Arcus M JA11AM Biei Town, Hokkaido Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA11AM.pdf"
+  },
+  {
+   "id": "aa2022-2-1",
+   "reportNumber": "AA2022-2-1",
+   "kind": "accident",
+   "registration": "JA2189",
+   "date": "2022-06-30",
+   "title": "Alexander Schleicher ASK13 (Glider, Two-Seater) JA2189 Aso Temporary Airfield, Aso City, Kumamoto Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2189.pdf"
+  },
+  {
+   "id": "aa2025-1-1",
+   "reportNumber": "AA2025-1-1",
+   "kind": "accident",
+   "registration": "JA7975",
+   "date": "2025-01-30",
+   "title": "Robinson R22 Beta JA7975 Hadano City in Kanagawa Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7975.pdf"
+  },
+  {
+   "id": "ai2022-3-2",
+   "reportNumber": "AI2022-3-2",
+   "kind": "serious incident",
+   "registration": "JA76EL",
+   "date": "2022-04-28",
+   "title": "Robinson R44 II (Rotorcraft) JA76EL Nagasaki Airport, Nagasaki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA76EL.pdf"
+  },
+  {
+   "id": "aa2024-3-1",
+   "reportNumber": "AA2024-3-1",
+   "kind": "accident",
+   "registration": "JA6200",
+   "date": "2024-05-30",
+   "title": "Kaman K 1200 JA6200 Okuwa mura, Kiso gun, Nagano Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6200.pdf"
+  },
+  {
+   "id": "ai2022-8-1",
+   "reportNumber": "AI2022-8-1",
+   "kind": "serious incident",
+   "registration": "JA2379 JA3904",
+   "date": "2022-12-01",
+   "title": "Alexander Schleicher ASK21 Cessna U206G JA2379 JA3904 Menuma Gliding Field",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2379_JA3904.pdf"
+  },
+  {
+   "id": "ai2022-4-2",
+   "reportNumber": "AI2022-4-2",
+   "kind": "serious incident",
+   "registration": "7033",
+   "date": "2022-06-30",
+   "title": "P-1 fixed-wing patrol aircraft 7033 Gifu Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/7033.pdf"
+  },
+  {
+   "id": "ai2023-3-1",
+   "reportNumber": "AI2023-3-1",
+   "kind": "serious incident",
+   "registration": "JA31UK/JA90MT",
+   "date": "2023-03-30",
+   "title": "Cessna 172S/Airbus Helicopters AS365N3 JA31UK/JA90MT Kumamoto Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA31UK_JA90MT.pdf"
+  },
+  {
+   "id": "aa2024-7-1",
+   "reportNumber": "AA2024-7-1",
+   "kind": "accident",
+   "registration": "JA4077",
+   "date": "2024-09-26",
+   "title": "Piper PA-46-350P JA4077 Sendai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4077.pdf"
+  },
+  {
+   "id": "ai2022-2-1",
+   "reportNumber": "AI2022-2-1",
+   "kind": "serious incident",
+   "registration": "JA201M",
+   "date": "2022-03-24",
+   "title": "Piper PA28RT 201T JA201M Niigata Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA201M.pdf"
+  },
+  {
+   "id": "aa2022-2-2",
+   "reportNumber": "AA2022-2-2",
+   "kind": "accident",
+   "registration": "JA001T",
+   "date": "2022-06-30",
+   "title": "Cessna 525A JA001T Approximately 2 nm west of Yao Airport at an altitude of approximately 500 ft",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA001T.pdf"
+  },
+  {
+   "id": "aa2024-4-2",
+   "reportNumber": "AA2024-4-2",
+   "kind": "accident",
+   "registration": "JA6050",
+   "date": "2024-06-27",
+   "title": "Aérospatial AS350B (Rotorcraft) JA6050 Aoki mura, Chiisagata gun, Nagano Prefecture.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6050.pdf"
+  },
+  {
+   "id": "ai2023-1-1",
+   "reportNumber": "AI2023-1-1",
+   "kind": "serious incident",
+   "registration": "JA01HJ",
+   "date": "2023-01-19",
+   "title": "Honda Aircraft Model HA-420 JA01HJ Kohnan Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01HJ.pdf"
+  },
+  {
+   "id": "ai2022-1-2",
+   "reportNumber": "AI2022-1-2",
+   "kind": "serious incident",
+   "registration": "JA393A",
+   "date": "2022-01-20",
+   "title": "Textron Aviation 172S JA393A On the runway surface at Kitakyushu Airport, Fukuoka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA393A.pdf"
+  },
+  {
+   "id": "aa2023-5-1",
+   "reportNumber": "AA2023-5-1",
+   "kind": "accident",
+   "registration": "JA13KZ",
+   "date": "2023-08-31",
+   "title": "Boeing 747-8F JA13KZ At Runway 16R of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA13KZ.pdf"
+  },
+  {
+   "id": "aa2023-8-1",
+   "reportNumber": "AA2023-8-1",
+   "kind": "accident",
+   "registration": "JA77AR",
+   "date": "2023-11-30",
+   "title": "Robinson R66 JA77AR Ojiro, Shimada City, Shizuoka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA77AR.pdf"
+  },
+  {
+   "id": "ai2022-5-1",
+   "reportNumber": "AI2022-5-1",
+   "kind": "serious incident",
+   "registration": "JA8978",
+   "date": "2022-08-25",
+   "title": "Boeing 777-200 JA8978 at an altitude of FL170 over the sea approximately 50 km north of Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8978.pdf"
+  },
+  {
+   "id": "ai2021-6-1",
+   "reportNumber": "AI2021-6-1",
+   "kind": "serious incident",
+   "registration": "JA504D",
+   "date": "2021-07-29",
+   "title": "Airbus Helicopters AS350B3 (Rotorcraft) JA504D Higashi-Matsushima City, Miyagi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA504D.pdf"
+  },
+  {
+   "id": "aa2022-3-1",
+   "reportNumber": "AA2022-3-1",
+   "kind": "accident",
+   "registration": "JA845A",
+   "date": "2022-08-25",
+   "title": "Bombardier JA845A At Fukue Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA845A.pdf"
+  },
+  {
+   "id": "aa2022-1-2",
+   "reportNumber": "AA2022-1-2",
+   "kind": "accident",
+   "registration": "JA73NM",
+   "date": "2022-03-24",
+   "title": "Boeing 737-800 JA73NM At an altitude of 8,500 ft (approximately 2,590 m) over approximately 17 km east-northeast of Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA73NM.pdf"
+  },
+  {
+   "id": "ai2022-2-3",
+   "reportNumber": "AI2022-2-3",
+   "kind": "serious incident",
+   "registration": "JA332T",
+   "date": "2022-03-24",
+   "title": "Eurocopter AS332L1 JA332T Nagaoka City, Niigata Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA332T.pdf"
+  },
+  {
+   "id": "aa2023-6-1",
+   "reportNumber": "AA2023-6-1",
+   "kind": "accident",
+   "registration": "JA3825",
+   "date": "2023-09-28",
+   "title": "Cessna 172N RAM JA3825 A mountain slope in Minamifurano-cho,Sorachigun, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3825.pdf"
+  },
+  {
+   "id": "aa2025-3-1",
+   "reportNumber": "AA2025-3-1",
+   "kind": "accident",
+   "registration": "JA9383",
+   "date": "2025-03-27",
+   "title": "Fuji-Bell 204B-2 JA9383 Takaoka operation site in Hyogo Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9383.pdf"
+  },
+  {
+   "id": "ai2024-4-2",
+   "reportNumber": "AI2024-4-2",
+   "kind": "serious incident",
+   "registration": "N146BG",
+   "date": "2024-08-29",
+   "title": "Gulfstream G-IV N146BG About 13,200 m over about 300 km southwest of Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N146BG.pdf"
+  },
+  {
+   "id": "ai2023-6-1",
+   "reportNumber": "AI2023-6-1",
+   "kind": "serious incident",
+   "registration": "JA017C",
+   "date": "2023-09-28",
+   "title": "Cirrus SR22 JA017C At Obihiro Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA017C.pdf"
+  },
+  {
+   "id": "aa2021-6-1",
+   "reportNumber": "AA2021-6-1",
+   "kind": "accident",
+   "registration": "JA64AN",
+   "date": "2021-10-28",
+   "title": "Boeing 737-800 JA64AN Approximately 8,200m (FL270) over Ozu City, Ehime Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA64AN.pdf"
+  },
+  {
+   "id": "ai2021-7-1",
+   "reportNumber": "AI2021-7-1",
+   "kind": "serious incident",
+   "registration": "N829RA",
+   "date": "2021-08-26",
+   "title": "Bombardier BD-700-1A10 N829RA At FL250 about 92 km north-northeast of Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N829RA.pdf"
+  },
+  {
+   "id": "ai2021-2-2",
+   "reportNumber": "AI2021-2-2",
+   "kind": "serious incident",
+   "registration": "JA17AR",
+   "date": "2021-02-18",
+   "title": "Agusta AW139 (Rotorcraft) JA17AR Ishikari City in Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA17AR.pdf"
+  },
+  {
+   "id": "aa2024-1-1",
+   "reportNumber": "AA2024-1-1",
+   "kind": "accident",
+   "registration": "JA139F",
+   "date": "2024-01-25",
+   "title": "Agusta AW139 (Rotorcraft) JA139F Mihota Town in Koriyama City, Fukushima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA139F.pdf"
+  },
+  {
+   "id": "aa2021-3-1",
+   "reportNumber": "AA2021-3-1",
+   "kind": "accident",
+   "registration": "HL8243",
+   "date": "2021-04-22",
+   "title": "Boeing 737-800 HL8243 At FL 250 about 30 km northwest of Fukuoka Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL8243.pdf"
+  },
+  {
+   "id": "ai2022-2-2",
+   "reportNumber": "AI2022-2-2",
+   "kind": "serious incident",
+   "registration": "JA07JC",
+   "date": "2022-03-24",
+   "title": "ATR42-500 JA07JC Amami Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA07JC.pdf"
+  },
+  {
+   "id": "aa2022-1-1",
+   "reportNumber": "AA2022-1-1",
+   "kind": "accident",
+   "registration": "B50001",
+   "date": "2022-03-24",
+   "title": "Airbus A320-232 B50001 At FL300 over approximately 100 km north-northeast of Miyazaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B50001.pdf"
+  },
+  {
+   "id": "ai2023-3-2",
+   "reportNumber": "AI2023-3-2",
+   "kind": "serious incident",
+   "registration": "B-3203",
+   "date": "2023-03-30",
+   "title": "Embraer ERJ190-100ECJ B-3203 At an altitude of approximately 240 ft over 2.3 km south of New Chitose Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B-3203.pdf"
+  },
+  {
+   "id": "ai2022-7-1",
+   "reportNumber": "AI2022-7-1",
+   "kind": "serious incident",
+   "registration": "JA3815 / B-9940",
+   "date": "2022-10-27",
+   "title": "Beechcraft A36 / Airbus A320-214 JA3815 / B-9940 About 1.1 nm west-southwest of Saga Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3815_B9940.pdf"
+  },
+  {
+   "id": "ai2022-1-1",
+   "reportNumber": "AI2022-1-1",
+   "kind": "serious incident",
+   "registration": "JA36HK",
+   "date": "2022-01-20",
+   "title": "Diamond Aircraft HK36R Super Dimona JA36HK Matsuyama Airport, Ehime Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA36HK.pdf"
+  },
+  {
+   "id": "aa2020-2-2",
+   "reportNumber": "AA2020-2-2",
+   "kind": "accident",
+   "registration": "JA3962",
+   "date": "2020-04-23",
+   "title": "Cessna 172P JA3962 Ryugasaki Airfield in Ryugasaki City, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3962.pdf"
+  },
+  {
+   "id": "ai2023-4-1",
+   "reportNumber": "AI2023-4-1",
+   "kind": "serious incident",
+   "registration": "JA806P",
+   "date": "2023-04-27",
+   "title": "Airbus A320-214 JA806P Runway A at Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA806P.pdf"
+  },
+  {
+   "id": "ai2020-5-1",
+   "reportNumber": "AI2020-5-1",
+   "kind": "serious incident",
+   "registration": "JA11RJ",
+   "date": "2020-10-01",
+   "title": "Bombardier CL-600-2C10 JA11RJ At FL260 over Ohnan-cho, Ohchi-gun, Shimane Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA11RJ.pdf"
+  },
+  {
+   "id": "aa2021-5-1",
+   "reportNumber": "AA2021-5-1",
+   "kind": "accident",
+   "registration": "JA01JC",
+   "date": "2021-07-29",
+   "title": "ATR 42-500 JA01JC At an altitude of approx. 10,800 ft (approx. 3,300 m) over about 57 km north-northwest of Tanegashima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01JC.pdf"
+  },
+  {
+   "id": "ai2021-1-2",
+   "reportNumber": "AI2021-1-2",
+   "kind": "serious incident",
+   "registration": "93-8550 / JA216J",
+   "date": "2021-01-21",
+   "title": "F-2A / Embraer ERJ 170-100STD 93-8550 / JA216J On Runway 10 at Misawa Airbase",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/93-8550_JA216J.pdf"
+  },
+  {
+   "id": "ai2022-4-1",
+   "reportNumber": "AI2022-4-1",
+   "kind": "serious incident",
+   "registration": "JA01KY/JA2471",
+   "date": "2022-06-30",
+   "title": "Diamond Aircraft HK36TTC Super Dimona/Alexander Schleicher ASK21 JA01KY/JA2471 At An altitude of approx. 150 m over vicinity of KOMATSU Airport, ISHIKAWA Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01KY_JA2471.pdf"
+  },
+  {
+   "id": "aa2020-6-1",
+   "reportNumber": "AA2020-6-1",
+   "kind": "accident",
+   "registration": "JA2529",
+   "date": "2020-10-01",
+   "title": "Scheibe SF-25C Falke JA2529 Nishio City, Aichi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2529_190827.pdf"
+  },
+  {
+   "id": "ai2021-3-2",
+   "reportNumber": "AI2021-3-2",
+   "kind": "serious incident",
+   "registration": "HL8052",
+   "date": "2021-03-25",
+   "title": "Boeing 737-800 HL8052 About 0.2 nm southwest the south end of Runway 03R at Hyakuri Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL8052.pdf"
+  },
+  {
+   "id": "aa2021-2-2",
+   "reportNumber": "AA2021-2-2",
+   "kind": "accident",
+   "registration": "JA808A",
+   "date": "2021-02-18",
+   "title": "All Nippon Airways Co., Ltd. JA808A At an altitude of approx. 5,500 m over Chengde City, Hebei Province, the People's Republic of China",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA808A.pdf"
+  },
+  {
+   "id": "aa2020-5-2",
+   "reportNumber": "AA2020-5-2",
+   "kind": "accident",
+   "registration": "JA9252",
+   "date": "2020-08-27",
+   "title": "Aerospatiale AS350B JA9252 Chikusei City, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9252.pdf"
+  },
+  {
+   "id": "ai2021-1-1",
+   "reportNumber": "AI2021-1-1",
+   "kind": "serious incident",
+   "registration": "HL8256 / JA01RK",
+   "date": "2021-01-21",
+   "title": "Airbus A321-231 / Boeing 737-800 HL8256 / JA01RK On Runway 18 at Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL8256_JA01RK.pdf"
+  },
+  {
+   "id": "ai2019-8-1",
+   "reportNumber": "AI2019-8-1",
+   "kind": "serious incident",
+   "registration": "JA4027 / JA2288",
+   "date": "2019-11-28",
+   "title": "Avions Pierre Robin DR400/180R / Alexander Schleicher ASK21 JA4027 / JA2288 Kitami City, Hokkaido Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4027_JA2288.pdf"
+  },
+  {
+   "id": "ai2021-5-1",
+   "reportNumber": "AI2021-5-1",
+   "kind": "serious incident",
+   "registration": "JA6697",
+   "date": "2021-05-27",
+   "title": "Aerospatial AS355F2 JA6697 Over an area near Aikawa-cho, Aiko-gun, Kanagawa Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6697.pdf"
+  },
+  {
+   "id": "ai2021-4-1",
+   "reportNumber": "AI2021-4-1",
+   "kind": "serious incident",
+   "registration": "JA73AB / JA885A",
+   "date": "2021-04-22",
+   "title": "Boeing 737-800 / Boeing 787-9 JA73AB / JA885A Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA73AB_JA885A.pdf"
+  },
+  {
+   "id": "ai2020-7-1",
+   "reportNumber": "AI2020-7-1",
+   "kind": "system/component failure or malfunction (non-powerplant)",
+   "registration": "JA828A",
+   "date": "2020-11-26",
+   "title": "Boeing 787-8 JA828A At FL 430 about 280 nm northeast of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA828A.pdf"
+  },
+  {
+   "id": "ai2020-6-1",
+   "reportNumber": "AI2020-6-1",
+   "kind": "serious incident",
+   "registration": "JA121C",
+   "date": "2020-10-29",
+   "title": "Piper PA-46-350P JA121C Oshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA121C.pdf"
+  },
+  {
+   "id": "aa2020-5-1",
+   "reportNumber": "AA2020-5-1",
+   "kind": "accident",
+   "registration": "JA505G",
+   "date": "2020-08-27",
+   "title": "Glaser-Dirks DG-500 ELAN ORION(Glider, Two-Seater) JA505G Matsumoto City, Nagano Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA505G.pdf"
+  },
+  {
+   "id": "aa2020-4-2",
+   "reportNumber": "AA2020-4-2",
+   "kind": "accident",
+   "registration": "HL8021",
+   "date": "2020-07-30",
+   "title": "Boeing 737-800 HL8021 Over Hitachiota City, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL8021.pdf"
+  },
+  {
+   "id": "aa2021-2-1",
+   "reportNumber": "AA2021-2-1",
+   "kind": "accident",
+   "registration": "JA2500",
+   "date": "2021-02-18",
+   "title": "Glaser-Dirks DG-500M (Motor Glider, Two-Seater) JA2500 Iwami Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2500.pdf"
+  },
+  {
+   "id": "ai2021-8-1",
+   "reportNumber": "AI2021-8-1",
+   "kind": "serious incident",
+   "registration": "JA11FJ",
+   "date": "2021-10-28",
+   "title": "Embraer ERJ 170-200STD JA11FJ Yamagata Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA11FJ.pdf"
+  },
+  {
+   "id": "ai2020-2-1",
+   "reportNumber": "AI2020-2-1",
+   "kind": "serious incident",
+   "registration": "VHVKJ",
+   "date": "2020-06-25",
+   "title": "Boeing 787-8 VHVKJ At about 3,600 m altitude over about 90 km southwest of Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/VHVKJ.pdf"
+  },
+  {
+   "id": "aa2019-8-2",
+   "reportNumber": "AA2019-8-2",
+   "kind": "accident",
+   "registration": "JA184A",
+   "date": "2019-09-26",
+   "title": "Bell 505 (Rotorcraft) JA184A Sendai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA184A.pdf"
+  },
+  {
+   "id": "aa2019-7-1",
+   "reportNumber": "AA2019-7-1",
+   "kind": "accident",
+   "registration": "JA2152",
+   "date": "2019-08-29",
+   "title": "Alexander Schleicher ASK 13 JA2152 Menuma Gliding Field, in Kumagaya City, Saitama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2152.pdf"
+  },
+  {
+   "id": "ai2021-3-1",
+   "reportNumber": "AI2021-3-1",
+   "kind": "serious incident",
+   "registration": "JA123F / B-3276",
+   "date": "2021-03-25",
+   "title": "Cessna 510 / Gulfstream Aerospace G-VI JA123F / B-3276 Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA123F_B-3276.pdf"
+  },
+  {
+   "id": "ai2019-7-2",
+   "reportNumber": "AI2019-7-2",
+   "kind": "serious incident",
+   "registration": "JA003W",
+   "date": "2019-10-31",
+   "title": "Bell 412 EP(Rotorcraft) JA003W Otoyo Town, Nagaoka County, Kochi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA003W.pdf"
+  },
+  {
+   "id": "ai2019-2-3",
+   "reportNumber": "AI2019-2-3",
+   "kind": "serious incident",
+   "registration": "JA2451",
+   "date": "2019-03-28",
+   "title": "Valentin Taifun 17EII (Motor Glider, Two-Seater) JA2451 A grassy field about 3 km southwest of Noto Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2451.pdf"
+  },
+  {
+   "id": "aa2019-4-1",
+   "reportNumber": "AA2019-4-1",
+   "kind": "accident",
+   "registration": "JA14VA",
+   "date": "2019-05-30",
+   "title": "Airbus A320-214 JA14VA An altitude of about 9,100 m (FL300) over the sea about 45 km east of Miyazaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA14VA.pdf"
+  },
+  {
+   "id": "aa2019-9-1",
+   "reportNumber": "AA2019-9-1",
+   "kind": "accident",
+   "registration": "JA395A",
+   "date": "2019-10-31",
+   "title": "Textron Aviation 172S JA395A Chitose Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA395A.pdf"
+  },
+  {
+   "id": "ai2019-4-1",
+   "reportNumber": "AI2019-4-1",
+   "kind": "serious incident",
+   "registration": "JA9660",
+   "date": "2019-05-30",
+   "title": "Aerospatiale AS332L (Rotorcraft) JA9660 Fukushima-town, Matsumae-gun, Hokkaido Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9660_180821.pdf"
+  },
+  {
+   "id": "aa2020-1-2",
+   "reportNumber": "AA2020-1-2",
+   "kind": "accident",
+   "registration": "JA200G",
+   "date": "2020-02-27",
+   "title": "Bell 412EP(Rotorcraft) JA200G In the vicinity of about 2 km northeast of Mt.Yokote in Nakanojo Town, Agatsuma County, Gunma Prefecuture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA200G.pdf"
+  },
+  {
+   "id": "aa2019-2-3",
+   "reportNumber": "AA2019-2-3",
+   "kind": "accident",
+   "registration": "JA10AZ",
+   "date": "2019-03-28",
+   "title": "Cessna 172R JA10AZ Near Kohnan Aerodrome, Okayama City, Okayama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA10AZ_Final Report.pdf"
+  },
+  {
+   "id": "ai2019-2-2",
+   "reportNumber": "AI2019-2-2",
+   "kind": "serious incident",
+   "registration": "JA9690",
+   "date": "2019-03-28",
+   "title": "Aerospatiale AS332L(Rotorcraft) JA9690 Toyama Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9690_180709.pdf"
+  },
+  {
+   "id": "ai2020-1-1",
+   "reportNumber": "AI2020-1-1",
+   "kind": "serious incident",
+   "registration": "B18667",
+   "date": "2020-01-30",
+   "title": "Boeing 737-800 B18667 About 15 nm north of Toyama Airport at an altitude of 9,600 ft",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B18667.pdf"
+  },
+  {
+   "id": "aa2019-1-2",
+   "reportNumber": "AA2019-1-2",
+   "kind": "accident",
+   "registration": "JA7980",
+   "date": "2019-01-31",
+   "title": "Robinson R22 Beta(Rotorcraft) JA7980 Near Fuseshita, Kashiwa City, Chiba Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7980.pdf"
+  },
+  {
+   "id": "ai2019-6-1",
+   "reportNumber": "AI2019-6-1",
+   "kind": "serious incident",
+   "registration": "HL7573",
+   "date": "2019-09-26",
+   "title": "Boeing 777-300 HL7573 Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7573.pdf"
+  },
+  {
+   "id": "aa2019-8-1",
+   "reportNumber": "AA2019-8-1",
+   "kind": "accident",
+   "registration": "JA8944",
+   "date": "2019-09-26",
+   "title": "Boeing 777-300 JA8944 At FL300 over Kurihara City, Miyagi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8944.pdf"
+  },
+  {
+   "id": "ai2019-5-1",
+   "reportNumber": "AI2019-5-1",
+   "kind": "serious incident",
+   "registration": "52-8850/32-8818/JA84RC",
+   "date": "2019-07-25",
+   "title": "F-15J/Bombardier DHC-8-402 52-8850/32-8818/JA84RC Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/52-8850_32-8818_JA84RC.pdf"
+  },
+  {
+   "id": "aa2020-1-1",
+   "reportNumber": "AA2020-1-1",
+   "kind": "accident",
+   "registration": "JA350D",
+   "date": "2020-02-27",
+   "title": "Eurocoptor AS350B3(Rotorcraft) JA350D On the sea near 41 km northeast of Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA350D.pdf"
+  },
+  {
+   "id": "ai2020-3-2",
+   "reportNumber": "AI2020-3-2",
+   "kind": "serious incident",
+   "registration": "JA8980",
+   "date": "2020-07-30",
+   "title": "Boeing 767-300 JA8980 At altitude of about 7,500 ft about 6 km southwest of Kumamoto Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8980.pdf"
+  },
+  {
+   "id": "aa2018-9-2",
+   "reportNumber": "AA2018-9-2",
+   "kind": "accident",
+   "registration": "JA02TG",
+   "date": "2018-11-29",
+   "title": "Quest Kodiak 100(Amphibian) JA02TG Urasaki Town, Onomichi City, Hiroshima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA02TG (2).pdf"
+  },
+  {
+   "id": "ai2020-3-1",
+   "reportNumber": "AI2020-3-1",
+   "kind": "serious incident",
+   "registration": "HS-TGX",
+   "date": "2020-07-30",
+   "title": "Boeing 747-400 HS-TGX About 3.5 nm northeast of Tokyo International Airport at altitude of about 300 ft",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HS-TGX.pdf"
+  },
+  {
+   "id": "aa2019-5-1",
+   "reportNumber": "AA2019-5-1",
+   "kind": "accident",
+   "registration": "HL7725",
+   "date": "2019-06-27",
+   "title": "Boeing 737-900 HL7725 On Runway 06L at Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7725.pdf"
+  },
+  {
+   "id": "ai2021-2-1",
+   "reportNumber": "AI2021-2-1",
+   "kind": "serious incident",
+   "registration": "JA805P",
+   "date": "2021-02-18",
+   "title": "Airbus A320-214 JA805P Fukuoka Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA805P.pdf"
+  },
+  {
+   "id": "ai2018-8-1",
+   "reportNumber": "AI2018-8-1",
+   "kind": "serious incident",
+   "registration": "B8236/JA8570",
+   "date": "2018-12-20",
+   "title": "Airbus A320-214/Dassault-Breguet Mystere Falcon 900 B8236/JA8570 Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B8236_JA8570.pdf"
+  },
+  {
+   "id": "ai2019-1-1",
+   "reportNumber": "AI2019-1-1",
+   "kind": "serious incident",
+   "registration": "JA274J / JA831H",
+   "date": "2019-02-28",
+   "title": "Robinson R44 Ⅱ(Rotorcraft) / Eurocoptor EC135P2+ (Rotorcraft) JA274J / JA831H Over Akashi City, Hyogo Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA274J_JA831H.pdf"
+  },
+  {
+   "id": "aa2018-4-3",
+   "reportNumber": "AA2018-4-3",
+   "kind": "accident",
+   "registration": "JA05KG",
+   "date": "2018-06-28",
+   "title": "Schempp-Hirth V.L. Discus CS JA05KG Ono Gliding Field",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA05KG.pdf"
+  },
+  {
+   "id": "aa2020-2-1",
+   "reportNumber": "AA2020-2-1",
+   "kind": "accident",
+   "registration": "JA9672",
+   "date": "2020-04-23",
+   "title": "Aerospatiale AS332L(Rotorcraft) JA9672 Ueno-mura, Tano County, Gunma Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9672.pdf"
+  },
+  {
+   "id": "aa2019-2-2",
+   "reportNumber": "AA2019-2-2",
+   "kind": "accident",
+   "registration": "JA03GR",
+   "date": "2019-03-28",
+   "title": "Boeing 737-800 JA03GR Over Aso City, Kumamoto Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA03GR.pdf"
+  },
+  {
+   "id": "ai2018-5-2",
+   "reportNumber": "AI2018-5-2",
+   "kind": "serious incident",
+   "registration": "JA3842",
+   "date": "2018-08-30",
+   "title": "Beachcraft A36 JA3842 Northwest of Fukui Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3842.pdf"
+  },
+  {
+   "id": "aa2019-1-1",
+   "reportNumber": "AA2019-1-1",
+   "kind": "accident",
+   "registration": "JA3447",
+   "date": "2019-01-31",
+   "title": "Beachcraft E33 JA3447 Semine Temporary Airfield, Kurihara City, Miyagi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3447.pdf"
+  },
+  {
+   "id": "ai2019-3-1",
+   "reportNumber": "AI2019-3-1",
+   "kind": "serious incident",
+   "registration": "JA3500",
+   "date": "2019-05-30",
+   "title": "Cessna 172K JA3500 An altitude of about 1,500 ft (about 500 m) over Ishikari City, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3500.pdf"
+  },
+  {
+   "id": "aa2020-4-1",
+   "reportNumber": "AA2020-4-1",
+   "kind": "accident",
+   "registration": "JA4062",
+   "date": "2020-07-30",
+   "title": "Cessna 172P JA4062 Satsuma Iojima Airport in Mishima-mura, Kagoshima-gun, Kagoshima Prefecture (30°47’11” N, 130°16’14” E)",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4062.pdf"
+  },
+  {
+   "id": "ai2018-7-2",
+   "reportNumber": "AI2018-7-2",
+   "kind": "serious incident",
+   "registration": "PH-BQC",
+   "date": "2018-11-29",
+   "title": "Boeing 777-200 PH-BQC Osaka City, Osaka",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/PHBQC.pdf"
+  },
+  {
+   "id": "ai2018-6-3",
+   "reportNumber": "AI2018-6-3",
+   "kind": "serious incident",
+   "registration": "JA6717",
+   "date": "2018-09-27",
+   "title": "Aerospatiale AS332L1(Rotorcraft) JA6717 Kitagawa-Village, Aki-Gun, Kochi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6717.pdf"
+  },
+  {
+   "id": "ai2019-7-1",
+   "reportNumber": "AI2019-7-1",
+   "kind": "serious incident",
+   "registration": "JA743J",
+   "date": "2019-10-31",
+   "title": "Boeing 777-300ER JA743J Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA743J.pdf"
+  },
+  {
+   "id": "ai2018-7-1",
+   "reportNumber": "AI2018-7-1",
+   "kind": "serious incident",
+   "registration": "JA7981",
+   "date": "2018-11-29",
+   "title": "Robinson R44(Rotorcraft) JA7981 Northeast of Otsu City, Shiga Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7981.pdf"
+  },
+  {
+   "id": "aa2018-4-2",
+   "reportNumber": "AA2018-4-2",
+   "kind": "accident",
+   "registration": "JA2406",
+   "date": "2018-06-28",
+   "title": "Hoffmann H-36 Dimona JA2406 Fukushima City,Fukushima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2406(2).pdf"
+  },
+  {
+   "id": "aa2019-6-1",
+   "reportNumber": "AA2019-6-1",
+   "kind": "accident",
+   "registration": "N702AV",
+   "date": "2019-07-25",
+   "title": "Socata TBM700 N702AV Yamazoe Village, Yamabe-gun, Nara Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N702AV.pdf"
+  },
+  {
+   "id": "ai2018-4-1",
+   "reportNumber": "AI2018-4-1",
+   "kind": "serious incident",
+   "registration": "JA3353 / JX0157",
+   "date": "2018-06-28",
+   "title": "Cessna172 H Ram / Sakamoto SS-9 JA3353 / JX0157 Temporary Airfield of Akeno Sky Sports Club",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3353_JX0157.pdf"
+  },
+  {
+   "id": "ai2018-5-3",
+   "reportNumber": "AI2018-5-3",
+   "kind": "serious incident",
+   "registration": "JA6512",
+   "date": "2018-08-30",
+   "title": "Eurocopter AS350B3(Rotorcraft) JA6512 Kurobe City, Toyama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6512.pdf"
+  },
+  {
+   "id": "ai2019-2-1",
+   "reportNumber": "AI2019-2-1",
+   "kind": "serious incident",
+   "registration": "N852GT",
+   "date": "2019-03-28",
+   "title": "Boeing 747-8F N852GT Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N852GT.pdf"
+  },
+  {
+   "id": "aa2019-2-1",
+   "reportNumber": "AA2019-2-1",
+   "kind": "accident",
+   "registration": "G-BYLP (British registry)",
+   "date": "2019-03-28",
+   "title": "HALES CS RAND KR-2 G-BYLP (British registry) Yano Town, Aioi City, Hyogo Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/G-BYLP.pdf"
+  },
+  {
+   "id": "aa2018-7-1",
+   "reportNumber": "AA2018-7-1",
+   "kind": "accident",
+   "registration": "N29968",
+   "date": "2018-09-27",
+   "title": "Boeing 787-9 N29968 At an altitude of approx. 15,600ft, approx. 64 km southwest of Fukushima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N29968.pdf"
+  },
+  {
+   "id": "aa2018-3-1",
+   "reportNumber": "AA2018-3-1",
+   "kind": "accident",
+   "registration": "JA5304",
+   "date": "2018-03-29",
+   "title": "Beachcraft 58 JA5304 Nagasaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA5304.pdf"
+  },
+  {
+   "id": "ai2018-4-2",
+   "reportNumber": "AI2018-4-2",
+   "kind": "serious incident",
+   "registration": "JA4010",
+   "date": "2018-06-28",
+   "title": "Piper PA-46-310P JA4010 Fukushima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4010.pdf"
+  },
+  {
+   "id": "aa2018-6-2",
+   "reportNumber": "AA2018-6-2",
+   "kind": "accident",
+   "registration": "JA3989",
+   "date": "2018-08-30",
+   "title": "Cessna 172P JA3989 Ashikuraji, Tateyama Town, Nakaniikawa District, Toyama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3989.pdf"
+  },
+  {
+   "id": "aa2018-9-1",
+   "reportNumber": "AA2018-9-1",
+   "kind": "accident",
+   "registration": "JA110Y",
+   "date": "2018-11-29",
+   "title": "Bell 412EP (Rotorcraft) JA110Y Tabayama Village, Kitatsuru-Gun, Yamanashi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA110Y.pdf"
+  },
+  {
+   "id": "aa2018-1-1",
+   "reportNumber": "AA2018-1-1",
+   "kind": "accident",
+   "registration": "JA007P",
+   "date": "2018-01-25",
+   "title": "Cessna T206H (Amphibian) JA007P Lake Shinji, Tamayu Town, Matsue City, Shimane Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA007P.pdf"
+  },
+  {
+   "id": "ai2017-7-2",
+   "reportNumber": "AI2017-7-2",
+   "kind": "serious incident",
+   "registration": "JA01EP",
+   "date": "2017-12-21",
+   "title": "Beechcraft B200 JA01EP Over Komatsu City, Ichikawa Prefecture at an altitude of approximately 20,000 ft",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01EP.pdf"
+  },
+  {
+   "id": "aa2018-2-1",
+   "reportNumber": "AA2018-2-1",
+   "kind": "accident",
+   "registration": "JA02TG",
+   "date": "2018-02-22",
+   "title": "Quest Kodiak 100 (Amphibian) JA02TG At the sea off Beppu City, Oita Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA02TG.pdf"
+  },
+  {
+   "id": "aa2018-6-1",
+   "reportNumber": "AA2018-6-1",
+   "kind": "accident",
+   "registration": "JA7907",
+   "date": "2018-08-30",
+   "title": "Robinson R44(Rotorcraft) JA7907 Odaira, Itoigawa City, Niigata Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7907.pdf"
+  },
+  {
+   "id": "aa2018-8-2",
+   "reportNumber": "AA2018-8-2",
+   "kind": "accident",
+   "registration": "JA500H",
+   "date": "2018-10-25",
+   "title": "Eurocopter AS350 B3 (Rotorcraft) JA500H At Kobe Airport, Hyogo Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA500H.pdf"
+  },
+  {
+   "id": "aa2018-8-1",
+   "reportNumber": "AA2018-8-1",
+   "kind": "accident",
+   "registration": "JA97NA",
+   "date": "2018-10-25",
+   "title": "Bell 412EP(Rotorcraft) JA97NA Mt. Hachibuse, Matsumoto City, Nagano Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA97NA.pdf"
+  },
+  {
+   "id": "ai2018-2-1",
+   "reportNumber": "AI2018-2-1",
+   "kind": "serious incident",
+   "registration": "HS-XTC / B-18361",
+   "date": "2018-03-29",
+   "title": "Airbus A330-343X / Airbus A330-302 HS-XTC / B-18361 On Runway 34R at Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HS-XTC_B-18361.pdf"
+  },
+  {
+   "id": "ai2017-5-1",
+   "reportNumber": "AI2017-5-1",
+   "kind": "serious incident",
+   "registration": "JA2330",
+   "date": "2017-09-28",
+   "title": "Scheibe SF25C Falke JA2330 At the vicinity of Kohnan Aerodrome, Okayama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2330.pdf"
+  },
+  {
+   "id": "aa2017-6-4",
+   "reportNumber": "AA2017-6-4",
+   "kind": "abnormal runway contact",
+   "registration": "JA3357",
+   "date": "2017-09-28",
+   "title": "Beechcraft 35-C33A JA3357 At Oshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3357.pdf"
+  },
+  {
+   "id": "ai2018-1-3",
+   "reportNumber": "AI2018-1-3",
+   "kind": "serious incident",
+   "registration": "JA461A",
+   "date": "2018-02-22",
+   "title": "Bombardier DHC-8-402 JA461A At New Chitose Airport, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA461A.pdf"
+  },
+  {
+   "id": "ai2018-1-1",
+   "reportNumber": "AI2018-1-1",
+   "kind": "serious incident",
+   "registration": "JA811P",
+   "date": "2018-02-22",
+   "title": "Airbus A320-214 JA811P About 5nm east of Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA811P.pdf"
+  },
+  {
+   "id": "aa2017-6-2",
+   "reportNumber": "AA2017-6-2",
+   "kind": "accident",
+   "registration": "JA658J",
+   "date": "2017-09-28",
+   "title": "Boeing 767-300 JA658J At about 21 nm east-southeast of Kagoshima Airport, at an altitude of about 17,000 ft",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA658J.pdf"
+  },
+  {
+   "id": "aa2018-10-1",
+   "reportNumber": "AA2018-10-1",
+   "kind": "accident",
+   "registration": "JA22WP",
+   "date": "2018-12-20",
+   "title": "Rolladen-Schneider LS4-B JA22WP Oizumi Town, Oura-Gun, Gunma Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA22WP.pdf"
+  },
+  {
+   "id": "aa2018-4-1",
+   "reportNumber": "AA2018-4-1",
+   "kind": "accident",
+   "registration": "JA5807",
+   "date": "2018-06-28",
+   "title": "Hawker Beech Craft G58 JA5807 Sendai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA5807.pdf"
+  },
+  {
+   "id": "aa2018-3-2",
+   "reportNumber": "AA2018-3-2",
+   "kind": "accident",
+   "registration": "JA968A",
+   "date": "2018-03-29",
+   "title": "Agustawestland AW139 JA968A At Shichi-ga-hama Town, Miyagi-gun, Miyagi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA968A.pdf"
+  },
+  {
+   "id": "aa2017-8-1",
+   "reportNumber": "AA2017-8-1",
+   "kind": "accident",
+   "registration": "JA6917",
+   "date": "2017-11-30",
+   "title": "Kawasaki BK117C-2 JA6917 Temporary Helipad in Hadano City, Kanagawa Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6917.pdf"
+  },
+  {
+   "id": "ai2018-3-1",
+   "reportNumber": "AI2018-3-1",
+   "kind": "serious incident",
+   "registration": "JA9678",
+   "date": null,
+   "title": "Aerospatiale AS332L1 (Rotorcraft) JA9678 At Totsugawa Village, Yoshino-gun Nara Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9678(2).pdf"
+  },
+  {
+   "id": "ai2018-5-1",
+   "reportNumber": "AI2018-5-1",
+   "kind": "serious incident",
+   "registration": "JA04JJ",
+   "date": null,
+   "title": "Airbus A320-232 JA04JJ At an Altitude of 37,000FT,96KM South-southeast of Chubu Centrair International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA04JJ.pdf"
+  },
+  {
+   "id": "aa2018-5-2",
+   "reportNumber": "AA2018-5-2",
+   "kind": "accident",
+   "registration": "HL7534",
+   "date": null,
+   "title": "Boeing 777-300 HL7534 Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7534.pdf"
+  },
+  {
+   "id": "ai2018-6-1",
+   "reportNumber": "AI2018-6-1",
+   "kind": "serious incident",
+   "registration": "JA85AN",
+   "date": "2018-09-27",
+   "title": "Boeing 737-800 JA85AN Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA85AN.pdf"
+  },
+  {
+   "id": "aa2017-5-2",
+   "reportNumber": "AA2017-5-2",
+   "kind": "accident",
+   "registration": "JA21BB",
+   "date": "2017-07-27",
+   "title": "Glasflügel 304CZ-17 JA21BB Miharu Town, Tamura-Gun, Fukushima Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA21BB.pdf"
+  },
+  {
+   "id": "ai2017-7-1",
+   "reportNumber": "AI2017-7-1",
+   "kind": "serious incident",
+   "registration": "JA06RJ",
+   "date": "2017-12-21",
+   "title": "Bombardier CL-600-2C10 JA06RJ At an altitude about 38,500ft about 33nm north-northwest of Hiroshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA06RJ.pdf"
+  },
+  {
+   "id": "aa2017-1-1",
+   "reportNumber": "AA2017-1-1",
+   "kind": "accident",
+   "registration": "JA2437",
+   "date": "2017-02-23",
+   "title": "S.N. Centrair C 101B JA2437 Yamada, Aso City, Kumamoto Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2437.pdf"
+  },
+  {
+   "id": "aa2017-2-2",
+   "reportNumber": "AA2017-2-2",
+   "kind": "accident",
+   "registration": "JA3788",
+   "date": "2017-03-30",
+   "title": "Mooney M20C JA3788 At Yao Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3788.pdf"
+  },
+  {
+   "id": "ai2017-4-1",
+   "reportNumber": "AI2017-4-1",
+   "kind": "serious incident",
+   "registration": "JA01YK",
+   "date": "2017-08-31",
+   "title": "Cirrus SR22T JA01YK Kagoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01YK.pdf"
+  },
+  {
+   "id": "aa2017-6-1",
+   "reportNumber": "AA2017-6-1",
+   "kind": "accident",
+   "registration": "JA50KM",
+   "date": "2017-09-28",
+   "title": "PZL-Bielsko SZD-50-3 Puchacz JA50KM Sakae town, Inba-gun, Chiba prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA50KM.pdf"
+  },
+  {
+   "id": "ai2017-3-1",
+   "reportNumber": "AI2017-3-1",
+   "kind": "serious incident",
+   "registration": "JA9678",
+   "date": "2017-07-27",
+   "title": "Aerospatiale AS332L1 JA9678 Mihama Town, Mikata-gun, Fukui Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9678_170727.pdf"
+  },
+  {
+   "id": "aa2017-9-1",
+   "reportNumber": "AA2017-9-1",
+   "kind": "accident",
+   "registration": "JA322J",
+   "date": "2017-12-21",
+   "title": "Boeing 737-800 JA322J At New Chitose Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA322J.pdf"
+  },
+  {
+   "id": "aa2016-9-3",
+   "reportNumber": "AA2016-9-3",
+   "kind": "accident",
+   "registration": "JA4048",
+   "date": "2016-11-24",
+   "title": "Piper PA-18-150 JA4048 Fujikawa gliding field, Shizuoka City, Shizuoka Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4048.pdf"
+  },
+  {
+   "id": "ai2017-2-1",
+   "reportNumber": "AI2017-2-1",
+   "kind": "serious incident",
+   "registration": "JA30HT",
+   "date": "2017-06-29",
+   "title": "Maule Air M-7-235C JA30HT Otone Temporary Airfield, Kawachi Town, Inashiki-Gun, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA30HT.pdf"
+  },
+  {
+   "id": "aa2017-5-1",
+   "reportNumber": "AA2017-5-1",
+   "kind": "accident",
+   "registration": "JA7963",
+   "date": "2017-07-27",
+   "title": "Robinson R22 Beta JA7963 Matsuida Town, Annaka City, Gunma Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7963.pdf"
+  },
+  {
+   "id": "aa2017-6-3",
+   "reportNumber": "AA2017-6-3",
+   "kind": "accident",
+   "registration": "JA3762",
+   "date": "2017-09-28",
+   "title": "Beechcraft A36 JA3762 At Sendai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3762.pdf"
+  },
+  {
+   "id": "ai2016-6-1",
+   "reportNumber": "AI2016-6-1",
+   "kind": "serious incident",
+   "registration": "JA8364 / JA80CT",
+   "date": "2016-12-15",
+   "title": "Boeing 767-300 / Britten-Norman BN-2B-20 JA8364 / JA80CT Near Kagoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8364_JA80CT.pdf"
+  },
+  {
+   "id": "ai2016-2-1",
+   "reportNumber": "AI2016-2-1",
+   "kind": "serious incident",
+   "registration": "JA9660",
+   "date": "2016-06-30",
+   "title": "Aérospatiale AS332L JA9660 Takahama Town, Oi Gun, Fukui Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9660.pdf"
+  },
+  {
+   "id": "ai2016-5-1",
+   "reportNumber": "AI2016-5-1",
+   "kind": "serious incident",
+   "registration": "JA9678",
+   "date": "2016-09-29",
+   "title": "Aérospatiale AS332L1 JA9678 Itoigawa City, Niigata Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9678.pdf"
+  },
+  {
+   "id": "aa2017-3-1",
+   "reportNumber": "AA2017-3-1",
+   "kind": "accident",
+   "registration": "JA31HA",
+   "date": "2017-05-25",
+   "title": "Cessna 172S JA31HA At Honda Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA31HA.pdf"
+  },
+  {
+   "id": "aa2016-7-1",
+   "reportNumber": "AA2016-7-1",
+   "kind": "accident",
+   "registration": "JA2528",
+   "date": "2016-08-25",
+   "title": "Hoffmann H-36 Dimona JA2528 At Kitami District Temporary Operation Site",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2528.pdf"
+  },
+  {
+   "id": "aa2016-10-1",
+   "reportNumber": "AA2016-10-1",
+   "kind": "accident",
+   "registration": "JA201D",
+   "date": "2016-12-15",
+   "title": "Viking DHC-6-400 JA201D At Aguni Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA201D.pdf"
+  },
+  {
+   "id": "aa2016-8-2",
+   "reportNumber": "AA2016-8-2",
+   "kind": "accident",
+   "registration": "JA21DA",
+   "date": "2016-09-29",
+   "title": "HK36TTC JA21DA In the Biei Gliding Field, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA21DA.pdf"
+  },
+  {
+   "id": "aa2016-10-4",
+   "reportNumber": "AA2016-10-4",
+   "kind": "accident",
+   "registration": "JA4193",
+   "date": "2016-12-15",
+   "title": "Piper PA-28R-201 JA4193 At Sapporo Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4193.pdf"
+  },
+  {
+   "id": "aa2016-5-2",
+   "reportNumber": "AA2016-5-2",
+   "kind": "accident",
+   "registration": "JX0145",
+   "date": "2016-06-30",
+   "title": "ISHIJIMA MCR-01 JX0145 In Tsukuba City, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JX0145.pdf"
+  },
+  {
+   "id": "aa2017-4-1",
+   "reportNumber": "AA2017-4-1",
+   "kind": "accident",
+   "registration": "JA4060",
+   "date": "2017-07-18",
+   "title": "Piper PA-46-350P JA4060 In Chofu City, Tokyo Metropolitan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4060.pdf"
+  },
+  {
+   "id": "ai2017-1-1",
+   "reportNumber": "AI2017-1-1",
+   "kind": "serious incident",
+   "registration": "JA6777",
+   "date": "2017-04-27",
+   "title": "Aerospatiale AS332L1 JA6777 In Yurihonjo City, Akita prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6777.pdf"
+  },
+  {
+   "id": "aa2016-4-2",
+   "reportNumber": "AA2016-4-2",
+   "kind": "accident",
+   "registration": "JA4005",
+   "date": "2016-05-19",
+   "title": "Cessna 172P JA4005 At Betsukai Flight Park, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4005.pdf"
+  },
+  {
+   "id": "ai2018-7-3",
+   "reportNumber": "AI2018-7-3",
+   "kind": "serious incident",
+   "registration": "JA06FJ",
+   "date": "2018-11-29",
+   "title": "Embraer ERJ170-200STD JA06FJ Southwest of Akita Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA06FJ.pdf"
+  },
+  {
+   "id": "ai2017-6-1",
+   "reportNumber": "AI2017-6-1",
+   "kind": "serious incident",
+   "registration": "JA8525",
+   "date": "2017-10-26",
+   "title": "Boeing 737-400 JA8525 At about 55 km east-northeast of Tanegashima Airport at an altitude of approximately 37,000 ft",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8525.pdf"
+  },
+  {
+   "id": "aa2016-5-5",
+   "reportNumber": "AA2016-5-5",
+   "kind": "accident",
+   "registration": "JA021R",
+   "date": "2016-06-30",
+   "title": "Cessna 525A JA021R At Kohnan Airfield, Okayama Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA021R.pdf"
+  },
+  {
+   "id": "aa2016-8-1",
+   "reportNumber": "AA2016-8-1",
+   "kind": "accident",
+   "registration": "JA7926",
+   "date": "2016-09-29",
+   "title": "Schweizer 269C-1 JA7926 In Hosokawa-cho, Miki City, Hyogo Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7926.pdf"
+  },
+  {
+   "id": "ai2017-1-2",
+   "reportNumber": "AI2017-1-2",
+   "kind": "serious incident",
+   "registration": "57-4493 / JA80AN / JA8938",
+   "date": "2017-04-27",
+   "title": "CH-47J / Boeing 737-800 / Boeing 737-400 57-4493 / JA80AN / JA8938 At Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/57-4493_JA80AN_JA8938.pdf"
+  },
+  {
+   "id": "aa2016-6-1",
+   "reportNumber": "AA2016-6-1",
+   "kind": "accident",
+   "registration": "JA727B",
+   "date": "2016-07-28",
+   "title": "Bombardier DHC-8-315 JA727B At Sendai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA727B.pdf"
+  },
+  {
+   "id": "aa2016-5-4",
+   "reportNumber": "AA2016-5-4",
+   "kind": "accident",
+   "registration": "JA20TD",
+   "date": "2016-06-30",
+   "title": "Schempp-Hirth Discus bT JA20TD At Urausu town, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA20TD.pdf"
+  },
+  {
+   "id": "aa2016-5-3",
+   "reportNumber": "AA2016-5-3",
+   "kind": "accident",
+   "registration": "JA07KD",
+   "date": "2016-06-30",
+   "title": "Schempp-Hirth Duo Discus JA07KD At Kirigamine Gliding Field, in Suwa City, Nagano Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA07KD.pdf"
+  },
+  {
+   "id": "aa2016-1-3",
+   "reportNumber": "AA2016-1-3",
+   "kind": "accident",
+   "registration": "JA2406",
+   "date": "2016-02-25",
+   "title": "Hoffmann H-36 Dimona JA2406 At Fukushima Sky Park, Fukushima city, Fukushima prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2406.pdf"
+  },
+  {
+   "id": "aa2016-1-1",
+   "reportNumber": "AA2016-1-1",
+   "kind": "accident",
+   "registration": "JA2569",
+   "date": "2016-02-25",
+   "title": "Grob Model Grob G109B JA2569 In Nyukawa-cho, Takayama-city, Gifu prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2569.pdf"
+  },
+  {
+   "id": "aa2016-5-1",
+   "reportNumber": "AA2016-5-1",
+   "kind": "accident",
+   "registration": "JA2446",
+   "date": "2016-06-30",
+   "title": "Scheibe SF34B JA2446 At Nirasaki Gliding Field, Nirasaki City, Yamanashi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2446.pdf"
+  },
+  {
+   "id": "aa2016-2-1",
+   "reportNumber": "AA2016-2-1",
+   "kind": "accident",
+   "registration": "JA3857",
+   "date": "2016-03-31",
+   "title": "Cessna 172RG JA3857 At Kagoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3857.pdf"
+  },
+  {
+   "id": "aa2016-9-4",
+   "reportNumber": "AA2016-9-4",
+   "kind": "accident",
+   "registration": "HL7762",
+   "date": "2016-11-24",
+   "title": "AIRBUS A320-200 HL7762 At Hiroshima airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7762.pdf"
+  },
+  {
+   "id": "ai2016-4-1",
+   "reportNumber": "AI2016-4-1",
+   "kind": "serious incident",
+   "registration": "JA8299",
+   "date": "2016-08-25",
+   "title": "Boeing 767-300 JA8299 At Tokushima Aerodrome",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8299.pdf"
+  },
+  {
+   "id": "aa2016-9-2",
+   "reportNumber": "AA2016-9-2",
+   "kind": "accident",
+   "registration": "JA001G",
+   "date": "2016-11-24",
+   "title": "Gulfstream Aerospace G-IV JA001G At an altitude about 6,500 ft",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA001G.pdf"
+  },
+  {
+   "id": "aa2016-3-2",
+   "reportNumber": "AA2016-3-2",
+   "kind": "accident",
+   "registration": "JA6741",
+   "date": "2016-04-28",
+   "title": "Aerospatiale AS332L1 JA6741 Among mountain at Kihoku town, Kitamuro gun, Mie prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6741-AA2016.pdf"
+  },
+  {
+   "id": "aa2015-8-2",
+   "reportNumber": "AA2015-8-2",
+   "kind": "accident",
+   "registration": "JA2531",
+   "date": "2015-12-17",
+   "title": "Schempp-Hirth Discus B (Glider, Single-Seater) JA2531 Yomiuri Kazo Gliding Field in Shinkawa-dori, Kazo City, Saitama Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2531.pdf"
+  },
+  {
+   "id": "aa2016-2-3",
+   "reportNumber": "AA2016-2-3",
+   "kind": "accident",
+   "registration": "N751AN",
+   "date": "2016-03-31",
+   "title": "Boeing 777-200 N751AN At an altitude of approximately 27,000 ft, over northern Kanto",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N751AN.pdf"
+  },
+  {
+   "id": "aa2015-8-1",
+   "reportNumber": "AA2015-8-1",
+   "kind": "accident",
+   "registration": "JA4017",
+   "date": "2015-12-17",
+   "title": "Mooney M20K JA4017 At Kitakyushu Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4017.pdf"
+  },
+  {
+   "id": "aa2015-3-2",
+   "reportNumber": "AA2015-3-2",
+   "kind": "accident",
+   "registration": "JA2320",
+   "date": "2015-03-26",
+   "title": "Alexander Schleicher ASK18 (Glider, Single-Seater) JA2320 Kirigamine Gliding Field, Suwa City, Nagano Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2320.pdf"
+  },
+  {
+   "id": "aa2016-3-1",
+   "reportNumber": "AA2016-3-1",
+   "kind": "accident",
+   "registration": "JA59FB",
+   "date": "2016-04-28",
+   "title": "Piper PA-28R-201T JA59FB At Chofu Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA59FB.pdf"
+  },
+  {
+   "id": "aa2016-1-2",
+   "reportNumber": "AA2016-1-2",
+   "kind": "accident",
+   "registration": "N176CD",
+   "date": "2016-02-25",
+   "title": "Cirrus SR20 N176CD At Nishikata, Ibusuki city, Kagoshima prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N176CD.pdf"
+  },
+  {
+   "id": "ai2015-5-1",
+   "reportNumber": "AI2015-5-1",
+   "kind": "serious incident",
+   "registration": "JA6741",
+   "date": "2015-06-25",
+   "title": "Aérospatiale AS332L1 JA6741 In Komoro City, Nagano Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6741-AI2015.pdf"
+  },
+  {
+   "id": "ai2016-1-1",
+   "reportNumber": "AI2016-1-1",
+   "kind": "serious incident",
+   "registration": "JA4184",
+   "date": "2016-01-28",
+   "title": "Cessna 172P JA4184 At Hyakuri Airfield, Ibaraki Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4184.pdf"
+  },
+  {
+   "id": "aa2015-5-2",
+   "reportNumber": "AA2015-5-2",
+   "kind": "accident",
+   "registration": "JA654J",
+   "date": "2015-05-28",
+   "title": "BOEING 767-300 JA654J At an Altitude of approximately 16,000 Ft, about 95 km southeast of Gimpo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA654J.pdf"
+  },
+  {
+   "id": "aa2015-4-2",
+   "reportNumber": "AA2015-4-2",
+   "kind": "accident",
+   "registration": "JA2549",
+   "date": "2015-04-23",
+   "title": "PZL-Bielsko SZD-51-1 Junior JA2549 Near the Fujikawa Gliding Field, Shizuoka City, Shizuoka Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2549.pdf"
+  },
+  {
+   "id": "ai2015-3-4",
+   "reportNumber": "AI2015-3-4",
+   "kind": "serious incident",
+   "registration": "JA344T",
+   "date": "2015-04-23",
+   "title": "Robinson R44 II JA344T At Iki airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA344T.pdf"
+  },
+  {
+   "id": "aa2015-4-5",
+   "reportNumber": "AA2015-4-5",
+   "kind": "accident",
+   "registration": "JA44AT",
+   "date": "2015-04-23",
+   "title": "Robinson R44 II JA44AT At Thalassa temporary helipad in Toba City, Mie Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA44AT.pdf"
+  },
+  {
+   "id": "aa2014-5-2",
+   "reportNumber": "AA2014-5-2",
+   "kind": "accident",
+   "registration": "JA2523",
+   "date": "2014-09-25",
+   "title": "PZL-Bielsko SZD-50-3 Puchacz JA2523 Near the Kitami District Temporary Operation Site, Kitami City, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2523.pdf"
+  },
+  {
+   "id": "aa2015-2-2",
+   "reportNumber": "AA2015-2-2",
+   "kind": "accident",
+   "registration": "JA25CH",
+   "date": "2015-02-26",
+   "title": "Scheibe SF25C Falke (Motor Glider, Two-Seater) JA25CH Kinugawa Gliding Field, Utsunomiya City, Tochigi Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA25CH.pdf"
+  },
+  {
+   "id": "aa2015-7-1",
+   "reportNumber": "AA2015-7-1",
+   "kind": "accident",
+   "registration": "JA111L",
+   "date": "2015-07-30",
+   "title": "Extra EA300/L JA111L In Nakanochinai, Iizaka-cho, Fukushima City, Fukushima Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA111L.pdf"
+  },
+  {
+   "id": "aa2015-3-1",
+   "reportNumber": "AA2015-3-1",
+   "kind": "accident",
+   "registration": "JA2529",
+   "date": "2015-03-26",
+   "title": "Scheibe SF25C (Motor Glider, Two-Seater) JA2529 Shikabe Airfield, Shikabe, Kayabe-Gun, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2529.pdf"
+  },
+  {
+   "id": "aa2015-5-3",
+   "reportNumber": "AA2015-5-3",
+   "kind": "accident",
+   "registration": "JA211J",
+   "date": "2015-05-28",
+   "title": "Embraer ERJ170-100STD JA211J At an altitude of approximately 10,600 ft, over Ishioka City, Ibaraki Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA211J.pdf"
+  },
+  {
+   "id": "ai2016-3-1",
+   "reportNumber": "AI2016-3-1",
+   "kind": "serious incident",
+   "registration": "JA802P",
+   "date": "2016-07-28",
+   "title": "Airbus A320-214 JA802P About 4 nm north of Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA802P.pdf"
+  },
+  {
+   "id": "aa2015-4-4",
+   "reportNumber": "AA2015-4-4",
+   "kind": "accident",
+   "registration": "JA3853",
+   "date": "2015-04-23",
+   "title": "Cessna 172M Ram JA3853 At Sasahara-cho, Toyota City, Aichi Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3853.pdf"
+  },
+  {
+   "id": "aa2016-4-1",
+   "reportNumber": "AA2016-4-1",
+   "kind": "accident",
+   "registration": "JA801B",
+   "date": "2016-05-19",
+   "title": "Bombardier DHC-8-201 JA801B At Nagasaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA801B.pdf"
+  },
+  {
+   "id": "aa2014-3-2",
+   "reportNumber": "AA2014-3-2",
+   "kind": "accident",
+   "registration": "JA106Y",
+   "date": "2014-06-27",
+   "title": "Robinson R44II JA106Y On sea surface near the Kouri Bridge, Nago City, Okinawa Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA106Y.pdf"
+  },
+  {
+   "id": "ai2015-7-2",
+   "reportNumber": "AI2015-7-2",
+   "kind": "serious incident",
+   "registration": "JA701A",
+   "date": "2015-10-29",
+   "title": "Boeing 777-200 JA701A At an altitude of approximately 32,600 ft, about 90km west of Tokyo international airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA701A.pdf"
+  },
+  {
+   "id": "aa2015-4-3",
+   "reportNumber": "AA2015-4-3",
+   "kind": "accident",
+   "registration": "JA462A",
+   "date": "2015-04-23",
+   "title": "Bombardier DHC-8-402 JA462A At an Altitude of approx. 5,300 ft, approx. 20 km to the northeast of Fukue Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA462A.pdf"
+  },
+  {
+   "id": "ai2015-3-3",
+   "reportNumber": "AI2015-3-3",
+   "kind": "serious incident",
+   "registration": "JA4000",
+   "date": "2015-04-23",
+   "title": "Cessna TU206G JA4000 Over Akita city, Akita Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4000.pdf"
+  },
+  {
+   "id": "aa2015-6-1",
+   "reportNumber": "AA2015-6-1",
+   "kind": "accident",
+   "registration": "JA4159",
+   "date": "2015-06-25",
+   "title": "Beechcraft A36 JA4159 At Matsuyama Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4159.pdf"
+  },
+  {
+   "id": "ai2015-3-2",
+   "reportNumber": "AI2015-3-2",
+   "kind": "serious incident",
+   "registration": "JA15KM / JA344T",
+   "date": "2015-04-23",
+   "title": "Eurocopter AS365N3 / Robinson R44 II JA15KM / JA344T Near the temporary helibase adjacent the Kumamoto Airport, Kumamoto Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA15KM-JA344T.pdf"
+  },
+  {
+   "id": "aa2014-4-1",
+   "reportNumber": "AA2014-4-1",
+   "kind": "accident",
+   "registration": "JA3492",
+   "date": "2014-09-25",
+   "title": "Fuji Heavy Industries FA-200-160 JA3492 Osaki, Yachiyo City, Chiba Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3492.pdf"
+  },
+  {
+   "id": "aa2015-4-1",
+   "reportNumber": "AA2015-4-1",
+   "kind": "accident",
+   "registration": "JA20NA",
+   "date": "2015-04-23",
+   "title": "Bell 412EP JA20NA In Nishiyoshino Town, Gojo City, Nara Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA20NA.pdf"
+  },
+  {
+   "id": "aa2014-5-1",
+   "reportNumber": "AA2014-5-1",
+   "kind": "accident",
+   "registration": "JA22WP / JA22RW",
+   "date": "2014-09-25",
+   "title": "Rolladen-Schneider LS4-b / Alexander Schleicher ASK21 JA22WP / JA22RW In the air, approximately 300m over, Menuma Gliding field, in Kumagaya-City, Saitama Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA22WP_JA22RW.pdf"
+  },
+  {
+   "id": "ai2015-6-1",
+   "reportNumber": "AI2015-6-1",
+   "kind": "serious incident",
+   "registration": "JA06NR / JA605A",
+   "date": "2015-08-27",
+   "title": "Bell 430 / Boeing 767-300 JA06NR / JA605A On the runway 06R at Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA06NR-JA605A.pdf"
+  },
+  {
+   "id": "aa2015-5-1",
+   "reportNumber": "AA2015-5-1",
+   "kind": "accident",
+   "registration": "JA4152",
+   "date": "2015-05-28",
+   "title": "Beechcraft A36 JA4152 Into the grass on the south side of Ami Airfield, Ami Town, Inashiki Gun, Ibaraki Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4152.pdf"
+  },
+  {
+   "id": "ai2015-1-1",
+   "reportNumber": "AI2015-1-1",
+   "kind": "serious incident",
+   "registration": "HL7599",
+   "date": "2015-01-29",
+   "title": "Boeing 737-900 HL7599 On the runway 10 in Niigata Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7599.pdf"
+  },
+  {
+   "id": "aa2015-7-2",
+   "reportNumber": "AA2015-7-2",
+   "kind": "accident",
+   "registration": "JA4175",
+   "date": "2015-07-30",
+   "title": "Gulfstream Aerospace AG-5B JA4175 Cliff on the south side of Tajima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4175.pdf"
+  },
+  {
+   "id": "ai2014-2-1",
+   "reportNumber": "AI2014-2-1",
+   "kind": "serious incident",
+   "registration": "JA3919",
+   "date": "2014-04-25",
+   "title": "Piper PA-28-161 JA3919 Ryugasaki Airfield, Ryugasaki City, Ibaraki Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3919.pdf"
+  },
+  {
+   "id": "ai2015-2-1",
+   "reportNumber": "AI2015-2-1",
+   "kind": "serious incident",
+   "registration": "JA206J",
+   "date": "2015-02-26",
+   "title": "Bombardier CL-600-2B19 JA206J On the taxiway A4 at Osaka International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA206J.pdf"
+  },
+  {
+   "id": "aa2014-7-1",
+   "reportNumber": "AA2014-7-1",
+   "kind": "accident",
+   "registration": "JA23TN",
+   "date": "2014-11-27",
+   "title": "Robinson R22 Beta (Rotorcraft) JA23TN Asanamihara, Matsuyama City, Ehime Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA23TN.pdf"
+  },
+  {
+   "id": "aa2015-2-1",
+   "reportNumber": "AA2015-2-1",
+   "kind": "accident",
+   "registration": "JA2405",
+   "date": "2015-02-26",
+   "title": "Hoffmann H-36 Dimona (Motor Glider, Two-Seater) JA2405 Nakasatsunai-mura, Kasai-gun, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2405.pdf"
+  },
+  {
+   "id": "ai2014-4-3",
+   "reportNumber": "AI2014-4-3",
+   "kind": "serious incident",
+   "registration": "JA804A",
+   "date": "2014-09-25",
+   "title": "Boeing 787-8 JA804A Takamatsu Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA804A.pdf"
+  },
+  {
+   "id": "ai2015-3-1",
+   "reportNumber": "AI2015-3-1",
+   "kind": "serious incident",
+   "registration": "JA202J",
+   "date": "2015-04-23",
+   "title": "Bombardier CL600-2B19 JA202J At Hanamaki Airport, Iwate Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA202J.pdf"
+  },
+  {
+   "id": "ai2014-4-1",
+   "reportNumber": "AI2014-4-1",
+   "kind": "serious incident",
+   "registration": "JA57AN",
+   "date": "2014-09-25",
+   "title": "Boeing 737-800 JA57AN East end of the runway at Shonai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA57AN.pdf"
+  },
+  {
+   "id": "aa2014-2-1",
+   "reportNumber": "AA2014-2-1",
+   "kind": "accident",
+   "registration": "JA610J",
+   "date": "2014-05-30",
+   "title": "Boeing 767-300 JA610J At an altitude of approx. 36,000 ft above Fujinomiya City, Shizuoka Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA610J.pdf"
+  },
+  {
+   "id": "ai2014-1-1",
+   "reportNumber": "AI2014-1-1",
+   "kind": "serious incident",
+   "registration": "JA3689",
+   "date": "2014-01-31",
+   "title": "Fuji Heavy Industries FA-200-180 JA3689 At Satsuma-Iojima airfield, Mishima-mura, Kagoshima Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3689.pdf"
+  },
+  {
+   "id": "aa2013-6-1",
+   "reportNumber": "AA2013-6-1",
+   "kind": "accident",
+   "registration": "JA9965",
+   "date": "2013-08-30",
+   "title": "Aerospatiale AS332L1 JA9965 Mt. Shaka Loading and Unloading Site in Kitahira, Otsu City, Shiga Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9965.pdf"
+  },
+  {
+   "id": "ai2013-5-1",
+   "reportNumber": "AI2013-5-1",
+   "kind": "serious incident",
+   "registration": "JA35BB / JA849C",
+   "date": "2013-12-20",
+   "title": "Eurocopter AS 350 B3 / Bombardier DHC-8-402 JA35BB / JA849C On the runway of Yakushima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA35BBJA849C.pdf"
+  },
+  {
+   "id": "ai2015-7-1",
+   "reportNumber": "AI2015-7-1",
+   "kind": "serious incident",
+   "registration": "JA342J",
+   "date": "2015-10-29",
+   "title": "Boeing 737-800 JA342J At an altitude of approximately 13,000 ft, about 37km west of Tokyo international airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA342J.pdf"
+  },
+  {
+   "id": "aa2013-3-3",
+   "reportNumber": "AA2013-3-3",
+   "kind": "accident",
+   "registration": "JA5324",
+   "date": "2013-03-29",
+   "title": "Britten Norman BN-2B-20 JA5324 Above the runway at Aguni Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA5324.pdf"
+  },
+  {
+   "id": "ai2016-1-2",
+   "reportNumber": "AI2016-1-2",
+   "kind": "serious incident",
+   "registration": "JA9745 / JA30DA",
+   "date": "2016-01-28",
+   "title": "BELL 206B(Rotorcraft), / Mitsubishi MU-300 JA9745 / JA30DA Over Nagoya City Aichi Prefecture",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9745-JA30DA.pdf"
+  },
+  {
+   "id": "aa2014-1-1",
+   "reportNumber": "AA2014-1-1",
+   "kind": "accident",
+   "registration": "JA120H",
+   "date": "2014-01-31",
+   "title": "Eurocopter EC120B JA120H Kawashima temporary helipad in Kujukuri Town, Sanbu Gun, Chiba Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA120H.pdf"
+  },
+  {
+   "id": "aa2014-4-2",
+   "reportNumber": "AA2014-4-2",
+   "kind": "accident",
+   "registration": "HL8258",
+   "date": "2014-07-25",
+   "title": "Airbus A330-300 HL8258 At an altitude of approx. 40,000 ft, over Matsue City, Shimane Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL8258.pdf"
+  },
+  {
+   "id": "aa2014-6-1",
+   "reportNumber": "AA2014-6-1",
+   "kind": "accident",
+   "registration": "JA3814",
+   "date": "2014-10-30",
+   "title": "Cessna 172N Ram JA3814 Otone Airfield, Kawachi Town, Inashiki-gun, Ibaraki Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3814.pdf"
+  },
+  {
+   "id": "ai2014-6-1",
+   "reportNumber": "AI2014-6-1",
+   "kind": "serious incident",
+   "registration": "JA6911",
+   "date": "2014-12-18",
+   "title": "McDonnell Douglas MD900 JA6911 Japanese Red Cross Asahikawa Hospital landing field, Asahikawa City, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6911.pdf"
+  },
+  {
+   "id": "ai2013-2-1",
+   "reportNumber": "AI2013-2-1",
+   "kind": "serious incident",
+   "registration": "JA4178 / JA847C",
+   "date": "2013-04-26",
+   "title": "Cessna 172RG / Bombardier DHC-8-402 JA4178 / JA847C Runway of Fukuoka Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4178JA847C.pdf"
+  },
+  {
+   "id": "ai2015-4-1",
+   "reportNumber": "AI2015-4-1",
+   "kind": "serious incident",
+   "registration": "B2332 / JA01AJ",
+   "date": "2015-05-28",
+   "title": "Airbus A319-112 / Airbus A320-214 B2332 / JA01AJ On Runway 18 at Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B2332-JA01AJ.pdf"
+  },
+  {
+   "id": "aa2014-1-2",
+   "reportNumber": "AA2014-1-2",
+   "kind": "accident",
+   "registration": "HL7473",
+   "date": "2014-01-31",
+   "title": "Boeing 747-400 HL7473 At an altitude of approx. 22,000 ft, about 160 km NNE of Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7473.pdf"
+  },
+  {
+   "id": "aa2013-3-2",
+   "reportNumber": "AA2013-3-2",
+   "kind": "accident",
+   "registration": "N224UA",
+   "date": "2013-03-29",
+   "title": "Boeing 777-200 N224UA At an altitude of approx. 23,000ft, about 150km N of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N224UA.pdf"
+  },
+  {
+   "id": "aa2013-5-1",
+   "reportNumber": "AA2013-5-1",
+   "kind": "accident",
+   "registration": "JA6817",
+   "date": "2013-06-28",
+   "title": "Bell 412EP(Rotorcraft) JA6817 Kawanehon-cho, Haibara-gun, Shizuoka Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6817.pdf"
+  },
+  {
+   "id": "aa2016-6-2",
+   "reportNumber": "AA2016-6-2",
+   "kind": "accident",
+   "registration": "JA610A",
+   "date": "2016-07-28",
+   "title": "Boeing 767-300 JA610A At Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA610A.pdf"
+  },
+  {
+   "id": "aa2013-3-1",
+   "reportNumber": "AA2013-3-1",
+   "kind": "accident",
+   "registration": "JA4135",
+   "date": "2013-03-29",
+   "title": "Cessna 172P JA4135 Ryugasaki Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4135.pdf"
+  },
+  {
+   "id": "aa2013-1-3",
+   "reportNumber": "AA2013-1-3",
+   "kind": "accident",
+   "registration": "JA21KA / JA2376",
+   "date": "2013-01-25",
+   "title": "Scheibe SF25C / Schempp-hirth Discus B JA21KA / JA2376 Adjacent to Oku gliding field, Okayama Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA21KAJA2376.pdf"
+  },
+  {
+   "id": "ai2013-4-2",
+   "reportNumber": "AI2013-4-2",
+   "kind": "serious incident",
+   "registration": "JA109B",
+   "date": "2013-10-25",
+   "title": "Grob G109B JA109B Fujikawa Glider Strip, Shizuoka Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA109B.pdf"
+  },
+  {
+   "id": "aa2014-8-1",
+   "reportNumber": "AA2014-8-1",
+   "kind": "accident",
+   "registration": "JA701J",
+   "date": "2014-12-18",
+   "title": "Boeing 777-200 JA701J On the runway 34L of Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA701J.pdf"
+  },
+  {
+   "id": "aa2013-1-5",
+   "reportNumber": "AA2013-1-5",
+   "kind": "accident",
+   "registration": "JA710H",
+   "date": "2013-01-25",
+   "title": "Eurocopter EC120B (Rotorcraft) JA710H Karifuridake Temporary Helipad, Hokkaido Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA710H.pdf"
+  },
+  {
+   "id": "aa2013-7-1",
+   "reportNumber": "AA2013-7-1",
+   "kind": "accident",
+   "registration": "JA8384",
+   "date": "2013-09-27",
+   "title": "Airbus Industry A320-200 JA8384 On the runway 27 of Sendai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8384.pdf"
+  },
+  {
+   "id": "aa2013-1-2",
+   "reportNumber": "AA2013-1-2",
+   "kind": "accident",
+   "registration": "JA720A",
+   "date": "2013-01-25",
+   "title": "Bombardier DHC-8-315 JA720A Near Kitakojima Island, Okinawa Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA720A.pdf"
+  },
+  {
+   "id": "ai2014-3-1",
+   "reportNumber": "AI2014-3-1",
+   "kind": "serious incident",
+   "registration": "N588HA / JA8356",
+   "date": "2014-06-27",
+   "title": "Boeing 767-300 / Boeing 767-300 N588HA / JA8356 On runway 06R at Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N588HA_JA8356.pdf"
+  },
+  {
+   "id": "aa2013-4-1",
+   "reportNumber": "AA2013-4-1",
+   "kind": "accident",
+   "registration": "JA508A",
+   "date": "2013-04-26",
+   "title": "Eurocopter AS350 B3 JA508A Kiyokawa Village, Aiko-gun, Kanagawa Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA508A.pdf"
+  },
+  {
+   "id": "aa2013-2-1",
+   "reportNumber": "AA2013-2-1",
+   "kind": "accident",
+   "registration": "JA3959",
+   "date": "2013-02-22",
+   "title": "Cessna TU206G JA3959 Chofu Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3959.pdf"
+  },
+  {
+   "id": "aa2013-5-2",
+   "reportNumber": "AA2013-5-2",
+   "kind": "accident",
+   "registration": "JA6522",
+   "date": "2013-06-28",
+   "title": "Eurocopter AS350B3(Rotorcraft) JA6522 Hiketa, Higashikagawa City, Kagawa Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6522.pdf"
+  },
+  {
+   "id": "ai2014-4-2",
+   "reportNumber": "AI2014-4-2",
+   "kind": "serious incident",
+   "registration": "JA16AN",
+   "date": "2014-09-25",
+   "title": "Boeing 737-700 JA16AN At an altitude of 41,000 ft about 69 nm east of Kushimoto, Wakayama Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA16AN.pdf"
+  },
+  {
+   "id": "aa2013-9-1",
+   "reportNumber": "AA2013-9-1",
+   "kind": "accident",
+   "registration": "JA4215",
+   "date": "2013-12-20",
+   "title": "Beechcraft A36 JA4215 Mt. Tsurugi in Memuro-cho, Kasai-gun, Hokkaido",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4215.pdf"
+  },
+  {
+   "id": "aa2013-8-1",
+   "reportNumber": "AA2013-8-1",
+   "kind": "accident",
+   "registration": "JA22DB",
+   "date": "2013-10-25",
+   "title": "Extra EA300/200 JA22DB Suruga Bay(the waters off between the estuaries of Okitsu River and Fuji River)",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA22DB.pdf"
+  },
+  {
+   "id": "aa2013-1-1",
+   "reportNumber": "AA2013-1-1",
+   "kind": "accident",
+   "registration": "JA4123",
+   "date": "2013-03-29",
+   "title": "Socata TB21 JA4123 Tajima Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4123.pdf"
+  },
+  {
+   "id": "aa2012-5-3",
+   "reportNumber": "AA2012-5-3",
+   "kind": "accident",
+   "registration": "JA007J",
+   "date": "2012-06-29",
+   "title": "Robinson R22 Beta (Rotorcraft) JA007J Sabaekoizumi Temporary Heripad, Fukui Pref",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA007J.pdf"
+  },
+  {
+   "id": "aa2012-5-2",
+   "reportNumber": "AA2012-5-2",
+   "kind": "accident",
+   "registration": "JA55DZ",
+   "date": "2012-06-29",
+   "title": "Cessna 208B JA55DZ In the air, about 11,000 ft above Honda Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA55DZ.pdf"
+  },
+  {
+   "id": "ai2013-4-1",
+   "reportNumber": "AI2013-4-1",
+   "kind": "serious incident",
+   "registration": "JA8674",
+   "date": "2013-10-25",
+   "title": "Boeing 767-300 JA8674 About 79km NW of Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8674.pdf"
+  },
+  {
+   "id": "ai2013-1-1",
+   "reportNumber": "AI2013-1-1",
+   "kind": "serious incident",
+   "registration": "JA805K",
+   "date": "2013-02-22",
+   "title": "Bombardier DHC-8-314 JA805K 6,700ft SW of Osaka International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA805K.pdf"
+  },
+  {
+   "id": "aa2012-4-1",
+   "reportNumber": "AA2012-4-1",
+   "kind": "accident",
+   "registration": "JA2168",
+   "date": "2012-04-27",
+   "title": "Sportavia SF25C (Motor Glider, Two-seater) JA2168 Shinshinotsu Gliding Field, Hokkaido Pref",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2168.pdf"
+  },
+  {
+   "id": "ai2014-5-1",
+   "reportNumber": "AI2014-5-1",
+   "kind": "serious incident",
+   "registration": "JA03HC",
+   "date": "2014-11-27",
+   "title": "Saab 340B JA03HC Above Okushiri Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA03HC.pdf"
+  },
+  {
+   "id": "ai2012-3-1",
+   "reportNumber": "AI2012-3-1",
+   "kind": "serious incident",
+   "registration": "JA844C / JA602A",
+   "date": "2012-04-27",
+   "title": "Bombardier DHC-8-4-2 / Boeing 767-300 JA844C / JA602A About 3km NW of Fukuoka Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA844C_JA602A.pdf"
+  },
+  {
+   "id": "aa2012-5-4",
+   "reportNumber": "AA2012-5-4",
+   "kind": "accident",
+   "registration": "JA8569",
+   "date": "2012-06-29",
+   "title": "Boeing 767-300 JA8569 27 nm ESE of Kushimoto",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8569.pdf"
+  },
+  {
+   "id": "aa2012-7-1",
+   "reportNumber": "AA2012-7-1",
+   "kind": "accident",
+   "registration": "JA33UK",
+   "date": "2012-09-28",
+   "title": "Cessna 172S JA33UK Kumamoto Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA33UK.pdf"
+  },
+  {
+   "id": "aa2012-1-1",
+   "reportNumber": "AA2012-1-1",
+   "kind": "accident",
+   "registration": "JA8828",
+   "date": "2012-01-27",
+   "title": "Fairchild Swearingen SA226-AT JA8828 Yao Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8828.pdf"
+  },
+  {
+   "id": "aa2012-7-2",
+   "reportNumber": "AA2012-7-2",
+   "kind": "accident",
+   "registration": "JA701M",
+   "date": "2012-09-28",
+   "title": "Piper PA-46-350P JA701M Approximately 14km NE of Kumamoto Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA701M.pdf"
+  },
+  {
+   "id": "ai2012-6-1",
+   "reportNumber": "AI2012-6-1",
+   "kind": "serious incident",
+   "registration": "HL7517 and JA8998",
+   "date": "2012-08-31",
+   "title": "Boeing 737-400 and Boeing 737-400 HL7517 and JA8998 Fukuoka Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7517_JA8998.pdf"
+  },
+  {
+   "id": "ai2012-4-1",
+   "reportNumber": "AI2012-4-1",
+   "kind": "serious incident",
+   "registration": "N482EV",
+   "date": "2012-05-25",
+   "title": "Boeing 747-200 N482EV About 4 nm Southwest of Chubu Centrair International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N482EV.pdf"
+  },
+  {
+   "id": "aa2012-5-1",
+   "reportNumber": "AA2012-5-1",
+   "kind": "accident",
+   "registration": "JA4167",
+   "date": "2012-06-29",
+   "title": "Beechcraft A36 JA4167 Miyazaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4167.pdf"
+  },
+  {
+   "id": "ai2012-1-2",
+   "reportNumber": "AI2012-1-2",
+   "kind": "serious incident",
+   "registration": "JA55AN",
+   "date": "2012-01-27",
+   "title": "Boeing 737-800 JA55AN About 30 km east of Asahikawa City, Hokkaido Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA55AN.pdf"
+  },
+  {
+   "id": "ai2012-2-1",
+   "reportNumber": "AI2012-2-1",
+   "kind": "serious incident",
+   "registration": "JA3818",
+   "date": "2012-03-30",
+   "title": "Cessna TU 206G JA3818 2km SE of Yokota Airfield",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3818.pdf"
+  },
+  {
+   "id": "aa2013-1-4",
+   "reportNumber": "AA2013-1-4",
+   "kind": "accident",
+   "registration": "JA9635",
+   "date": "2013-01-25",
+   "title": "Aerospatiale AS332L (Rotorcraft) JA9635 Near Kigensugi Cedar Tree, Yakushima-town, Kagoshima Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9635.pdf"
+  },
+  {
+   "id": "ai2011-6-1",
+   "reportNumber": "AI2011-6-1",
+   "kind": "serious incident",
+   "registration": "A7BAE",
+   "date": "2011-09-30",
+   "title": "Boeing 777-300 A7BAE Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/A7BAE.pdf"
+  },
+  {
+   "id": "aa2012-3-1",
+   "reportNumber": "AA2012-3-1",
+   "kind": "accident",
+   "registration": "JA6796",
+   "date": "2012-03-30",
+   "title": "Bell 412EP JA6796 Near Sanagijima, Kagawa Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6796.pdf"
+  },
+  {
+   "id": "ai2012-5-1",
+   "reportNumber": "AI2012-5-1",
+   "kind": "serious incident",
+   "registration": "JA002D",
+   "date": "2012-06-29",
+   "title": "McDonnell Douglas MD-90-30 JA002D 11km west of Sendai Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA002D.pdf"
+  },
+  {
+   "id": "aa2011-6-1",
+   "reportNumber": "AA2011-6-1",
+   "kind": "accident",
+   "registration": "JA22NE",
+   "date": "2011-09-30",
+   "title": "Robinson R22 Beta (Rotorcraft) JA22NE Yamaga City, Kumamoto Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA22NE.pdf"
+  },
+  {
+   "id": "aa2012-6-1",
+   "reportNumber": "AA2012-6-1",
+   "kind": "accident",
+   "registration": "JA3902",
+   "date": "2012-07-27",
+   "title": "Cessna TU206G JA3902 In the mountains east of Mt. Iwabe-dake, Hokkaido Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3902.pdf"
+  },
+  {
+   "id": "ai2012-1-1",
+   "reportNumber": "AI2012-1-1",
+   "kind": "serious incident",
+   "registration": "N219UA",
+   "date": "2012-01-27",
+   "title": "Boeing 777-200 N219UA About 46 km ESE of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N219UA.pdf"
+  },
+  {
+   "id": "aa2012-2-2",
+   "reportNumber": "AA2012-2-2",
+   "kind": "accident",
+   "registration": "JA31TM (Rotorcraft)",
+   "date": "2012-02-24",
+   "title": "Eurocopter AS365N3 JA31TM (Rotorcraft) Mountainous area in Otaki",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA31TM.pdf"
+  },
+  {
+   "id": "aa2011-3-1",
+   "reportNumber": "AA2011-3-1",
+   "kind": "accident",
+   "registration": "JA80DG",
+   "date": "2011-03-25",
+   "title": "DG-800B JA80DG Hokuei Town, Tohaku District, Tottori Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA80DG.pdf"
+  },
+  {
+   "id": "aa2011-7-2",
+   "reportNumber": "AA2011-7-2",
+   "kind": "accident",
+   "registration": "JA2553",
+   "date": "2011-10-28",
+   "title": "Valentine Taifun 17EⅡ JA2553 Takasu Gliding Field, Mie Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2553.pdf"
+  },
+  {
+   "id": "ai2011-5-1",
+   "reportNumber": "AI2011-5-1",
+   "kind": "serious incident",
+   "registration": "JA01KZ",
+   "date": "2011-08-26",
+   "title": "Boeing 747-400F JA01KZ Runway of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA01KZ.pdf"
+  },
+  {
+   "id": "aa2011-2-2",
+   "reportNumber": "AA2011-2-2",
+   "kind": "accident",
+   "registration": "JA4165",
+   "date": "2011-02-25",
+   "title": "Beechcraft A36 JA4165 Runway of Kagoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4165.pdf"
+  },
+  {
+   "id": "aa2011-3-2",
+   "reportNumber": "AA2011-3-2",
+   "kind": "accident",
+   "registration": "HL7763",
+   "date": "2011-03-25",
+   "title": "Airbus A321-200 HL7763 Runway 06L of Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7763.pdf"
+  },
+  {
+   "id": "ai2010-4-1",
+   "reportNumber": "AI2010-4-1",
+   "kind": "serious incident",
+   "registration": "JA4058",
+   "date": "2010-05-28",
+   "title": "Piper PA-46-310P JA4058 Tokushima Aerodrome",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4058.pdf"
+  },
+  {
+   "id": "aa2010-6-2",
+   "reportNumber": "AA2010-6-2",
+   "kind": "accident",
+   "registration": "JA4079",
+   "date": "2010-06-25",
+   "title": "Piper PA-28R-201T JA4079 Matsuyama Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4079.pdf"
+  },
+  {
+   "id": "aa2011-7-1",
+   "reportNumber": "AA2011-7-1",
+   "kind": "accident",
+   "registration": "JA96GF",
+   "date": "2011-10-28",
+   "title": "Bell412EP JA96GF Okuhotaka-dake",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA96GF.pdf"
+  },
+  {
+   "id": "aa2010-4-1",
+   "reportNumber": "AA2010-4-1",
+   "kind": "accident",
+   "registration": "JA33TH",
+   "date": "2010-04-23",
+   "title": "Robinson R44(Rotorcraft) JA33TH Shimizu-ku, Shizuoka City, Shizuoka Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA33TH.pdf"
+  },
+  {
+   "id": "aa2011-4-2",
+   "reportNumber": "AA2011-4-2",
+   "kind": "accident",
+   "registration": "JA56AN",
+   "date": "2011-04-22",
+   "title": "Boeing 737-800 JA56AN Runway 22 of Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA56AN.pdf"
+  },
+  {
+   "id": "aa2010-3-2",
+   "reportNumber": "AA2010-3-2",
+   "kind": "accident",
+   "registration": "JA9690",
+   "date": "2010-03-26",
+   "title": "Aerospatiale AS332L(Rotorcraft) JA9690 Imazu-cho, Takashima City, Shiga Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9690_090803.pdf"
+  },
+  {
+   "id": "ai2010-5-1",
+   "reportNumber": "AI2010-5-1",
+   "kind": "serious incident",
+   "registration": "JA8499 and JA844C",
+   "date": "2010-07-30",
+   "title": "Douglas DC-9-81 and Bombardier DHC-8-402 JA8499 and JA844C Osaka International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8499_JA844C.pdf"
+  },
+  {
+   "id": "aa2011-2-1",
+   "reportNumber": "AA2011-2-1",
+   "kind": "accident",
+   "registration": "JA32CT",
+   "date": null,
+   "title": "Robinson R44Ⅱ(Rotorcraft) JA32CT About 15km SE of Tajima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA32CT.pdf"
+  },
+  {
+   "id": "ai2011-3-1",
+   "reportNumber": "AI2011-3-1",
+   "kind": "serious incident",
+   "registration": "HL7240",
+   "date": null,
+   "title": "Airbus Industry A300B4-600R HL7240 Over the vicinity of Hikari City, Yamaguchi Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7240.pdf"
+  },
+  {
+   "id": "aa2010-11-1",
+   "reportNumber": "AA2010-11-1",
+   "kind": "accident",
+   "registration": "JA7987",
+   "date": "2010-11-26",
+   "title": "Robinson R22 Beta JA7987 Near runway 27 of Yao Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA7987.pdf"
+  },
+  {
+   "id": "ai2013-3-1",
+   "reportNumber": "AI2013-3-1",
+   "kind": "serious incident",
+   "registration": "JA135E",
+   "date": "2013-09-27",
+   "title": "Eurocopter EC135T2 JA135E Over the sea about 6nm northwest of Kerama Island",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA135E.pdf"
+  },
+  {
+   "id": "ai2010-6-1",
+   "reportNumber": "AI2010-6-1",
+   "kind": "serious incident",
+   "registration": "JA847C",
+   "date": "2010-08-27",
+   "title": "Bombardier DHC-8-402 JA847C Approximately 6km NNW of Tanegashima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA847C.pdf"
+  },
+  {
+   "id": "aa2013-4-2",
+   "reportNumber": "AA2013-4-2",
+   "kind": "accident",
+   "registration": "N526FE",
+   "date": "2013-04-26",
+   "title": "McDonnell Douglas MD-11F N526FE Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N526FE.pdf"
+  },
+  {
+   "id": "aa2010-7-1",
+   "reportNumber": "AA2010-7-1",
+   "kind": "accident",
+   "registration": "FGSPD",
+   "date": "2010-07-30",
+   "title": "Boeing 777-200 FGSPD About 21km SE of Niigata Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/FGSPD.pdf"
+  },
+  {
+   "id": "aa2011-8-1",
+   "reportNumber": "AA2011-8-1",
+   "kind": "accident",
+   "registration": "N676NW",
+   "date": "2011-12-16",
+   "title": "Boeing 747-400 N676NW 174km SSW of Narita international Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N676NW.pdf"
+  },
+  {
+   "id": "aa2010-1-1",
+   "reportNumber": "AA2010-1-1",
+   "kind": "accident",
+   "registration": "JA6055",
+   "date": "2010-01-29",
+   "title": "Bell 206L-3(Rotorcraft) JA6055 Minakami-machi, Tone-gun, Gunma Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6055.pdf"
+  },
+  {
+   "id": "aa2009-8-2",
+   "reportNumber": "AA2009-8-2",
+   "kind": "accident",
+   "registration": "JA2382",
+   "date": "2009-09-18",
+   "title": "Alexander Schleicher ASK23B JA2382 Fujioka Town, Shimotsuga County, Tochigi Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2382.pdf"
+  },
+  {
+   "id": "aa2010-12-1",
+   "reportNumber": "AA2010-12-1",
+   "kind": "accident",
+   "registration": "JA6713",
+   "date": "2010-12-17",
+   "title": "Bell 412 JA6713 Miyakojima City, Okinawa Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6713.pdf"
+  },
+  {
+   "id": "aa2009-9-2",
+   "reportNumber": "AA2009-9-2",
+   "kind": "accident",
+   "registration": "JA6117",
+   "date": "2009-10-30",
+   "title": "Aerospatiale SA315B Alouette III(Rotorcraft) JA6117 Tazawako Obonai Temporary Helibase, Semboku City, Akita Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6117.pdf"
+  },
+  {
+   "id": "aa2010-6-1",
+   "reportNumber": "AA2010-6-1",
+   "kind": "accident",
+   "registration": "JA5327",
+   "date": null,
+   "title": "Beechcraft-58 JA5327 Takamatsu Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA5327.pdf"
+  },
+  {
+   "id": "ai2009-5-1",
+   "reportNumber": "AI2009-5-1",
+   "kind": "serious incident",
+   "registration": "JA4140",
+   "date": "2009-06-26",
+   "title": "Piper PA-46-310P JA4140 Yamaguchi-Ube Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4140.pdf"
+  },
+  {
+   "id": "ai2010-1-1",
+   "reportNumber": "AI2010-1-1",
+   "kind": "serious incident",
+   "registration": "VT-EPW (India)",
+   "date": "2010-01-29",
+   "title": "Boeing 747-337(Combi) VT-EPW (India) Approximately 10km South of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/VT-EPW.pdf"
+  },
+  {
+   "id": "aa2009-10-1",
+   "reportNumber": "AA2009-10-1",
+   "kind": "accident",
+   "registration": "JA3721",
+   "date": "2009-11-27",
+   "title": "Cessna TU206F JA3721 Shiki-cho, Yao City, Osaka Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3721.pdf"
+  },
+  {
+   "id": "ai2010-2-1",
+   "reportNumber": "AI2010-2-1",
+   "kind": "serious incident",
+   "registration": "JA848C",
+   "date": "2010-02-26",
+   "title": "Bombardier DHC-8-402 JA848C Osaka International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA848C.pdf"
+  },
+  {
+   "id": "ai2010-3-1",
+   "reportNumber": "AI2010-3-1",
+   "kind": "serious incident",
+   "registration": "VN-146 (Viet Nam)",
+   "date": "2010-04-23",
+   "title": "Boeing 777-200 VN-146 (Viet Nam) Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/VN-A146.pdf"
+  },
+  {
+   "id": "aa2010-3-1",
+   "reportNumber": "AA2010-3-1",
+   "kind": "accident",
+   "registration": "JA4106",
+   "date": "2010-03-26",
+   "title": "Socata TB10 JA4106 Nagasaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA4106.pdf"
+  },
+  {
+   "id": "aa2009-6-1",
+   "reportNumber": "AA2009-6-1",
+   "kind": "accident",
+   "registration": "JA2130",
+   "date": "2009-07-31",
+   "title": "Alexander Schleicher ASK13 JA2130 Yomiuri Otone Gliding Field, Otone-machi, Saitama Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2130.pdf"
+  },
+  {
+   "id": "aa2009-5-1",
+   "reportNumber": "AA2009-5-1",
+   "kind": "accident",
+   "registration": "JA9755",
+   "date": "2009-06-26",
+   "title": "Aerospatiale AS350B(Rotorcraft) JA9755 Sea Surface off Cape Omasaki, Aomori Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9755.pdf"
+  },
+  {
+   "id": "aa2009-1-1",
+   "reportNumber": "AA2009-1-1",
+   "kind": "accident",
+   "registration": "JA2569",
+   "date": "2009-01-23",
+   "title": "Grob G109B JA2569 Hida Temporary Operation Site (Hida Airpark), Takayama City, Gifu, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2569-2009-1.pdf"
+  },
+  {
+   "id": "ai2009-1-2",
+   "reportNumber": "AI2009-1-2",
+   "kind": "serious incident",
+   "registration": "JA8904 and JA8020",
+   "date": "2009-01-23",
+   "title": "Boeing 747-400D and Douglas MD-90-30 JA8904 and JA8020 New Chitose Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8904_JA8020.pdf"
+  },
+  {
+   "id": "aa2009-9-1",
+   "reportNumber": "AA2009-9-1",
+   "kind": "accident",
+   "registration": "B2906",
+   "date": "2009-10-30",
+   "title": "Boeing 737-300 B2906 Above Matsue City, Shimane Pref., Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B2906.pdf"
+  },
+  {
+   "id": "ai2009-6-1",
+   "reportNumber": "AI2009-6-1",
+   "kind": "serious incident",
+   "registration": "JA001C",
+   "date": "2009-08-28",
+   "title": "SAAB-Scania SAAB 340B JA001C Near the Runway at Izumo Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA001C.pdf"
+  },
+  {
+   "id": "aa2011-4-1",
+   "reportNumber": "AA2011-4-1",
+   "kind": "accident",
+   "registration": "JA31NH",
+   "date": "2011-04-22",
+   "title": "Eurocopter EC135T2 JA31NH Shizuoka City, Shizuoka Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA31NH.pdf"
+  },
+  {
+   "id": "ai2009-3-1",
+   "reportNumber": "AI2009-3-1",
+   "kind": "serious incident",
+   "registration": "B2294 and JA8394",
+   "date": "2009-03-27",
+   "title": "Airbus A319 and Airbus Industry A320-200 B2294 and JA8394 Chubu Centrair International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B2294_JA8394.pdf"
+  },
+  {
+   "id": "aa2008-01-1",
+   "reportNumber": "AA2008-01-1",
+   "kind": "accident",
+   "registration": "JA611J",
+   "date": "2008-12-19",
+   "title": "Boeing 767-300 JA611J Approximately 75km SE of Narita International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA611J.pdf"
+  },
+  {
+   "id": "aa2009-2-1",
+   "reportNumber": "AA2009-2-1",
+   "kind": "accident",
+   "registration": "JA102D",
+   "date": "2009-01-30",
+   "title": "Robinson R22 BETA JA102D Sakai City, Osaka, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA102D.pdf"
+  },
+  {
+   "id": "ai2009-2-1",
+   "reportNumber": "AI2009-2-1",
+   "kind": "serious incident",
+   "registration": "CFMWP and JA8236",
+   "date": "2009-02-27",
+   "title": "Boeing 767-300 and Boeing 767-300 CFMWP and JA8236 Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/CFMWPJA8236.pdf"
+  },
+  {
+   "id": "aa2009-7-2",
+   "reportNumber": "AA2009-7-2",
+   "kind": "accident",
+   "registration": "B18616",
+   "date": "2009-08-28",
+   "title": "Boeing 737-800 B18616 Spot 41 at Naha Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/B18616.pdf"
+  },
+  {
+   "id": "aa2008-9-1",
+   "reportNumber": "AA2008-9-1",
+   "kind": "accident",
+   "registration": "JA9991",
+   "date": "2008-08-29",
+   "title": "Bell 412(Rotorcraft) JA9991 Approximately 1.3km N of Nakatsugawa Temporary Helipad, Nakatsugawa City, Gifu Pref.",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9991.pdf"
+  },
+  {
+   "id": "aa2008-1-1",
+   "reportNumber": "AA2008-1-1",
+   "kind": "accident",
+   "registration": "JA2409",
+   "date": "2008-01-25",
+   "title": "Alexander Schleicher ASK23B JA2409 Nagano city, Nagano, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA2409.pdf"
+  },
+  {
+   "id": "aa2008-5-1",
+   "reportNumber": "AA2008-5-1",
+   "kind": "accident",
+   "registration": "JA849A",
+   "date": "2008-05-28",
+   "title": "Bombardier DHC-8-402 JA849A Kochi Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA849A.pdf"
+  },
+  {
+   "id": "ai2008-1-1",
+   "reportNumber": "AI2008-1-1",
+   "kind": "serious incident",
+   "registration": "9M-TGS",
+   "date": "2008-02-29",
+   "title": "McDonnell Douglas MD-11F 9M-TGS 30km SW of Cape Ashizuri, Kochi, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/9M-TGS.pdf"
+  },
+  {
+   "id": "ai2008-01-1",
+   "reportNumber": "AI2008-01-1",
+   "kind": "serious incident",
+   "registration": "HL7724",
+   "date": "2008-11-28",
+   "title": "Boeing 737-900 HL7724 Akita Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/HL7724.pdf"
+  },
+  {
+   "id": "aa2007-4-1",
+   "reportNumber": "AA2007-4-1",
+   "kind": "accident",
+   "registration": "JA3743",
+   "date": "2007-05-25",
+   "title": "Piper PA-28R-200 JA3743 Fukushima City, Fukushima, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3743.pdf"
+  },
+  {
+   "id": "aa2007-2-4",
+   "reportNumber": "AA2007-2-4",
+   "kind": "accident",
+   "registration": "JA203X",
+   "date": "2007-03-30",
+   "title": "Aeromot-Industria Mecanico Metalurgica AMT-200 JA203X Miho Airstrip, Shizuoka City, Shizuoka, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA203X.pdf"
+  },
+  {
+   "id": "ai2008-3-1",
+   "reportNumber": "AI2008-3-1",
+   "kind": "serious incident",
+   "registration": "JA8419",
+   "date": "2008-06-27",
+   "title": "Boeing 737-500 JA8419 Approximately 60NM SE of Kushimoto VORTAC",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8419.pdf"
+  },
+  {
+   "id": "aa2007-2-2",
+   "reportNumber": "AA2007-2-2",
+   "kind": "accident",
+   "registration": "JA8576",
+   "date": "2007-03-30",
+   "title": "Cessna 560 JA8576 Over Tokyo Bay, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8576.pdf"
+  },
+  {
+   "id": "aa2007-7-1",
+   "reportNumber": "AA2007-7-1",
+   "kind": "accident",
+   "registration": "JA201X",
+   "date": "2007-12-21",
+   "title": "Aeromot Industria Mecanico-Metalurgica AMT-200 JA201X Tajima Aerodrome",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA201X.pdf"
+  },
+  {
+   "id": "aa2006-5-1",
+   "reportNumber": "AA2006-5-1",
+   "kind": "accident",
+   "registration": "JA8669",
+   "date": "2006-11-24",
+   "title": "Boeing 767-300 JA8669 Approximately 18km north of Matsuyama Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8669.pdf"
+  },
+  {
+   "id": "ai2009-1-1",
+   "reportNumber": "AI2009-1-1",
+   "kind": "serious incident",
+   "registration": "JA767B",
+   "date": "2009-01-23",
+   "title": "Boeing 767-300 JA767B Over Kagoshima Airport Runway",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA767B.pdf"
+  },
+  {
+   "id": "aa2006-4-3",
+   "reportNumber": "AA2006-4-3",
+   "kind": "accident",
+   "registration": "G-KIRK",
+   "date": "2006-09-29",
+   "title": "Piper J3C-65 G-KIRK Kanazawa city, Ishikawa, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/G-KIRK.pdf"
+  },
+  {
+   "id": "aa2006-3-5",
+   "reportNumber": "AA2006-3-5",
+   "kind": "accident",
+   "registration": "JA9690",
+   "date": "2006-07-28",
+   "title": "Aerospatiale AS332L JA9690 Unazuki, Toyama, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9690.pdf"
+  },
+  {
+   "id": "aa2006-3-7",
+   "reportNumber": "AA2006-3-7",
+   "kind": "accident",
+   "registration": "JA6119",
+   "date": "2006-07-28",
+   "title": "Aerospatiale SA315B ALOUETTE III JA6119 Misugi village, Ichisi district, Mie, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6119.pdf"
+  },
+  {
+   "id": "ai2006-4-1",
+   "reportNumber": "AI2006-4-1",
+   "kind": "serious incident",
+   "registration": "JA102A",
+   "date": "2006-07-28",
+   "title": "Airbus Industriie A321 - 131 JA102A Approximatery 90km ESE of Chubu International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA102A.pdf"
+  },
+  {
+   "id": "aa2008-3-1",
+   "reportNumber": "AA2008-3-1",
+   "kind": "accident",
+   "registration": "VH-QPE",
+   "date": "2008-03-28",
+   "title": "Airbus Industriie A330-303 VH-QPE Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/VH-QPE.pdf"
+  },
+  {
+   "id": "ai2007-2-1",
+   "reportNumber": "AI2007-2-1",
+   "kind": "serious incident",
+   "registration": "N714CK",
+   "date": "2007-05-25",
+   "title": "Boeing 747-200B N714CK Approximately 3km South of New Chitose Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N714CK.pdf"
+  },
+  {
+   "id": "ai2009-4-1",
+   "reportNumber": "AI2009-4-1",
+   "kind": "serious incident",
+   "registration": "JA8986",
+   "date": "2009-05-29",
+   "title": "Boeing 767-300 JA8986 Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8986.pdf"
+  },
+  {
+   "id": "ai2007-1-2",
+   "reportNumber": "AI2007-1-2",
+   "kind": "serious incident",
+   "registration": "JA8072",
+   "date": "2007-03-30",
+   "title": "Boeing 747-400 JA8072 370km SE of New Chitose Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8072.pdf"
+  },
+  {
+   "id": "aa2007-3-1",
+   "reportNumber": "AA2007-3-1",
+   "kind": "accident",
+   "registration": "JA11PC",
+   "date": "2007-04-27",
+   "title": "Agusta A109K2 JA11PC Shimizu-ku, Shizuoka city, Shizuoka, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA11PC.pdf"
+  },
+  {
+   "id": "aa2006-1-3",
+   "reportNumber": "AA2006-1-3",
+   "kind": "accident",
+   "registration": "JA6903",
+   "date": "2005-12-21",
+   "title": "Sikorsky S-76C JA6903 About 9km SE off Konosehana, Sado island, Niigata, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6903.pdf"
+  },
+  {
+   "id": "ai2007-1-1",
+   "reportNumber": "AI2007-1-1",
+   "kind": "serious incident",
+   "registration": "JA841A",
+   "date": "2007-03-30",
+   "title": "Bombardier DHC-8-402 JA841A Kochi Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA841A.pdf"
+  },
+  {
+   "id": "ai2005-5-2",
+   "reportNumber": "AI2005-5-2",
+   "kind": "serious incident",
+   "registration": "JA3683",
+   "date": "2005-09-30",
+   "title": "Beechcraft C-23 JA3683 6km NNE of Nagasaki Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA3683.pdf"
+  },
+  {
+   "id": "aa2007-1-2",
+   "reportNumber": "AA2007-1-2",
+   "kind": "accident",
+   "registration": "JA6757",
+   "date": "2007-01-26",
+   "title": "Mcdonnell Douglas MD900 JA6757 Atsugi Airfield, Ayase-city, Kanagawa, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6757.pdf"
+  },
+  {
+   "id": "ai2007-3-1",
+   "reportNumber": "AI2007-3-1",
+   "kind": "serious incident",
+   "registration": "JA6114",
+   "date": "2007-11-30",
+   "title": "Bell 206L-3 JA6114 Kamikawachi-cho, Kawachi-gun, Tochigi, Japan and Utsunomiya Aerodrome, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA6114.pdf"
+  },
+  {
+   "id": "ai2006-2-2",
+   "reportNumber": "AI2006-2-2",
+   "kind": "serious incident",
+   "registration": "N645NW",
+   "date": "2006-03-31",
+   "title": "Boeing 747-200B N645NW Kansai International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/N645NW.pdf"
+  },
+  {
+   "id": "aa2005-2-2",
+   "reportNumber": "AA2005-2-2",
+   "kind": "accident",
+   "registration": "JA9445",
+   "date": null,
+   "title": "Aerospacial AS350B JA9445 Yamagata Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA9445.pdf"
+  },
+  {
+   "id": "ai2005-1-1",
+   "reportNumber": "AI2005-1-1",
+   "kind": "serious incident",
+   "registration": "JA705A",
+   "date": null,
+   "title": "Boeing 777-200 JA705A Over the South China Sea 700km ENE of Singapore",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA705A.pdf"
+  },
+  {
+   "id": "aa2006-3-4",
+   "reportNumber": "AA2006-3-4",
+   "kind": "accident",
+   "registration": "JA8297",
+   "date": null,
+   "title": "Douglas DC-9-81 JA8297 Tokunoshima Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8297.pdf"
+  },
+  {
+   "id": "aa2004-2-3",
+   "reportNumber": "AA2004-2-3",
+   "kind": "accident",
+   "registration": "RA2821K",
+   "date": "2004-07-30",
+   "title": "Sukhoi SU-26 RA2821K Aerial Circuit in Motegi town, Haga county, Tochigi, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/RA2821K.pdf"
+  },
+  {
+   "id": "aa2004-2-2",
+   "reportNumber": "AA2004-2-2",
+   "kind": "accident",
+   "registration": "JA8191",
+   "date": "2004-07-30",
+   "title": "Boeing 747-200F JA8191 New Tokyo International Airport",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8191.pdf"
+  },
+  {
+   "id": "aa2004-4-3",
+   "reportNumber": "AA2004-4-3",
+   "kind": "accident",
+   "registration": "JA8604",
+   "date": "2004-09-24",
+   "title": "Gulfstream Commander 695 JA8604 Ibaraki, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8604.pdf"
+  },
+  {
+   "id": "aa2006-1-2",
+   "reportNumber": "AA2006-1-2",
+   "kind": "accident",
+   "registration": "JA8903",
+   "date": "2006-01-27",
+   "title": "Boeing 747-400D JA8903 8NM SE of Hamamatsu city, Shizuoka, Japan",
+   "pageUrl": null,
+   "pdfUrl": "https://jtsb.mlit.go.jp/eng-air_report/JA8903.pdf"
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "count": 10,
+ "rows": [
+  {
+   "id": "di-25-001246",
+   "reportNumber": "DI-25-001246",
+   "agency": "Veterans Affairs",
+   "date": "2026-11-02",
+   "title": "DI-25-001246 Veterans Affairs",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/agency-report-di-25-001246.pdf",
+   "files": 3
+  },
+  {
+   "id": "di-25-001991",
+   "reportNumber": "DI-25-001991",
+   "agency": "Veterans Affairs",
+   "date": "2026-10-22",
+   "title": "DI-25-001991 Veterans Affairs",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/docs/di-25-001991-agency-report_redacted.pdf",
+   "files": 3
+  },
+  {
+   "id": "di-22-000590",
+   "reportNumber": "DI-22-000590",
+   "agency": "Other/Independent Agency",
+   "date": "2026-08-28",
+   "title": "DI-22-000590 Other/Independent Agency",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/docs/agency-report-di-22-000590.pdf",
+   "files": 3
+  },
+  {
+   "id": "di-25-002034",
+   "reportNumber": "DI-25-002034",
+   "agency": "Veterans Affairs",
+   "date": "2026-07-08",
+   "title": "DI-25-002034 Veterans Affairs",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/cases/agency-report-osc-file-no-di-25-002034-redacted.pdf",
+   "files": 3
+  },
+  {
+   "id": "di-24-000271",
+   "reportNumber": "DI-24-000271",
+   "agency": "Defense/Army",
+   "date": "2026-06-16",
+   "title": "DI-24-000271 Defense/Army",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/cases/di-24-000271-agency-report.pdf",
+   "files": 3
+  },
+  {
+   "id": "di-25-000151",
+   "reportNumber": "DI-25-000151",
+   "agency": "Defense/Army",
+   "date": "2026-06-15",
+   "title": "DI-25-000151 Defense/Army",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/cases/redacted-agency-report-di-25-000151.pdf",
+   "files": 3
+  },
+  {
+   "id": "di-24-000830",
+   "reportNumber": "DI-24-000830",
+   "agency": "Education",
+   "date": "2026-06-09",
+   "title": "DI-24-000830 Education",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/cases/di-24-000830-agency-report.pdf",
+   "files": 4
+  },
+  {
+   "id": "di-24-000713",
+   "reportNumber": "DI-24-000713",
+   "agency": "Defense/Army",
+   "date": "2026-06-01",
+   "title": "DI-24-000713 Defense/Army",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/cases/di-24-000713-agency-report-redacted.pdf",
+   "files": 8
+  },
+  {
+   "id": "di-24-000819",
+   "reportNumber": "DI-24-000819",
+   "agency": "Veterans Affairs",
+   "date": "2026-05-27",
+   "title": "DI-24-000819 Veterans Affairs",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/cases/di-24-000819-agency-report_redacted.pdf",
+   "files": 3
+  },
+  {
+   "id": "di-25-000591",
+   "reportNumber": "DI-25-000591",
+   "agency": "Homeland Security",
+   "date": "2026-05-26",
+   "title": "DI-25-000591 Homeland Security",
+   "pageUrl": null,
+   "pdfUrl": "https://osc.gov/~assets/cases/redacted-agency-report-di-25-000591.pdf",
+   "files": 4
+  }
+ ]
+}
