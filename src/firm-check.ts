@@ -145,7 +145,7 @@ function asList(value: unknown): Record<string, unknown>[] {
 }
 
 function haystack(row: Record<string, unknown>): string {
-  // kind, citation, caseNo, and documentId stay aligned with searchCatalogRows. Do not add letter/order bodies.
+  // kind, citation, caseNo, and documentId stay aligned with searchCatalogRows. Do not add letter/order bodies or sourceUrl.
   return [
     row.id,
     row.accession,
@@ -177,7 +177,6 @@ function haystack(row: Record<string, unknown>): string {
     row.publishedOn,
     row.recordDate,
     row.datePublished,
-    row.sourceUrl,
   ]
     .map((value) => str(value).toLowerCase())
     .join(" ");

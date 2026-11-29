@@ -89,6 +89,9 @@ export const EXTRACTED_BODY_SKUS = [
   "ferc-issuances",
   "cftc-reparations",
   "msha-fatals",
+  "pma-ssed",
+  "cber-reviews",
+  "niosh-fffipp",
 ] as const;
 
 export type ExtractedBodySku = (typeof EXTRACTED_BODY_SKUS)[number];
@@ -201,6 +204,9 @@ export const MSPB_DECISIONS_TYPE = "mspb-decisions";
 export const FERC_ISSUANCES_TYPE = "ferc-issuances";
 export const CFTC_REPARATIONS_TYPE = "cftc-reparations";
 export const MSHA_FATALS_TYPE = "msha-fatals";
+export const PMA_SSED_TYPE = "pma-ssed";
+export const CBER_REVIEWS_TYPE = "cber-reviews";
+export const NIOSH_FFFIPP_TYPE = "niosh-fffipp";
 export const CFPB_ORDER_TYPE = "cfpb-order";
 export const OFAC_ORDER_TYPE = "ofac-order";
 export const FRB_ORDER_TYPE = "frb-order";
@@ -285,6 +291,10 @@ export const MSPB_DECISIONS_SOURCE =
 export const FERC_ISSUANCES_SOURCE = "https://elibrary.ferc.gov/eLibrarywebapi/api/Search/AdvancedSearch";
 export const CFTC_REPARATIONS_SOURCE = "https://www.cftc.gov/LawRegulation/Dispositions/index.htm";
 export const MSHA_FATALS_SOURCE = "https://www.msha.gov/data-and-reports/fatality-reports/search";
+export const PMA_SSED_SOURCE = "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm";
+export const CBER_REVIEWS_SOURCE =
+  "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals";
+export const NIOSH_FFFIPP_SOURCE = "https://www.cdc.gov/niosh/firefighters/fffipp/";
 export const CFPB_ORDER_SOURCE = "https://www.consumerfinance.gov/enforcement/actions/";
 export const OFAC_ORDER_SOURCE = "https://ofac.treasury.gov/civil-penalties-and-enforcement-information";
 export const FRB_ORDER_SOURCE = "https://www.federalreserve.gov/supervisionreg/enforcementactions.htm";
@@ -633,8 +643,8 @@ export function searchCatalogRows(rows: Record<string, unknown>[], q: string): R
   const needle = q.trim().toLowerCase();
   if (!needle) return rows;
   return rows.filter((row) => {
-    // kind, citation, caseNo, and documentId match firm-check. Letter/order bodies stay off this haystack.
-    const hay = [row.id, row.accession, row.docket, row.dockets, row.citation, row.caseNo, row.documentId, row.kind, row.orderKind, row.library, row.firm, row.institution, row.bank, row.creditUnion, row.subject, row.title, row.name, row.substance, row.urn, row.provider, row.permit, row.country, row.post, row.reportNumber, row.aircraft, row.registration, row.lease, row.areaBlock, row.accidentType, row.mine, row.operator, row.state, row.sector, row.classification, row.accidentDate, row.reportDate, row.date, row.issuedOn, row.publishedOn, row.inspectedOn, row.recordDate, row.sourceUrl]
+    // kind, citation, caseNo, and documentId match firm-check. Letter/order bodies and official document URLs stay off this haystack.
+    const hay = [row.id, row.accession, row.docket, row.dockets, row.citation, row.caseNo, row.documentId, row.kind, row.orderKind, row.library, row.firm, row.institution, row.bank, row.creditUnion, row.subject, row.title, row.name, row.device, row.applicant, row.pmaNumber, row.productCode, row.application, row.sponsor, row.substance, row.urn, row.provider, row.permit, row.country, row.post, row.reportNumber, row.aircraft, row.registration, row.lease, row.areaBlock, row.accidentType, row.mine, row.operator, row.state, row.sector, row.classification, row.accidentDate, row.reportDate, row.date, row.issuedOn, row.publishedOn, row.inspectedOn, row.recordDate]
       .map((value) => str(value).toLowerCase())
       .join(" ");
     return hay.includes(needle);
@@ -1301,6 +1311,27 @@ export function paidMshaFatalsBody<T extends CardPayload>(
   opts?: PaidBodyOpts,
 ): T & PaidBodyWindowEnvelope {
   return paidCardBody(payload, MSHA_FATALS_TYPE, MSHA_FATALS_SOURCE, opts);
+}
+
+export function paidPmaSsedBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, PMA_SSED_TYPE, PMA_SSED_SOURCE, opts);
+}
+
+export function paidCberReviewsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, CBER_REVIEWS_TYPE, CBER_REVIEWS_SOURCE, opts);
+}
+
+export function paidNioshFffippBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, NIOSH_FFFIPP_TYPE, NIOSH_FFFIPP_SOURCE, opts);
 }
 
 export function paidIcoMpnBody<T extends CardPayload>(payload: T, opts?: PaidBodyOpts): T & PaidBodyWindowEnvelope {

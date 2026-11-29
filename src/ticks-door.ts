@@ -153,6 +153,12 @@
  * GET /ferc-issuances/manifest.json — free count + accession/docket/kind/date/institution (no order narrative)
  * GET /cftc-reparations — CFTC reparations disposition + Commission opinion text ($0.02 id / $0.05 page)
  * GET /cftc-reparations/manifest.json — free count + docket/kind/date/title (no decision narrative)
+ * GET /pma-ssed — FDA CDRH PMA SSED + approval-order text ($0.02 id / $0.05 page)
+ * GET /pma-ssed/manifest.json — free count + PMA number/device/applicant/date/kind (no SSED or order text)
+ * GET /cber-reviews — FDA CBER biologics Summary Basis for Regulatory Action text ($0.02 id / $0.05 page)
+ * GET /cber-reviews/manifest.json — free count + proprietary name/BLA/date (no proper name, no review text)
+ * GET /niosh-fffipp — NIOSH Fire Fighter Fatality Investigation report text ($0.02 id / $0.05 page)
+ * GET /niosh-fffipp/manifest.json — free count + report id/title/state/date (no investigation narrative)
  * GET /form-483 — FDA Form 483 observation bodies ($0.05). Listed only when a real body is cached.
  * GET /form-483/manifest.json — free id / date / firm (no observation body)
  * GET /gmp — Health Canada Drug GMP report-card observation bodies ($0.05). Listed only when a real body is cached.
@@ -684,6 +690,27 @@ import {
   loadCftcReparationsManifest,
 } from "./cftc-reparations.js";
 import {
+  CBER_REVIEWS_AMOUNT_ATOMIC,
+  CBER_REVIEWS_MANIFEST_PATH,
+  CBER_REVIEWS_PATH,
+  loadCberManifest,
+  loadCberReviews,
+} from "./cber-reviews.js";
+import {
+  NIOSH_FFFIPP_AMOUNT_ATOMIC,
+  NIOSH_FFFIPP_MANIFEST_PATH,
+  NIOSH_FFFIPP_PATH,
+  loadNioshFffipp,
+  loadNioshManifest,
+} from "./niosh-fffipp.js";
+import {
+  PMA_SSED_AMOUNT_ATOMIC,
+  PMA_SSED_MANIFEST_PATH,
+  PMA_SSED_PATH,
+  loadPmaManifest,
+  loadPmaSsed,
+} from "./pma-ssed.js";
+import {
   FORM_483_AMOUNT_ATOMIC,
   FORM_483_MANIFEST_PATH,
   FORM_483_PATH,
@@ -735,6 +762,9 @@ import {
   paidMspbDecisionsBody,
   paidFercIssuancesBody,
   paidCftcReparationsBody,
+  paidPmaSsedBody,
+  paidCberReviewsBody,
+  paidNioshFffippBody,
   paidFsisHumaneBody,
   paidDenovoOrdersBody,
   paidFdicOrdersBody,
@@ -1241,7 +1271,7 @@ function env(name: string, fallback = ""): string {
   return (process.env[name] ?? fallback).trim();
 }
 
-export type DoorSku = "ticks" | "import-alerts" | "mariners" | "mariners-d11" | "mariners-d7" | "mariners-d8" | "mariners-d1" | "mariners-d5" | "mariners-d9" | "mariners-d14" | "mariners-d17" | "warning-letters" | "untitled-letters" | "awa" | "swisspar" | "pcac" | "ftc-wl" | "cfpb-orders" | "occ-cd" | "fdic-orders" | "frb-orders" | "ncua-orders" | "fincen-orders" | "ferc-orders" | "ofac-orders" | "bis-orders" | "cftc-orders" | "fifra-orders" | "denovo-orders" | "ttb-oic" | "air-letters" | "superfund-rods" | "ico-mpn" | "cma-ca98" | "ema-referrals" | "cder-reviews" | "npdes-permits" | "ofsted-inspections" | "ofwat-enforcement" | "ofgem-enforcement" | "gain" | "orr-enforcement" | "phmsa-orders" | "aaib-reports" | "csb-reports" | "hhs-oig-reports" | "eis-reports" | "fsis-humane" | "epa-cafo" | "fmshrc-orders" | "msha-fatals" | "bsee-reports" | "oshrc-orders" | "epa-alj" | "epa-eab" | "faa-civil-penalty" | "stb-decisions" | "oalj-decisions" | "fmc-orders" | "ftc-orders" | "nlrb-decisions" | "flra-decisions" | "ecab-decisions" | "fcc-eb-orders" | "nmb-determinations" | "eeoc-appellate" | "ttab-decisions" | "ibla-decisions" | "ccb-determinations" | "uscg-alj-decisions" | "cbca-decisions" | "mspb-decisions" | "ferc-issuances" | "cftc-reparations" | "form-483" | "gmp" | "gmp-md";
+export type DoorSku = "ticks" | "import-alerts" | "mariners" | "mariners-d11" | "mariners-d7" | "mariners-d8" | "mariners-d1" | "mariners-d5" | "mariners-d9" | "mariners-d14" | "mariners-d17" | "warning-letters" | "untitled-letters" | "awa" | "swisspar" | "pcac" | "ftc-wl" | "cfpb-orders" | "occ-cd" | "fdic-orders" | "frb-orders" | "ncua-orders" | "fincen-orders" | "ferc-orders" | "ofac-orders" | "bis-orders" | "cftc-orders" | "fifra-orders" | "denovo-orders" | "ttb-oic" | "air-letters" | "superfund-rods" | "ico-mpn" | "cma-ca98" | "ema-referrals" | "cder-reviews" | "npdes-permits" | "ofsted-inspections" | "ofwat-enforcement" | "ofgem-enforcement" | "gain" | "orr-enforcement" | "phmsa-orders" | "aaib-reports" | "csb-reports" | "hhs-oig-reports" | "eis-reports" | "fsis-humane" | "epa-cafo" | "fmshrc-orders" | "msha-fatals" | "bsee-reports" | "oshrc-orders" | "epa-alj" | "epa-eab" | "faa-civil-penalty" | "stb-decisions" | "oalj-decisions" | "fmc-orders" | "ftc-orders" | "nlrb-decisions" | "flra-decisions" | "ecab-decisions" | "fcc-eb-orders" | "nmb-determinations" | "eeoc-appellate" | "ttab-decisions" | "ibla-decisions" | "ccb-determinations" | "uscg-alj-decisions" | "cbca-decisions" | "mspb-decisions" | "ferc-issuances" | "cftc-reparations" | "pma-ssed" | "cber-reviews" | "niosh-fffipp" | "form-483" | "gmp" | "gmp-md";
 /** Always-public SKUs. /form-483, /gmp, and /gmp-md join only when a real observation body is cached. */
 export const PUBLIC_BAZAAR_SKUS: readonly DoorSku[] = [
   "ticks",
@@ -1318,6 +1348,9 @@ export const PUBLIC_BAZAAR_SKUS: readonly DoorSku[] = [
   "mspb-decisions",
   "ferc-issuances",
   "cftc-reparations",
+  "pma-ssed",
+  "cber-reviews",
+  "niosh-fffipp",
 ];
 
 export function form483IsPublic(): boolean {
@@ -1690,6 +1723,18 @@ function amountAtomicFor(sku: DoorSku): string {
   if (sku === "cftc-reparations") {
     const raw = env("CFTC_REPARATIONS_USDC_ATOMIC");
     return raw.length > 0 ? raw : CFTC_REPARATIONS_AMOUNT_ATOMIC;
+  }
+  if (sku === "pma-ssed") {
+    const raw = env("PMA_SSED_USDC_ATOMIC");
+    return raw.length > 0 ? raw : PMA_SSED_AMOUNT_ATOMIC;
+  }
+  if (sku === "cber-reviews") {
+    const raw = env("CBER_REVIEWS_USDC_ATOMIC");
+    return raw.length > 0 ? raw : CBER_REVIEWS_AMOUNT_ATOMIC;
+  }
+  if (sku === "niosh-fffipp") {
+    const raw = env("NIOSH_FFFIPP_USDC_ATOMIC");
+    return raw.length > 0 ? raw : NIOSH_FFFIPP_AMOUNT_ATOMIC;
   }
   if (sku === "form-483") {
     const raw = env("FORM_483_USDC_ATOMIC");
@@ -2252,6 +2297,24 @@ const SKU_COPY: Record<DoorSku, { description: string; resourcePath: string }> =
       "Call GET /cftc-reparations when you need official CFTC reparations disposition and Commission opinion TEXT extracted from cftc.gov PDFs. License 17 USC 105. Does not invent decision text. Free index is docket, kind (disposition or opinion), order kind, date, institution, and title. asOf is the newest decision date in the cache. Both kinds stay on this door. Dispositions are reparations YY-R dockets from the Dispositions HTML index. Opinions are Commission opinions and adjudicatory orders from the Opinions and Adjudicatory Orders HTML index. The index is HTML only. Statutory-disqualification dispositions are not this SKU. Not /cftc-orders (enforcement institution orders such as Docket No. 26-04). Not Westlaw. Not Lexis. " +
       PAID_WINDOW_COPY,
     resourcePath: CFTC_REPARATIONS_PATH,
+  },
+  "pma-ssed": {
+    description:
+      "Call GET /pma-ssed when you need official FDA CDRH PMA Summary of Safety and Effectiveness Data and approval-order text extracted from accessdata.fda.gov PDFs. License 17 USC 105. Does not invent order or SSED text. Free index is PMA number, device, applicant, decision date, product code, and kind (approval-order or ssed). asOf is the newest decision date in the cache. A and B PDFs are separate cards. Labeling C and D PDFs are outside this SKU. OpenFDA device/pma JSON is an index, not the sold body. Not De Novo orders. " +
+      PAID_WINDOW_COPY,
+    resourcePath: PMA_SSED_PATH,
+  },
+  "cber-reviews": {
+    description:
+      "Call GET /cber-reviews when you need official FDA CBER Summary Basis for Regulatory Action text extracted from fda.gov biologics review PDFs. License 17 USC 105. Does not invent review text. Free index is proprietary name, BLA application, sponsor, and action date. asOf is the newest action date in the cache. The proper name stays in the paid body. This is the CBER twin of /cder-reviews. CDER Integrated Reviews, approval letters, and untitled letters are outside this SKU. " +
+      PAID_WINDOW_COPY,
+    resourcePath: CBER_REVIEWS_PATH,
+  },
+  "niosh-fffipp": {
+    description:
+      "Call GET /niosh-fffipp when you need official NIOSH Fire Fighter Fatality Investigation and Prevention Program report text extracted from cdc.gov PDFs. License 17 USC 105. Does not invent investigation text. Free index is report id, title, state, and report month. asOf is the newest report month in the cache. Report slides are outside this SKU. Live collect runs from media-box egress because cdc.gov often returns HTTP 403 elsewhere. " +
+      PAID_WINDOW_COPY,
+    resourcePath: NIOSH_FFFIPP_PATH,
   },
   "form-483": {
     description:
@@ -4481,6 +4544,95 @@ const BAZAAR_OUTPUT_EXAMPLE: Record<DoorSku, Record<string, unknown>> = {
       },
     ],
   },
+  "pma-ssed": {
+    ok: true,
+    product: "fda-pma-ssed-bodies",
+    status: "ok",
+    fetchedAt: "2026-10-16T12:00:00.000Z",
+    asOf: "2026-10-16",
+    source: "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpma/pma.cfm",
+    recordCount: 1,
+    records: [
+      {
+        id: "P250015B",
+        date: "2026-10-16",
+        firm: "Vivasure Medical , Ltd.",
+        url: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250015B.pdf",
+        type: "pma-ssed",
+      },
+    ],
+    cards: [
+      {
+        id: "P250015B",
+        pmaNumber: "P250015",
+        device: "PerQseal® Elite Vascular Closure Device",
+        applicant: "Vivasure Medical , Ltd.",
+        date: "2026-10-16",
+        productCode: "MGB",
+        kind: "ssed",
+        sourceUrl: "https://www.accessdata.fda.gov/cdrh_docs/pdf25/P250015B.pdf",
+        body: "SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)\nPremarket Approval Application (PMA) Number: P250015",
+      },
+    ],
+  },
+  "cber-reviews": {
+    ok: true,
+    product: "fda-cber-review-bodies",
+    status: "ok",
+    fetchedAt: "2025-12-16T12:00:00.000Z",
+    asOf: "2025-12-16",
+    source: "https://www.fda.gov/vaccines-blood-biologics/development-approval-process-cber/2025-biological-license-application-approvals",
+    recordCount: 1,
+    records: [
+      {
+        id: "waskyra",
+        date: "2025-12-09",
+        firm: "Fondazione Telethon ETS",
+        url: "https://www.fda.gov/media/190281/download",
+        type: "cber-reviews",
+      },
+    ],
+    cards: [
+      {
+        id: "waskyra",
+        name: "WASKYRA",
+        application: "125846",
+        date: "2025-12-09",
+        sponsor: "Fondazione Telethon ETS",
+        sourceUrl: "https://www.fda.gov/media/190281/download",
+        body: "Summary Basis for Regulatory Action\nProprietary Name: WASKYRA\nBLA STN: 125846",
+      },
+    ],
+  },
+  "niosh-fffipp": {
+    ok: true,
+    product: "niosh-fffipp-report-bodies",
+    status: "ok",
+    fetchedAt: "2026-04-01T12:00:00.000Z",
+    asOf: "2026-04-01",
+    source: "https://www.cdc.gov/niosh/firefighters/fffipp/",
+    recordCount: 1,
+    records: [
+      {
+        id: "F2024-04",
+        date: "2025-02-01",
+        firm: "NIOSH",
+        url: "https://www.cdc.gov/niosh/firefighters/programs/pdfs/face202404.pdf",
+        type: "niosh-fffipp",
+      },
+    ],
+    cards: [
+      {
+        id: "F2024-04",
+        title: "27-Year-old Firefighter has Seizure then Dies of Cardiac Arrest while Responding to Residential Fire – Kansas",
+        state: "Kansas",
+        date: "2025-02-01",
+        reportNumber: "F2024-04",
+        sourceUrl: "https://www.cdc.gov/niosh/firefighters/programs/pdfs/face202404.pdf",
+        body: "Executive Summary\nF2024-04\nFire Fighter Fatality Investigation and Prevention Program",
+      },
+    ],
+  },
   "form-483": {
     ok: true,
     product: "fda-form-483-bodies",
@@ -6013,6 +6165,9 @@ export function llmsTxt(): string {
     `- GET /mspb-decisions — $0.05 — MSPB nonprecedential and precedential decision text (official mspbpublic.azurewebsites.net PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
     `- GET /ferc-issuances — $0.05 — FERC eLibrary Commission order/opinion and ALJ initial-decision text (official elibrary.ferc.gov slips). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
     `- GET /cftc-reparations — $0.05 — CFTC reparations disposition and Commission opinion text (official cftc.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /pma-ssed — $0.05 — FDA CDRH PMA SSED and approval-order text (official accessdata.fda.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /cber-reviews — $0.05 — FDA CBER Summary Basis for Regulatory Action text (official fda.gov biologics review PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /niosh-fffipp — $0.05 — NIOSH Fire Fighter Fatality Investigation report text (official cdc.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
   ];
   if (listed483) {
     paid.push(`- GET /form-483 — $0.05 — FDA Form 483 inspectional observation bodies (posted OII FOIA PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`);
@@ -6105,6 +6260,9 @@ export function llmsTxt(): string {
     "- GET /mspb-decisions/manifest.json — MSPB decision count + docket/kind/order kind/date/institution (full catalog + page cursor; ?q= is free search; ?kind=nonprecedential|precedential is an exact kind filter; not the decision narrative)",
     "- GET /ferc-issuances/manifest.json — FERC eLibrary issuance count + accession/docket/kind/order kind/date/institution (full catalog + page cursor; ?q= is free search; ?kind=commission|alj is an exact kind filter; not the order narrative)",
     "- GET /cftc-reparations/manifest.json — CFTC reparations count + docket/kind/order kind/date/title (full catalog + page cursor; ?q= is free search; ?kind=disposition|opinion is an exact kind filter; not the decision narrative)",
+    "- GET /pma-ssed/manifest.json — PMA SSED count + PMA number/device/applicant/date/kind (full catalog + page cursor; ?q= is free search; not the SSED or approval-order text)",
+    "- GET /cber-reviews/manifest.json — CBER review count + proprietary name/BLA/date (full catalog + page cursor; ?q= is free search; not the proper name or review text)",
+    "- GET /niosh-fffipp/manifest.json — FFFIPP report count + id/title/state/date (full catalog + page cursor; ?q= is free search; not the investigation narrative)",
   ];
   if (listed483) {
     free.push("- GET /form-483/manifest.json — FDA 483 count + id/date/firm (full catalog + page cursor; ?q= is free search; not the observation body)");
@@ -6171,7 +6329,7 @@ function discoveryOrigin(req: IncomingMessage, port: number): string {
 }
 
 function paidDiscoveryPaths(): string[] {
-  const paths = [TICKS_PATH, IMPORT_ALERTS_PATH, MARINERS_PATH, MARINERS_D11_PATH, MARINERS_D7_PATH, MARINERS_D8_PATH, MARINERS_D1_PATH, MARINERS_D5_PATH, MARINERS_D9_PATH, MARINERS_D14_PATH, MARINERS_D17_PATH, WARNING_LETTERS_PATH, UNTITLED_LETTERS_PATH, AWA_PATH, SWISSPAR_PATH, PCAC_PATH, FTC_WL_PATH, CFPB_ORDERS_PATH, OCC_CD_PATH, FDIC_ORDERS_PATH, FRB_ORDERS_PATH, NCUA_ORDERS_PATH, FINCEN_ORDERS_PATH, FERC_ORDERS_PATH, OFAC_ORDERS_PATH, BIS_ORDERS_PATH, CFTC_ORDERS_PATH, FIFRA_ORDERS_PATH, DENOVO_ORDERS_PATH, TTB_OIC_PATH, AIR_LETTERS_PATH, SUPERFUND_RODS_PATH, ICO_MPN_PATH, CMA_CA98_PATH, EMA_REFERRALS_PATH, CDER_REVIEWS_PATH, NPDES_PERMITS_PATH, OFSTED_INSPECTIONS_PATH, OFWAT_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_PATH, GAIN_PATH, ORR_ENFORCEMENT_PATH, PHMSA_ORDERS_PATH, AAIB_REPORTS_PATH, CSB_REPORTS_PATH, HHS_OIG_REPORTS_PATH, EIS_REPORTS_PATH, FSIS_HUMANE_PATH, EPA_CAFO_PATH, FMSHRC_ORDERS_PATH, MSHA_FATALS_PATH, BSEE_REPORTS_PATH, OSHRC_ORDERS_PATH, EPA_ALJ_PATH, EPA_EAB_PATH, FAA_CIVIL_PENALTY_PATH, STB_DECISIONS_PATH, OALJ_DECISIONS_PATH, FMC_ORDERS_PATH, FTC_ORDERS_PATH, NLRB_DECISIONS_PATH, FLRA_DECISIONS_PATH, ECAB_DECISIONS_PATH, FCC_EB_ORDERS_PATH, NMB_DETERMINATIONS_PATH, EEOC_APPELLATE_PATH, TTAB_DECISIONS_PATH, IBLA_DECISIONS_PATH, CCB_DETERMINATIONS_PATH, USCG_ALJ_DECISIONS_PATH, CBCA_DECISIONS_PATH, MSPB_DECISIONS_PATH, FERC_ISSUANCES_PATH, CFTC_REPARATIONS_PATH];
+  const paths = [TICKS_PATH, IMPORT_ALERTS_PATH, MARINERS_PATH, MARINERS_D11_PATH, MARINERS_D7_PATH, MARINERS_D8_PATH, MARINERS_D1_PATH, MARINERS_D5_PATH, MARINERS_D9_PATH, MARINERS_D14_PATH, MARINERS_D17_PATH, WARNING_LETTERS_PATH, UNTITLED_LETTERS_PATH, AWA_PATH, SWISSPAR_PATH, PCAC_PATH, FTC_WL_PATH, CFPB_ORDERS_PATH, OCC_CD_PATH, FDIC_ORDERS_PATH, FRB_ORDERS_PATH, NCUA_ORDERS_PATH, FINCEN_ORDERS_PATH, FERC_ORDERS_PATH, OFAC_ORDERS_PATH, BIS_ORDERS_PATH, CFTC_ORDERS_PATH, FIFRA_ORDERS_PATH, DENOVO_ORDERS_PATH, TTB_OIC_PATH, AIR_LETTERS_PATH, SUPERFUND_RODS_PATH, ICO_MPN_PATH, CMA_CA98_PATH, EMA_REFERRALS_PATH, CDER_REVIEWS_PATH, NPDES_PERMITS_PATH, OFSTED_INSPECTIONS_PATH, OFWAT_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_PATH, GAIN_PATH, ORR_ENFORCEMENT_PATH, PHMSA_ORDERS_PATH, AAIB_REPORTS_PATH, CSB_REPORTS_PATH, HHS_OIG_REPORTS_PATH, EIS_REPORTS_PATH, FSIS_HUMANE_PATH, EPA_CAFO_PATH, FMSHRC_ORDERS_PATH, MSHA_FATALS_PATH, BSEE_REPORTS_PATH, OSHRC_ORDERS_PATH, EPA_ALJ_PATH, EPA_EAB_PATH, FAA_CIVIL_PENALTY_PATH, STB_DECISIONS_PATH, OALJ_DECISIONS_PATH, FMC_ORDERS_PATH, FTC_ORDERS_PATH, NLRB_DECISIONS_PATH, FLRA_DECISIONS_PATH, ECAB_DECISIONS_PATH, FCC_EB_ORDERS_PATH, NMB_DETERMINATIONS_PATH, EEOC_APPELLATE_PATH, TTAB_DECISIONS_PATH, IBLA_DECISIONS_PATH, CCB_DETERMINATIONS_PATH, USCG_ALJ_DECISIONS_PATH, CBCA_DECISIONS_PATH, MSPB_DECISIONS_PATH, FERC_ISSUANCES_PATH, CFTC_REPARATIONS_PATH, PMA_SSED_PATH, CBER_REVIEWS_PATH, NIOSH_FFFIPP_PATH];
   if (form483IsPublic()) paths.push(FORM_483_PATH);
   if (gmpIsPublic()) paths.push(GMP_PATH);
   if (gmpMdIsPublic()) paths.push(GMP_MD_PATH);
@@ -6494,6 +6652,9 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
   const mspbDecisionsAtomic = amountAtomicFor("mspb-decisions");
   const fercIssuancesAtomic = amountAtomicFor("ferc-issuances");
   const cftcReparationsAtomic = amountAtomicFor("cftc-reparations");
+  const pmaSsedAtomic = amountAtomicFor("pma-ssed");
+  const cberReviewsAtomic = amountAtomicFor("cber-reviews");
+  const nioshFffippAtomic = amountAtomicFor("niosh-fffipp");
   const f483Atomic = amountAtomicFor("form-483");
   const gmpAtomic = amountAtomicFor("gmp");
   const gmpMdAtomic = amountAtomicFor("gmp-md");
@@ -6571,6 +6732,9 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
   const mspbDecisionsPrice = (Number(mspbDecisionsAtomic) / 1e6).toFixed(2);
   const fercIssuancesPrice = (Number(fercIssuancesAtomic) / 1e6).toFixed(2);
   const cftcReparationsPrice = (Number(cftcReparationsAtomic) / 1e6).toFixed(2);
+  const pmaSsedPrice = (Number(pmaSsedAtomic) / 1e6).toFixed(2);
+  const cberReviewsPrice = (Number(cberReviewsAtomic) / 1e6).toFixed(2);
+  const nioshFffippPrice = (Number(nioshFffippAtomic) / 1e6).toFixed(2);
   const f483Price = (Number(f483Atomic) / 1e6).toFixed(2);
   const gmpPrice = (Number(gmpAtomic) / 1e6).toFixed(2);
   const gmpMdPrice = (Number(gmpMdAtomic) / 1e6).toFixed(2);
@@ -6652,6 +6816,9 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
     "/mspb-decisions ($0.05)",
     "/ferc-issuances ($0.05)",
     "/cftc-reparations ($0.05)",
+    "/pma-ssed ($0.05)",
+    "/cber-reviews ($0.05)",
+    "/niosh-fffipp ($0.05)",
   ];
   if (listed483) paidBits.push("/form-483 ($0.05)");
   if (listedGmp) paidBits.push("/gmp ($0.05)");
@@ -8400,6 +8567,78 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
           },
         }),
       },
+      [PMA_SSED_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getPmaSsed",
+          summary: "FDA CDRH PMA SSED and approval-order text",
+          description: SKU_COPY["pma-ssed"].description,
+          priceUsdc: pmaSsedPrice,
+          amountAtomic: pmaSsedAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["pma-ssed"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
+      [CBER_REVIEWS_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getCberReviews",
+          summary: "FDA CBER biologics review text",
+          description: SKU_COPY["cber-reviews"].description,
+          priceUsdc: cberReviewsPrice,
+          amountAtomic: cberReviewsAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["cber-reviews"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
+      [NIOSH_FFFIPP_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getNioshFffipp",
+          summary: "NIOSH Fire Fighter Fatality Investigation report text",
+          description: SKU_COPY["niosh-fffipp"].description,
+          priceUsdc: nioshFffippPrice,
+          amountAtomic: nioshFffippAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["niosh-fffipp"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
       [MSPB_DECISIONS_PATH]: {
         get: paidOpenApiOp({
           operationId: "getMspbDecisions",
@@ -8946,6 +9185,24 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
         get: freeOpenApiOp(
           "CFTC reparations free manifest",
           "Count, docket, kind, order kind, date, institution, title, and paidUrl. ?kind=disposition or ?kind=opinion is an exact filter. Not the decision narrative.",
+        ),
+      },
+      [PMA_SSED_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "FDA CDRH PMA SSED free manifest",
+          "Count, PMA number, device, applicant, decision date, product code, kind, and paidUrl. Not the SSED or approval-order text.",
+        ),
+      },
+      [CBER_REVIEWS_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "FDA CBER biologics review free manifest",
+          "Count, proprietary name, BLA application, sponsor, action date, and paidUrl. Not the proper name or review text.",
+        ),
+      },
+      [NIOSH_FFFIPP_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "NIOSH FFFIPP free manifest",
+          "Count, report id, title, state, report month, and paidUrl. Not the investigation narrative.",
         ),
       },
       ...(listed483
@@ -9978,6 +10235,27 @@ export async function handleRequest(req: IncomingMessage, res: ServerResponse, p
           amountAtomic: amountAtomicFor("cftc-reparations"),
           manifest: CFTC_REPARATIONS_MANIFEST_PATH,
         },
+        {
+          path: PMA_SSED_PATH,
+          product: "fda-pma-ssed-bodies",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("pma-ssed"),
+          manifest: PMA_SSED_MANIFEST_PATH,
+        },
+        {
+          path: CBER_REVIEWS_PATH,
+          product: "fda-cber-review-bodies",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("cber-reviews"),
+          manifest: CBER_REVIEWS_MANIFEST_PATH,
+        },
+        {
+          path: NIOSH_FFFIPP_PATH,
+          product: "niosh-fffipp-report-bodies",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("niosh-fffipp"),
+          manifest: NIOSH_FFFIPP_MANIFEST_PATH,
+        },
         ...(form483IsPublic()
           ? [
               {
@@ -10905,6 +11183,36 @@ export async function handleRequest(req: IncomingMessage, res: ServerResponse, p
     return;
   }
 
+  if (path === PMA_SSED_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadPmaManifest());
+    return;
+  }
+
+  if (path === PMA_SSED_PATH) {
+    await servePaid(req, res, port, "pma-ssed", async (opts) => paidPmaSsedBody(await loadPmaSsed(), opts));
+    return;
+  }
+
+  if (path === CBER_REVIEWS_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadCberManifest());
+    return;
+  }
+
+  if (path === CBER_REVIEWS_PATH) {
+    await servePaid(req, res, port, "cber-reviews", async (opts) => paidCberReviewsBody(await loadCberReviews(), opts));
+    return;
+  }
+
+  if (path === NIOSH_FFFIPP_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadNioshManifest());
+    return;
+  }
+
+  if (path === NIOSH_FFFIPP_PATH) {
+    await servePaid(req, res, port, "niosh-fffipp", async (opts) => paidNioshFffippBody(await loadNioshFffipp(), opts));
+    return;
+  }
+
   if (path === FORM_483_MANIFEST_PATH) {
     sendExtractedManifest(req, res, port, url, await loadForm483Manifest());
     return;
@@ -10940,7 +11248,7 @@ export async function handleRequest(req: IncomingMessage, res: ServerResponse, p
     return;
   }
 
-  sendJson(res, 404, { error: "not_found", paths: [TICKS_PATH, TICKS_MANIFEST_PATH, MANIFEST_PATH, CATALOG_PATH, IMPORT_ALERTS_PATH, IMPORT_ALERTS_MANIFEST_PATH, MARINERS_PATH, MARINERS_MANIFEST_PATH, MARINERS_D11_PATH, MARINERS_D11_MANIFEST_PATH, MARINERS_D7_PATH, MARINERS_D7_MANIFEST_PATH, MARINERS_D8_PATH, MARINERS_D8_MANIFEST_PATH, MARINERS_D1_PATH, MARINERS_D1_MANIFEST_PATH, MARINERS_D5_PATH, MARINERS_D5_MANIFEST_PATH, MARINERS_D9_PATH, MARINERS_D9_MANIFEST_PATH, MARINERS_D14_PATH, MARINERS_D14_MANIFEST_PATH, MARINERS_D17_PATH, MARINERS_D17_MANIFEST_PATH, WARNING_LETTERS_PATH, WARNING_LETTERS_MANIFEST_PATH, UNTITLED_LETTERS_PATH, UNTITLED_LETTERS_MANIFEST_PATH, AWA_PATH, AWA_MANIFEST_PATH, SWISSPAR_PATH, SWISSPAR_MANIFEST_PATH, PCAC_PATH, PCAC_MANIFEST_PATH, FTC_WL_PATH, FTC_WL_MANIFEST_PATH, CFPB_ORDERS_PATH, CFPB_ORDERS_MANIFEST_PATH, OCC_CD_PATH, OCC_CD_MANIFEST_PATH, FDIC_ORDERS_PATH, FDIC_ORDERS_MANIFEST_PATH, FRB_ORDERS_PATH, FRB_ORDERS_MANIFEST_PATH, NCUA_ORDERS_PATH, NCUA_ORDERS_MANIFEST_PATH, FINCEN_ORDERS_PATH, FINCEN_ORDERS_MANIFEST_PATH, FERC_ORDERS_PATH, FERC_ORDERS_MANIFEST_PATH, OFAC_ORDERS_PATH, OFAC_ORDERS_MANIFEST_PATH, BIS_ORDERS_PATH, BIS_ORDERS_MANIFEST_PATH, CFTC_ORDERS_PATH, CFTC_ORDERS_MANIFEST_PATH, FIFRA_ORDERS_PATH, FIFRA_ORDERS_MANIFEST_PATH, DENOVO_ORDERS_PATH, DENOVO_ORDERS_MANIFEST_PATH, TTB_OIC_PATH, TTB_OIC_MANIFEST_PATH, AIR_LETTERS_PATH, AIR_LETTERS_MANIFEST_PATH, SUPERFUND_RODS_PATH, SUPERFUND_RODS_MANIFEST_PATH, ICO_MPN_PATH, ICO_MPN_MANIFEST_PATH, CMA_CA98_PATH, CMA_CA98_MANIFEST_PATH, EMA_REFERRALS_PATH, EMA_REFERRALS_MANIFEST_PATH, CDER_REVIEWS_PATH, CDER_REVIEWS_MANIFEST_PATH, NPDES_PERMITS_PATH, NPDES_PERMITS_MANIFEST_PATH, OFSTED_INSPECTIONS_PATH, OFSTED_INSPECTIONS_MANIFEST_PATH, OFWAT_ENFORCEMENT_PATH, OFWAT_ENFORCEMENT_MANIFEST_PATH, OFGEM_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_MANIFEST_PATH, GAIN_PATH, GAIN_MANIFEST_PATH, ORR_ENFORCEMENT_PATH, ORR_ENFORCEMENT_MANIFEST_PATH, PHMSA_ORDERS_PATH, PHMSA_ORDERS_MANIFEST_PATH, AAIB_REPORTS_PATH, AAIB_REPORTS_MANIFEST_PATH, CSB_REPORTS_PATH, CSB_REPORTS_MANIFEST_PATH, HHS_OIG_REPORTS_PATH, HHS_OIG_REPORTS_MANIFEST_PATH, EIS_REPORTS_PATH, EIS_REPORTS_MANIFEST_PATH, FSIS_HUMANE_PATH, FSIS_HUMANE_MANIFEST_PATH, EPA_CAFO_PATH, EPA_CAFO_MANIFEST_PATH, FMSHRC_ORDERS_PATH, FMSHRC_ORDERS_MANIFEST_PATH, MSHA_FATALS_PATH, MSHA_FATALS_MANIFEST_PATH, BSEE_REPORTS_PATH, BSEE_REPORTS_MANIFEST_PATH, OSHRC_ORDERS_PATH, OSHRC_ORDERS_MANIFEST_PATH, EPA_ALJ_PATH, EPA_ALJ_MANIFEST_PATH, EPA_EAB_PATH, EPA_EAB_MANIFEST_PATH, FAA_CIVIL_PENALTY_PATH, FAA_CIVIL_PENALTY_MANIFEST_PATH, STB_DECISIONS_PATH, STB_DECISIONS_MANIFEST_PATH, OALJ_DECISIONS_PATH, OALJ_DECISIONS_MANIFEST_PATH, FMC_ORDERS_PATH, FMC_ORDERS_MANIFEST_PATH, FTC_ORDERS_PATH, FTC_ORDERS_MANIFEST_PATH, NLRB_DECISIONS_PATH, NLRB_DECISIONS_MANIFEST_PATH, FLRA_DECISIONS_PATH, FLRA_DECISIONS_MANIFEST_PATH, ECAB_DECISIONS_PATH, ECAB_DECISIONS_MANIFEST_PATH, FCC_EB_ORDERS_PATH, FCC_EB_ORDERS_MANIFEST_PATH, NMB_DETERMINATIONS_PATH, NMB_DETERMINATIONS_MANIFEST_PATH, EEOC_APPELLATE_PATH, EEOC_APPELLATE_MANIFEST_PATH, TTAB_DECISIONS_PATH, TTAB_DECISIONS_MANIFEST_PATH, IBLA_DECISIONS_PATH, IBLA_DECISIONS_MANIFEST_PATH, CCB_DETERMINATIONS_PATH, CCB_DETERMINATIONS_MANIFEST_PATH, USCG_ALJ_DECISIONS_PATH, USCG_ALJ_DECISIONS_MANIFEST_PATH, CBCA_DECISIONS_PATH, CBCA_DECISIONS_MANIFEST_PATH, MSPB_DECISIONS_PATH, MSPB_DECISIONS_MANIFEST_PATH, FERC_ISSUANCES_PATH, FERC_ISSUANCES_MANIFEST_PATH, CFTC_REPARATIONS_PATH, CFTC_REPARATIONS_MANIFEST_PATH, FORM_483_PATH, FORM_483_MANIFEST_PATH, GMP_PATH, GMP_MANIFEST_PATH, GMP_MD_PATH, GMP_MD_MANIFEST_PATH, SAMPLE_PATH, FIRM_CHECK_PATH, X402LIST_PATH, ERC8004_PATH, AGENT_REGISTRATION_PATH, AGENT_REGISTRATION_WELL_KNOWN_PATH, WELL_KNOWN_PATH, OPENAPI_PATH, LLMS_PATH, MCP_PATH] });
+  sendJson(res, 404, { error: "not_found", paths: [TICKS_PATH, TICKS_MANIFEST_PATH, MANIFEST_PATH, CATALOG_PATH, IMPORT_ALERTS_PATH, IMPORT_ALERTS_MANIFEST_PATH, MARINERS_PATH, MARINERS_MANIFEST_PATH, MARINERS_D11_PATH, MARINERS_D11_MANIFEST_PATH, MARINERS_D7_PATH, MARINERS_D7_MANIFEST_PATH, MARINERS_D8_PATH, MARINERS_D8_MANIFEST_PATH, MARINERS_D1_PATH, MARINERS_D1_MANIFEST_PATH, MARINERS_D5_PATH, MARINERS_D5_MANIFEST_PATH, MARINERS_D9_PATH, MARINERS_D9_MANIFEST_PATH, MARINERS_D14_PATH, MARINERS_D14_MANIFEST_PATH, MARINERS_D17_PATH, MARINERS_D17_MANIFEST_PATH, WARNING_LETTERS_PATH, WARNING_LETTERS_MANIFEST_PATH, UNTITLED_LETTERS_PATH, UNTITLED_LETTERS_MANIFEST_PATH, AWA_PATH, AWA_MANIFEST_PATH, SWISSPAR_PATH, SWISSPAR_MANIFEST_PATH, PCAC_PATH, PCAC_MANIFEST_PATH, FTC_WL_PATH, FTC_WL_MANIFEST_PATH, CFPB_ORDERS_PATH, CFPB_ORDERS_MANIFEST_PATH, OCC_CD_PATH, OCC_CD_MANIFEST_PATH, FDIC_ORDERS_PATH, FDIC_ORDERS_MANIFEST_PATH, FRB_ORDERS_PATH, FRB_ORDERS_MANIFEST_PATH, NCUA_ORDERS_PATH, NCUA_ORDERS_MANIFEST_PATH, FINCEN_ORDERS_PATH, FINCEN_ORDERS_MANIFEST_PATH, FERC_ORDERS_PATH, FERC_ORDERS_MANIFEST_PATH, OFAC_ORDERS_PATH, OFAC_ORDERS_MANIFEST_PATH, BIS_ORDERS_PATH, BIS_ORDERS_MANIFEST_PATH, CFTC_ORDERS_PATH, CFTC_ORDERS_MANIFEST_PATH, FIFRA_ORDERS_PATH, FIFRA_ORDERS_MANIFEST_PATH, DENOVO_ORDERS_PATH, DENOVO_ORDERS_MANIFEST_PATH, TTB_OIC_PATH, TTB_OIC_MANIFEST_PATH, AIR_LETTERS_PATH, AIR_LETTERS_MANIFEST_PATH, SUPERFUND_RODS_PATH, SUPERFUND_RODS_MANIFEST_PATH, ICO_MPN_PATH, ICO_MPN_MANIFEST_PATH, CMA_CA98_PATH, CMA_CA98_MANIFEST_PATH, EMA_REFERRALS_PATH, EMA_REFERRALS_MANIFEST_PATH, CDER_REVIEWS_PATH, CDER_REVIEWS_MANIFEST_PATH, NPDES_PERMITS_PATH, NPDES_PERMITS_MANIFEST_PATH, OFSTED_INSPECTIONS_PATH, OFSTED_INSPECTIONS_MANIFEST_PATH, OFWAT_ENFORCEMENT_PATH, OFWAT_ENFORCEMENT_MANIFEST_PATH, OFGEM_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_MANIFEST_PATH, GAIN_PATH, GAIN_MANIFEST_PATH, ORR_ENFORCEMENT_PATH, ORR_ENFORCEMENT_MANIFEST_PATH, PHMSA_ORDERS_PATH, PHMSA_ORDERS_MANIFEST_PATH, AAIB_REPORTS_PATH, AAIB_REPORTS_MANIFEST_PATH, CSB_REPORTS_PATH, CSB_REPORTS_MANIFEST_PATH, HHS_OIG_REPORTS_PATH, HHS_OIG_REPORTS_MANIFEST_PATH, EIS_REPORTS_PATH, EIS_REPORTS_MANIFEST_PATH, FSIS_HUMANE_PATH, FSIS_HUMANE_MANIFEST_PATH, EPA_CAFO_PATH, EPA_CAFO_MANIFEST_PATH, FMSHRC_ORDERS_PATH, FMSHRC_ORDERS_MANIFEST_PATH, MSHA_FATALS_PATH, MSHA_FATALS_MANIFEST_PATH, BSEE_REPORTS_PATH, BSEE_REPORTS_MANIFEST_PATH, OSHRC_ORDERS_PATH, OSHRC_ORDERS_MANIFEST_PATH, EPA_ALJ_PATH, EPA_ALJ_MANIFEST_PATH, EPA_EAB_PATH, EPA_EAB_MANIFEST_PATH, FAA_CIVIL_PENALTY_PATH, FAA_CIVIL_PENALTY_MANIFEST_PATH, STB_DECISIONS_PATH, STB_DECISIONS_MANIFEST_PATH, OALJ_DECISIONS_PATH, OALJ_DECISIONS_MANIFEST_PATH, FMC_ORDERS_PATH, FMC_ORDERS_MANIFEST_PATH, FTC_ORDERS_PATH, FTC_ORDERS_MANIFEST_PATH, NLRB_DECISIONS_PATH, NLRB_DECISIONS_MANIFEST_PATH, FLRA_DECISIONS_PATH, FLRA_DECISIONS_MANIFEST_PATH, ECAB_DECISIONS_PATH, ECAB_DECISIONS_MANIFEST_PATH, FCC_EB_ORDERS_PATH, FCC_EB_ORDERS_MANIFEST_PATH, NMB_DETERMINATIONS_PATH, NMB_DETERMINATIONS_MANIFEST_PATH, EEOC_APPELLATE_PATH, EEOC_APPELLATE_MANIFEST_PATH, TTAB_DECISIONS_PATH, TTAB_DECISIONS_MANIFEST_PATH, IBLA_DECISIONS_PATH, IBLA_DECISIONS_MANIFEST_PATH, CCB_DETERMINATIONS_PATH, CCB_DETERMINATIONS_MANIFEST_PATH, USCG_ALJ_DECISIONS_PATH, USCG_ALJ_DECISIONS_MANIFEST_PATH, CBCA_DECISIONS_PATH, CBCA_DECISIONS_MANIFEST_PATH, MSPB_DECISIONS_PATH, MSPB_DECISIONS_MANIFEST_PATH, FERC_ISSUANCES_PATH, FERC_ISSUANCES_MANIFEST_PATH, CFTC_REPARATIONS_PATH, CFTC_REPARATIONS_MANIFEST_PATH, PMA_SSED_PATH, PMA_SSED_MANIFEST_PATH, CBER_REVIEWS_PATH, CBER_REVIEWS_MANIFEST_PATH, NIOSH_FFFIPP_PATH, NIOSH_FFFIPP_MANIFEST_PATH, FORM_483_PATH, FORM_483_MANIFEST_PATH, GMP_PATH, GMP_MANIFEST_PATH, GMP_MD_PATH, GMP_MD_MANIFEST_PATH, SAMPLE_PATH, FIRM_CHECK_PATH, X402LIST_PATH, ERC8004_PATH, AGENT_REGISTRATION_PATH, AGENT_REGISTRATION_WELL_KNOWN_PATH, WELL_KNOWN_PATH, OPENAPI_PATH, LLMS_PATH, MCP_PATH] });
 }
 
 export function bindHost(): string {
@@ -11042,6 +11350,9 @@ if (isMain()) {
     console.error(`${MSPB_DECISIONS_PATH} $${Number(amountAtomicFor("mspb-decisions")) / 1e6} USDC`);
     console.error(`${FERC_ISSUANCES_PATH} $${Number(amountAtomicFor("ferc-issuances")) / 1e6} USDC`);
     console.error(`${CFTC_REPARATIONS_PATH} $${Number(amountAtomicFor("cftc-reparations")) / 1e6} USDC`);
+    console.error(`${PMA_SSED_PATH} $${Number(amountAtomicFor("pma-ssed")) / 1e6} USDC`);
+    console.error(`${CBER_REVIEWS_PATH} $${Number(amountAtomicFor("cber-reviews")) / 1e6} USDC`);
+    console.error(`${NIOSH_FFFIPP_PATH} $${Number(amountAtomicFor("niosh-fffipp")) / 1e6} USDC`);
     console.error(`${FORM_483_PATH} $${Number(amountAtomicFor("form-483")) / 1e6} USDC${form483IsPublic() ? "" : " (unlisted until a real 483 body is cached)"}`);
     console.error(`${GMP_PATH} $${Number(amountAtomicFor("gmp")) / 1e6} USDC${gmpIsPublic() ? "" : " (unlisted until a real GMP observation body is cached)"}`);
     console.error(`${GMP_MD_PATH} $${Number(amountAtomicFor("gmp-md")) / 1e6} USDC${gmpMdIsPublic() ? "" : " (unlisted until a real MD observation body is cached)"}`);

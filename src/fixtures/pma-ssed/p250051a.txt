@@ -1,0 +1,87 @@
+September 28, 2026
+
+Rejoni, Inc.
+Ian Feldberg
+Vice President, Regulatory and Clinical Affairs
+201 Burlington Rd.
+North Bldg., Second Floor
+Bedford, Massachusetts 01730
+
+Re:    P250051
+       Trade/Device Name: Juveena® Hydrogel System
+       Product Code: MCN
+       Filed: December 10, 2025
+       Amended: June 30, 2026
+
+Dear Ian Feldberg:
+
+The Center for Devices and Radiological Health (CDRH) of the Food and Drug Administration (FDA) has
+completed its review of your premarket approval application (PMA) for the Juveena® Hydrogel System. This
+device is indicated for:
+
+The Juveena® Hydrogel System is indicated for use in adult women to reduce the incidence and severity of
+intrauterine adhesion formation following hysteroscopic adhesiolysis for symptomatic moderate to severe
+intrauterine adhesions.
+
+The Rejoni Acorn Catheter is indicated to access the uterine cavity and deliver the Juveena® Hydrogel
+solution into the uterine cavity.
+
+Based upon the information submitted, the PMA is approved. You may begin commercial distribution of the
+device in accordance with the conditions of approval described below. Although this letter refers to your
+product as a device, please be aware that some approved products may instead be combination products. The
+Premarket Approval Database available at
+https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm identifies combination product
+submissions.
+
+The sale and distribution of this device are restricted to prescription use in accordance with 21 CFR 801.109
+and under section 515(d)(1)(B)(ii) of the Federal Food, Drug, and Cosmetic Act (the act). FDA has
+determined that these restrictions on sale and distribution are necessary to provide reasonable assurance of
+the safety and effectiveness of the device. Your device is therefore a restricted device subject to the
+
+P250051 - Ian Feldberg                                                                                  Page 2
+
+
+requirements in sections 502(q) and (r) of the act, in addition to all other applicable requirements, including
+those governing the manufacture, distribution, and marketing of devices.
+
+Expiration dating for this device has been established and approved at 18 months when stored at 25 ℃ or
+less. This is to advise you that the protocol you used to establish this expiration dating is considered an
+approved protocol for the purpose of extending the expiration dating as provided by 21 CFR 814.39(a)(7).
+
+Continued approval of the PMA is contingent upon the submission of periodic reports, required under 21
+CFR 814.84, at intervals of one year (unless otherwise specified) from the date of approval of the original
+PMA. This report, identified as "Annual Report" and bearing the applicable PMA reference number, should
+be submitted to the CDRH Portal. The Annual Report should indicate the beginning and ending date of the
+period covered by the report and must include the information required by 21 CFR 814.84.
+
+In addition to the above, and in order to provide continued reasonable assurance of the safety and
+effectiveness of the PMA device, under 21 CFR 814.82(a)(9), the Annual Report must include, separately for
+each model number (if applicable), the number of devices sold and distributed during the reporting period,
+including those distributed to distributors. The distribution data will serve as a denominator and provide
+necessary context for FDA to ascertain the frequency and prevalence of adverse events, as FDA evaluates the
+continued safety and effectiveness of the device.
+
+You must obtain approval of your post-approval study (PAS) protocols within 60 days from the date of this
+order. Within 30 days of your receipt of this letter, you must submit a PMA supplement that includes a
+complete protocol of your post-approval study described below. Your PMA supplement should be clearly
+labeled as a "PMA Post-Approval Study Protocol" as noted below and submitted to the CDRH Portal. Please
+reference the PMA number above to facilitate processing. If there are multiple protocols being finalized after
+PMA approval, please submit each protocol as a separate PMA supplement.
+
+In addition to the Annual Report requirements, you must provide the following data in post-approval study
+(PAS) reports for each PAS listed below.
+
+1.     The Long-Term Follow-Up (LTFU) Following Participation in the Juveena® Hydrogel System
+       Randomized Controlled Trial: An Observational Study (REJ-CT-0007) is a long-term follow-up
+       study of the Juveena® pivotal clinical study cohort (Safety and Effectiveness of Juveena® Hydrogel
+       System Following Transcervical Gynecologic Procedures (TCGP) At High-Risk for Intrauterine
+       Adhesions: A Multicenter Randomized Controlled Subject and Evaluator Blinded Pivotal Study;
+       Protocol REJ-CT-0003). The pivotal study enrolled 150 subjects randomized into the Juveena®
+       Hydrogel (n=99 subjects) or Control arm (n=51 subjects). Continued follow-up from this study
+       through 2 years will be used to evaluate long-term outcomes for the Juveena® Hydrogel System.
+
+       A total of 70 subjects from the pivotal study (47 Juveena® arm subjects, 23 Control arm subjects)
+       have been consented for follow-up through 2 years, but additional subjects from the pivotal may be
+       enrolled if consented for 2 year follow-up. At least 85% of the currently enrolled subjects (n=70)
+       must be followed to two years post-procedure. The study objective is to collect long-term
+       reproductive outcomes including use of reproductive assistance, pregnancy/ pregnancy outcomes,

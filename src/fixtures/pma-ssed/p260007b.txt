@@ -1,0 +1,89 @@
+SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)
+
+
+
+I.     GENERAL INFORMATION
+
+        Device Generic Name:                       Heart valve, polymeric
+
+        Device Trade Name:                         AUTUS Size-Adjustable Valve
+
+        Device Pro Code:                           SJL
+
+        Applicant’s Name and Address:              Edwards Lifesciences LLC
+                                                   One Edwards Way
+                                                   Irvine, CA 92614
+
+        Date(s) of Panel Recommendation:           None
+
+        Premarket Approval Application             P260007
+        Number (PMA) Number:
+
+        Date of FDA Notice of Approval:            October 1, 2026
+
+        Breakthrough Device:                       Granted breakthrough device status on
+                                                   August 25, 2023, because the device can
+                                                   provide for more effective treatment of an
+                                                   irreversibly debilitating disease; as well as
+                                                   represents a breakthrough technology,
+                                                   offers significant advantages over existing
+                                                   or approved or cleared alternatives, and is in
+                                                   the best interest of patients.
+
+II.    INDICATIONS FOR USE
+
+       The AUTUS valve is indicated for the management of pediatric patients weighing ≥ 10 kg
+       who require surgical pulmonary valve replacement for dysfunctional native or surgically-
+       repaired right ventricular outflow tract (RVOT), as determined by echocardiography to
+       meet the following criteria: (1) severe pulmonary stenosis (i.e., right ventricle (RV) to
+       pulmonary artery (PA) peak instantaneous gradient ≥ 60 mmHg); (2) ≥ moderate
+       pulmonary regurgitation; or (3) ≥ moderate pulmonary stenosis (i.e., RV to PA peak
+       instantaneous gradient ≥ 40 mmHg) and ≥ moderate pulmonary regurgitation.
+
+
+
+
+PMA P260007: FDA Summary of Safety and Effectiveness Data                                 Page 1 of 33
+
+III.   CONTRAINDICATIONS
+
+       The AUTUS valve is contraindicated in patients who have active bacterial endocarditis,
+       any other active infection in the heart or body, or have a known intolerance to
+       anticoagulant or antiplatelet drugs (including aspirin).
+
+IV.    WARNINGS AND PRECAUTIONS
+
+       The warnings and precautions can be found in the AUTUS Size-Adjustable Valve labeling.
+
+V.     DEVICE DESCRIPTION
+
+       The AUTUS Size-Adjustable Valve (AUTUS valve) is a stented bileaflet synthetic
+       pulmonary valve comprised of 0.1 mm expanded polytetrafluoroethylene (ePTFE) leaflets
+       mounted on a balloon-expandable 316L stainless-steel frame. The frame is encased by a
+       sleeve of ePTFE that extends below the level of the stent frame to allow for suture
+       placement and fixation of the device to the tissue. The sleeve is made of ePTFE stretch
+       graft material to allow for frame expansion when subject to radial forces (i.e., balloon
+       dilation).
+
+       The valve is available in a single size of 12.7 mm internal diameter (ID), as shown in Figure
+       1. The balloon-expandable frame can be expanded in 2 mm increments pre- and post-
+       implant within a functional diameter range from 12.7 mm ID to 22 mm ID, as shown in
+       Table 1. As the frame expands radially, the coaptation height of the leaflets decreases.
+
+
+
+
+                         Figure 1: AUTUS Valve Nominal Dimensions
+
+           Table 1: AUTUS Valve – Key Dimensions (Functional Diameter Range)
+                Internal Diameter (mm)   Outer Diameter (mm)       Length (mm)
+                          12.7                   15.7                  25.1
+                           14                     17                   24.7
+                           16                     19                   24.0
+                           18                     21                   23.1
+                           20                     23                   21.9
+                           22                     25                   20.5
+
+
+
+PMA P260007: FDA Summary of Safety and Effectiveness Data                                Page 2 of 33

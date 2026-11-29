@@ -1,0 +1,81 @@
+SUMMARY OF SAFETY AND EFFECTIVENESS DATA (SSED)
+
+I.     GENERAL INFORMATION
+
+       Device Generic Name: Device, Hemostasis, Vascular
+
+       Device Trade Name: PerQseal® Elite Vascular Closure Device
+
+       Device Procode: MGB
+
+       Applicant's Name and Address: Vivasure Medical Ltd.,
+                                     Parkmore Business Park West,
+                                     Galway, Co. Galway,
+                                     Ireland H91 V3KP
+
+       Date(s) of Panel Recommendation: None
+
+       Premarket Approval Application (PMA) Number: P250015
+
+       Date of FDA Notice of Approval: October 16, 2026
+
+II.    INDICATIONS FOR USE
+
+       The PerQseal Elite Vascular Closure Device (VCD) is indicated for the percutaneous
+       closure of common femoral arteriotomies in patients following interventional
+       endovascular catheterization procedures utilizing 14 – 22 F sheaths (arteriotomies up to
+       26 F).
+
+III.   CONTRAINDICATIONS
+
+       There are no known contraindications to the use of this device. Attention is drawn to the
+       warnings, precautions, and special patient populations. Furthermore, when used in
+       accordance with these instructions there are no known interactions between the implant
+       material and/or its products of metabolism and other medical devices, medicinal products
+       and/or other substances expected to be used in conjunction with the PerQseal Elite VCD.
+
+IV.    WARNINGS AND PRECAUTIONS
+
+       The warnings and precautions can be found in the PerQseal Elite Vascular Closure Device
+       labeling.
+
+V.     DEVICE DESCRIPTION
+
+       The PerQseal® Elite Vascular Closure Device (VCD) consists of a Delivery System and
+       a bioabsorbable implant as shown in Figure 1.
+
+
+
+
+P250015: Summary of Safety and Effectiveness Data                                      Page 1 of 30
+
+                                    Figure 1: PerQseal Elite VCD
+
+       The PerQseal Elite VCD implant (Figure 2) is comprised of four components: scaffold,
+       patch, pin and external fixation. All implant components are made from the same
+       polydioxanone (PDO) polymer that is biodegradable and bioabsorbable. The PerQseal
+       Elite implant is designed to be degraded and absorbed within 180 days of implantation.
+       The PerQseal Elite VCD implant can accommodate a 0.035” guidewire and includes an
+       external fixation component to aid in preventing dislodgement of the patch.
+
+
+
+
+                  Figure 2: PerQseal Elite VCD Implant (Deployed configuration)
+
+       The PerQseal Elite VCD delivery system has a handle at the proximal end connected to a
+       flexible shaft and a loading cannula, which attaches to the implant at the distal end. The
+       PerQseal Elite VCD device is supplied in a procedure pack configuration consisting of
+       the delivery system, implant, and introducer (sheath and dilator).
+
+VI.    ALTERNATIVE PRACTICES AND PROCEDURES
+
+       There are several other alternatives for closure of femoral arteriotomies resulting from
+       large-bore endovascular catheterization procedures. For large-bore arteriotomies, the
+       alternatives are commercially available vascular closure devices or surgical closure. Each
+       alternative has its own advantages and disadvantages.
+
+
+
+
+P250015: Summary of Safety and Effectiveness Data                                     Page 2 of 30
