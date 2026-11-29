@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { createServer, type IncomingMessage } from "node:http";
-import { cpSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -141,6 +141,14 @@ async function main(): Promise<void> {
       cpSync(join(FIXTURES, "form-483"), join(scratch, "form-483"), { recursive: true });
       cpSync(join(FIXTURES, "warning-letters"), join(scratch, "warning-letters"), { recursive: true });
       cpSync(join(FIXTURES, "import-alerts"), join(scratch, "import-alerts"), { recursive: true });
+      // Fixture bodies are short on purpose. A reachable FDA host would otherwise
+      // replace this cache and the unpaid ?id= would 404 instead of 402.
+      const form483SnapPath = join(scratch, "form-483", "snapshot.json");
+      const form483Snap = JSON.parse(readFileSync(form483SnapPath, "utf8")) as { letters?: { body?: string }[] };
+      for (const letter of form483Snap.letters ?? []) {
+        letter.body = `${letter.body ?? ""} OBSERVATION 1 ${"official observation text ".repeat(12)}`;
+      }
+      writeFileSync(form483SnapPath, JSON.stringify(form483Snap));
       process.env.FORM_483_DIR = join(scratch, "form-483");
       process.env.WARNING_LETTERS_DIR = join(scratch, "warning-letters");
       process.env.IMPORT_ALERTS_DIR = join(scratch, "import-alerts");
