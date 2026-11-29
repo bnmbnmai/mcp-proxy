@@ -1,0 +1,125 @@
+{
+ "count": 12,
+ "rows": [
+  {
+   "id": "ao-2026-006",
+   "reportNumber": "AO-2026-006",
+   "kind": "aviation",
+   "status": "Published",
+   "date": "2026-07-01",
+   "title": "Singapore investigation assist, runway incursion, Changi Airport, 1 July 2026",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ao-2026-006",
+   "pdfUrl": null
+  },
+  {
+   "id": "ao-2026-004",
+   "reportNumber": "AO-2026-004",
+   "kind": "aviation",
+   "status": "Published",
+   "date": "2026-01-09",
+   "title": "PAC-750, P2-SDA, runway excursion, Kanabea, Papua New Guinea, 9 January 2026",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ao-2026-004",
+   "pdfUrl": null
+  },
+  {
+   "id": "ro-2025-108",
+   "reportNumber": "RO-2025-108",
+   "kind": "rail",
+   "status": "Published",
+   "date": "2025-10-15",
+   "title": "Freight train 234 Collision with heavy vehicle Elizabeth Street, Waikanae 15 October 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ro-2025-108",
+   "pdfUrl": null
+  },
+  {
+   "id": "ao-2025-007",
+   "reportNumber": "AO-2025-007",
+   "kind": "aviation",
+   "status": "Published",
+   "date": "2025-08-22",
+   "title": "Engine malfunction, Gippsland GA-8, nr Lombadina Airport, Western Australia, 22 August 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ao-2025-007",
+   "pdfUrl": null
+  },
+  {
+   "id": "mo-2025-205",
+   "reportNumber": "MO-2025-205",
+   "kind": "maritime",
+   "status": "Published",
+   "date": "2025-08-05",
+   "title": "Sailing yacht Mollie, crew fatality, near Isle of Wight, UK, 5 August 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/mo-2025-205",
+   "pdfUrl": null
+  },
+  {
+   "id": "ao-2025-003",
+   "reportNumber": "AO-2025-003",
+   "kind": "aviation",
+   "status": "Published",
+   "date": "2025-07-27",
+   "title": "Bell Textron Canada Limited 206L-3 helicopter, ZK-IGD Loss of control – ground 4.5 NM west of Whakatāne, 27 July 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ao-2025-003",
+   "pdfUrl": null
+  },
+  {
+   "id": "mo-2025-204",
+   "reportNumber": "MO-2025-204",
+   "kind": "maritime",
+   "status": "Published",
+   "date": "2025-05-24",
+   "title": "Bulk carrier Olivia Boiler blowback resulting in serious injuries South Port, Bluff, New Zealand 24 May 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/mo-2025-204",
+   "pdfUrl": null
+  },
+  {
+   "id": "ro-2025-106",
+   "reportNumber": "RO-2025-106",
+   "kind": "rail",
+   "status": "Published",
+   "date": "2025-05-08",
+   "title": "Train DT80 near miss with track workers Plimmerton 8 May 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ro-2025-106",
+   "pdfUrl": null
+  },
+  {
+   "id": "ro-2025-105",
+   "reportNumber": "RO-2025-105",
+   "kind": "rail",
+   "status": "Published",
+   "date": "2025-04-06",
+   "title": "Freight train MP8 Collision with hi-rail vehicle 72.28 km East Coast Main Trunk line Near Kaimai Tunnel 06 April 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ro-2025-105",
+   "pdfUrl": null
+  },
+  {
+   "id": "ro-2025-104",
+   "reportNumber": "RO-2025-104",
+   "kind": "rail",
+   "status": "Published",
+   "date": "2025-03-27",
+   "title": "Wellington Station signalling power outage, 27 March 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/ro-2025-104",
+   "pdfUrl": null
+  },
+  {
+   "id": "mo-2025-203",
+   "reportNumber": "MO-2025-203",
+   "kind": "maritime",
+   "status": "Published",
+   "date": "2025-03-20",
+   "title": "Bulk carrier, Thor Nitnirund Serious injury Cook Strait, New Zealand 20 March 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/mo-2025-203",
+   "pdfUrl": null
+  },
+  {
+   "id": "mo-2025-202",
+   "reportNumber": "MO-2025-202",
+   "kind": "maritime",
+   "status": "Published",
+   "date": "2025-02-25",
+   "title": "Jet boat Discovery, Skippers Canyon, Queenstown, 25 February 2025",
+   "pageUrl": "https://www.taic.org.nz/inquiry/mo-2025-202",
+   "pdfUrl": null
+  }
+ ]
+}
