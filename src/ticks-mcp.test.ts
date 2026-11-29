@@ -237,6 +237,11 @@ async function main(): Promise<void> {
       assert.ok(shop.products.some((p) => p.path === "/pma-ssed"));
       assert.ok(shop.products.some((p) => p.path === "/cber-reviews"));
       assert.ok(shop.products.some((p) => p.path === "/niosh-fffipp"));
+      assert.ok(shop.products.some((p) => p.path === "/dhs-oig-reports"));
+      assert.ok(shop.products.some((p) => p.path === "/dot-oig-reports"));
+      assert.ok(shop.products.some((p) => p.path === "/doj-oig-reports"));
+      assert.ok(shop.products.some((p) => p.path === "/treasury-oig-reports"));
+      assert.ok(shop.products.some((p) => p.path === "/ntsb-orders"));
 
       const wellKnown = (await (await fetch(`${base}${WELL_KNOWN_PATH}`)).json()) as {
         mcp?: string;
@@ -291,6 +296,11 @@ async function main(): Promise<void> {
       assert.ok(localPaths.includes("/pma-ssed"), "local well-known lists /pma-ssed");
       assert.ok(localPaths.includes("/cber-reviews"), "local well-known lists /cber-reviews");
       assert.ok(localPaths.includes("/niosh-fffipp"), "local well-known lists /niosh-fffipp");
+      assert.ok(localPaths.includes("/dhs-oig-reports"), "local well-known lists /dhs-oig-reports");
+      assert.ok(localPaths.includes("/dot-oig-reports"), "local well-known lists /dot-oig-reports");
+      assert.ok(localPaths.includes("/doj-oig-reports"), "local well-known lists /doj-oig-reports");
+      assert.ok(localPaths.includes("/treasury-oig-reports"), "local well-known lists /treasury-oig-reports");
+      assert.ok(localPaths.includes("/ntsb-orders"), "local well-known lists /ntsb-orders");
 
       const llms = await (await fetch(`${base}${LLMS_PATH}`)).text();
       assert.ok(llms.includes("GET/POST /mcp"));
@@ -394,6 +404,11 @@ async function main(): Promise<void> {
       assert.ok(listBody.result.tools.some((t) => t.name === "pma-ssed"), "MCP tools include /pma-ssed from well-known");
       assert.ok(listBody.result.tools.some((t) => t.name === "cber-reviews"), "MCP tools include /cber-reviews from well-known");
       assert.ok(listBody.result.tools.some((t) => t.name === "niosh-fffipp"), "MCP tools include /niosh-fffipp from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "dhs-oig-reports"), "MCP tools include /dhs-oig-reports from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "dot-oig-reports"), "MCP tools include /dot-oig-reports from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "doj-oig-reports"), "MCP tools include /doj-oig-reports from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "treasury-oig-reports"), "MCP tools include /treasury-oig-reports from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "ntsb-orders"), "MCP tools include /ntsb-orders from well-known");
 
       const unpaid = await fetch(`${base}${MCP_PATH}`, {
         method: "POST",

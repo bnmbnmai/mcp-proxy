@@ -73,6 +73,14 @@ build/msha-fatals.*
 build/pma-ssed.*
 build/cber-reviews.*
 build/niosh-fffipp.*
+build/official-index-door.*
+build/dhs-oig-reports.*
+build/dot-oig-reports.*
+build/doj-oig-reports.*
+build/treasury-oig-reports.*
+build/ntsb-orders.*
+build/inkling-doors.*
+build/collects/
 build/stranger-settle-alert.*
 build/live-door-loop-closer.*
 build/ticks-ams.*
@@ -138,6 +146,11 @@ data/msha-fatals/
 data/pma-ssed/
 data/cber-reviews/
 data/niosh-fffipp/
+data/dhs-oig-reports/
+data/dot-oig-reports/
+data/doj-oig-reports/
+data/treasury-oig-reports/
+data/ntsb-orders/
 data/bsee-reports/
 data/oshrc-orders/
 data/epa-alj/
