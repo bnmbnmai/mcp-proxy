@@ -70,6 +70,9 @@ build/mspb-decisions.*
 build/ferc-issuances.*
 build/cftc-reparations.*
 build/msha-fatals.*
+build/pma-ssed.*
+build/cber-reviews.*
+build/niosh-fffipp.*
 build/stranger-settle-alert.*
 build/live-door-loop-closer.*
 build/ticks-ams.*
@@ -132,6 +135,9 @@ data/fsis-humane/
 data/epa-cafo/
 data/fmshrc-orders/
 data/msha-fatals/
+data/pma-ssed/
+data/cber-reviews/
+data/niosh-fffipp/
 data/bsee-reports/
 data/oshrc-orders/
 data/epa-alj/

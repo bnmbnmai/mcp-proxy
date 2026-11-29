@@ -234,6 +234,9 @@ async function main(): Promise<void> {
       assert.ok(shop.products.some((p) => p.path === "/mspb-decisions"));
       assert.ok(shop.products.some((p) => p.path === "/ferc-issuances"));
       assert.ok(shop.products.some((p) => p.path === "/cftc-reparations"));
+      assert.ok(shop.products.some((p) => p.path === "/pma-ssed"));
+      assert.ok(shop.products.some((p) => p.path === "/cber-reviews"));
+      assert.ok(shop.products.some((p) => p.path === "/niosh-fffipp"));
 
       const wellKnown = (await (await fetch(`${base}${WELL_KNOWN_PATH}`)).json()) as {
         mcp?: string;
@@ -285,6 +288,9 @@ async function main(): Promise<void> {
       assert.ok(localPaths.includes("/mspb-decisions"), "local well-known lists /mspb-decisions");
       assert.ok(localPaths.includes("/ferc-issuances"), "local well-known lists /ferc-issuances");
       assert.ok(localPaths.includes("/cftc-reparations"), "local well-known lists /cftc-reparations");
+      assert.ok(localPaths.includes("/pma-ssed"), "local well-known lists /pma-ssed");
+      assert.ok(localPaths.includes("/cber-reviews"), "local well-known lists /cber-reviews");
+      assert.ok(localPaths.includes("/niosh-fffipp"), "local well-known lists /niosh-fffipp");
 
       const llms = await (await fetch(`${base}${LLMS_PATH}`)).text();
       assert.ok(llms.includes("GET/POST /mcp"));
@@ -385,6 +391,9 @@ async function main(): Promise<void> {
       assert.ok(listBody.result.tools.some((t) => t.name === "mspb-decisions"), "MCP tools include /mspb-decisions from well-known");
       assert.ok(listBody.result.tools.some((t) => t.name === "ferc-issuances"), "MCP tools include /ferc-issuances from well-known");
       assert.ok(listBody.result.tools.some((t) => t.name === "cftc-reparations"), "MCP tools include /cftc-reparations from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "pma-ssed"), "MCP tools include /pma-ssed from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "cber-reviews"), "MCP tools include /cber-reviews from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "niosh-fffipp"), "MCP tools include /niosh-fffipp from well-known");
 
       const unpaid = await fetch(`${base}${MCP_PATH}`, {
         method: "POST",

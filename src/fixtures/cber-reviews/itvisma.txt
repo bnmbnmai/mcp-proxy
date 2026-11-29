@@ -1,0 +1,88 @@
+Individuals using assistive technology may not be able to fully
+access the information contained in this file. For assistance,
+please call 800-835-4709 or 240-402-8010, extension 1. CBER
+Consumer Affairs Branch or send an e-mail to: ocod@fda.hhs.gov
+and include 508 Accommodation and the title of the document in
+the subject line of your e-mail.
+
+                     Summary Basis for Regulatory Action
+
+Date:                     November 24, 2025
+From:                     Tania Rosen-Cheriyan, PhD, Review Committee Chair,
+                          Division of Gene Therapy 1 (DGT1)
+                          Office of Gene Therapy (OGT)
+                          Office of Therapeutic Products (OTP)
+
+
+
+
+BLA STN:                  BLA 125856/0
+Applicant:                Novartis Gene Therapies, Inc.
+Submission Receipt        March 28, 2025
+Date:
+PDUFA Action Due          November 26, 2025
+Date:
+Proper Name:              onasemnogene abeparvovec-brve
+Proprietary Name:         ITVISMA
+Indication:               Treatment of spinal muscular atrophy (SMA) in adult and
+                          pediatric patients 2 years of age and older with confirmed
+                          mutations in survival motor neuron 1 (SMN1) gene.
+* PDUFA=Prescription Drug User Fee Act
+
+Recommended Action: The Review Committee recommends approval of this product.
+
+
+
+
+______________________________________________________________________
+Acting Director, Office of Clinical Evaluation, Office of Therapeutic Products.
+
+            Discipline Reviews             Reviewer / Consultant - Office/Division
+
+Regulatory                                 Crystal Melendez
+                                           Regulatory Project Manager
+                                           CBER/OTP/ORMRR/DRMRR2/RMSB2
+
+
+CMC                                        Tania Rosen-Cheriyan, PhD
+  CMC Product (Product Office and         CMC Reviewer/Committee Chair
+   OCBQ/DBSQC)                             CBER/OTP/OGT/DGT1/GTB2
+  Facilities review (OCBQ/DMPQ)
+  Establishment Inspection Report         Sharmila Shrestha, DMPQ,
+   (OCBQ/DMPQ and Product Office)          CBER/OCBQ/DMPQ/MRB3
+  QC, Test Methods, Product Quality
+   (OCBQ/DBSQC)                            Marie Anderson, OCBQ Lot Release,
+  FONSI                                   CBER/OCBQ/DBSQC/QAB
+
+
+Clinical                                   Mike Singer,
+  Clinical (Product Office)               CBER/OTP/OCE/DCEGM/GMB2
+
+                                           Ning Hu,
+                                           CBER/OTP/OCE/DCEGM/GMB2
+
+    Postmarketing safety                  Douglas Rouse,
+     Pharmacovigilance review              CBER/OBPV/DPV/PB2
+     (OBPV/DPV)
+
+    BIMO                                  Char-Dell Edwards, BIMO,
+                                           CBER/OCBQ/DIS/BMB
+
+
+Statistical                                Boyang Tang, CBER/OBPV/DB/TEB1
+  Clinical data (OBPV/DB)
+  Non-clinical data
+
+
+Non-clinical/Pharmacology/Toxicology       Gregory Salimando,
+  Toxicology (Product Office)             CBER/OTP/OPT/DPT1/PTB1
+  Developmental toxicology (Product
+    Office)
+  Animal pharmacology
+
+
+Clinical Pharmacology                      Yang Chang, PhD
+                                           CBER/OTP/OCE/DCEGM/GMB1
+
+
+                                       2

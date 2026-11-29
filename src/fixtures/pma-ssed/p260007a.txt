@@ -1,0 +1,97 @@
+October 1, 2026
+
+
+Edwards Lifesciences, LLC
+Ashwini Jacob
+Vice President, Regulatory Affairs
+One Edwards Way
+Irvine, California 92614
+
+
+Re: P260007
+    Trade/Device Name: AUTUS Size-Adjustable Valve
+    Product Code: SJL
+    Filed: February 9, 2026
+    Amended: July 1, 2026; July 27, 2026; August 5, 2026
+
+Dear Ashwini Jacob:
+
+The Center for Devices and Radiological Health (CDRH) of the Food and Drug Administration (FDA) has
+completed its review of your premarket approval application (PMA) for the AUTUS Size-Adjustable Valve.
+This device is indicated for the management of pediatric patients weighing ≥10 kg who require surgical
+pulmonary valve replacement for dysfunctional native or surgically-repaired right ventricular outflow tract
+(RVOT), as determined by echocardiography to meet the following criteria: (1) severe pulmonary stenosis
+(i.e., right ventricle (RV) to pulmonary artery (PA) peak instantaneous gradient ≥ 60 mmHg); (2) ≥ moderate
+pulmonary regurgitation; or (3) ≥ moderate pulmonary stenosis (i.e., RV to PA peak instantaneous gradient ≥
+40 mmHg) and ≥ moderate pulmonary regurgitation. Based upon the information submitted, the PMA is
+approved. You may begin commercial distribution of the device in accordance with the conditions of
+approval described below. Although this letter refers to your product as a device, please be aware that some
+approved products may instead be combination products. The Premarket Approval Database available at
+https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPMA/pma.cfm identifies combination product
+submissions.
+
+The sale and distribution of this device are restricted to prescription use in accordance with 21 CFR 801.109
+and under section 515(d)(1)(B)(ii) of the Federal Food, Drug, and Cosmetic Act (the act). The device is
+further restricted under section 515(d)(1)(B)(ii) of the act insofar as the labeling must specify the specific
+training or experience practitioners need in order to use the device. FDA has determined that these
+restrictions on sale and distribution are necessary to provide reasonable assurance of the safety and
+effectiveness of the device. Your device is therefore a restricted device subject to the requirements in
+sections 502(q) and (r) of the act, in addition to all other applicable requirements, including those governing
+the manufacture, distribution, and marketing of devices.
+
+Expiration dating for this device has been established and approved at 6 months.
+
+
+U.S. Food & Drug Administration
+10903 New Hampshire Avenue                                                          Doc ID# 04017.09.00
+Silver Spring, MD 20993
+www.fda.gov
+
+P260007 - Ashwini Jacob                                                                              Page     2
+
+
+
+Continued approval of the PMA is contingent upon the submission of periodic reports, required under 21
+CFR 814.84, at intervals of one year (unless otherwise specified) from the date of approval of the original
+PMA. This report, identified as "Annual Report" and bearing the applicable PMA reference number, should
+be submitted to the CDRH Portal. The Annual Report should indicate the beginning and ending date of the
+period covered by the report and must include the information required by 21 CFR 814.84.
+
+In addition to the above, and in order to provide continued reasonable assurance of the safety and
+effectiveness of the PMA device, under 21 CFR 814.82(a)(9), the Annual Report must include, separately for
+each model number (if applicable), the number of devices sold and distributed during the reporting period,
+including those distributed to distributors. The distribution data will serve as a denominator and provide
+necessary context for FDA to ascertain the frequency and prevalence of adverse events, as FDA evaluates the
+continued safety and effectiveness of the device.
+
+You have agreed to provide the following non-clinical information in a report, which may be followed by a
+PMA supplement where applicable.
+
+   1. You will conduct a stress-life test to determine the endurance limit of the AUTUS Size-Adjustable
+      Valve frame material. The study will be instituted no later than 12 months of this letter.
+
+Be advised that failure to comply with any post-approval requirement, including the timeline outlined above,
+constitutes grounds for FDA withdrawal of approval of the PMA in accordance with 21 CFR 814.82(c) and
+21 CFR 814.46(a)(2).
+
+You must obtain approval of your post-approval study (PAS) protocol(s) within 60 days from the date of this
+order. Within 30 days of your receipt of this letter, you must submit a PMA supplement that includes a
+complete protocol of your post-approval study described below. Your PMA supplement should be clearly
+labeled as a "PMA Post-Approval Study Protocol" as noted below and submitted to the CDRH Portal. Please
+reference the PMA number above to facilitate processing. If there are multiple protocols being finalized after
+PMA approval, please submit each protocol as a separate PMA supplement.
+
+In addition to the Annual Report requirements, you must provide the following data in post-approval study
+(PAS) reports for each PAS listed below.
+
+   1. Continued Follow-Up of the Premarket Cohort: The study will consist of all patients who were
+      enrolled under the IDE, including the Continued Access Protocol investigation. The objective of this
+      study is to characterize the clinical outcomes annually through 10 years. Data will be collected per
+      the study protocol, including but not limited to: freedom from device-related complications
+      (including death, valve thrombosis requiring reintervention, and symptomatic thromboembolism),
+      acute procedural success, mean right ventricular outflow tract (RVOT) gradient, pulmonary
+      regurgitation grade, pulmonary stenosis grade, right ventricular dimensions and strain, left ventricular
+      function and strain, reinterventions, adverse events, valve stent fracture, and Modified Ross Class for
+      Pediatric Heart Failure. Data will also be collected following post-implant valve expansions,
+      including freedom from device-related complications, post-implant valve expansion acute procedural
+      success, and hemodynamic performance. Data will be analyzed descriptively.

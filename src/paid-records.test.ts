@@ -1263,6 +1263,9 @@ async function main(): Promise<void> {
   assert.equal(EXTRACTED_BODY_SKUS.includes("ferc-issuances"), true);
   assert.equal(EXTRACTED_BODY_SKUS.includes("cftc-reparations"), true);
   assert.equal(EXTRACTED_BODY_SKUS.includes("msha-fatals"), true);
+  assert.equal(EXTRACTED_BODY_SKUS.includes("pma-ssed"), true);
+  assert.equal(EXTRACTED_BODY_SKUS.includes("cber-reviews"), true);
+  assert.equal(EXTRACTED_BODY_SKUS.includes("niosh-fffipp"), true);
   assert.equal((EXTRACTED_BODY_SKUS as readonly string[]).includes("ticks"), false);
 
   const fatGmpCards = Array.from({ length: 120 }, (_, i) => {

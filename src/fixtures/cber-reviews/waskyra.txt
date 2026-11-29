@@ -1,0 +1,72 @@
+Summary Basis for Regulatory Action
+Date:                     December 9, 2025
+From:                     Laura DeMaster, PhD
+                          Review Committee Chair
+                          Office of Gene Therapy (OGT)
+                          Office of Therapeutic Products (OTP)
+
+BLA STN:                  125846
+Applicant:                Fondazione Telethon ETS
+Submission Receipt        January 10, 2025
+Date:
+Action Due Date:          December 10, 2025
+Proper Name:              etuvetidigene autotemcel
+Proprietary Name:         WASKYRA
+Indication:               Treatment of pediatric patients aged 6 months and older
+                          and adults with Wiskott-Aldrich Syndrome (WAS) who
+                          have a mutation in the WAS gene for whom hematopoietic
+                          stem cell transplantation (HSCT) is appropriate and no
+                          suitable human leukocyte antigen (HLA)-matched related
+                          stem cell donor is available.
+* PDUFA=Prescription Drug User Fee Act
+
+Recommended Action: The Review Committee recommends approval of etuvetidigene
+autotemcel via traditional approval pathway.
+
+
+
+
+______________________________________________________________________
+Director, Product Office
+
+
+
+
+______________________________________________________________________
+Director, Office of Compliance and Biologics Quality
+
+           Discipline Reviews                 Reviewer / Consultant - Office/Division
+Regulatory                                 Cecilia Crowley, CBER/OTP/ORMRR
+CMC                                        Laura DeMaster, CBER/OTP/OGT
+  • CMC Product (Product Office and        Jared Greenleaf, CBER/OCBQ/DMPQ
+    OCBQ/DBSQC)                            George Kastanis, CBER/OCBQ/DBSQC
+  • Facilities review (OCBQ/DMPQ)          Stella Lee, CBER/OTP/OGT
+  • Establishment Inspection Report        Tao Pan, CBER/OCBQ/DBSQC/LAC
+    (OCBQ/DMPQ and Product Office)         Teisha Rowland, CBER/OTP/OGT
+  • QC, Test Methods, Product Quality      Wei Tu, CBER/OCBQ/DBSQC/LBVI
+    (OCBQ/DBSQC and Product Office)        Debra Vause, CBER/OCBQ/DMPQ
+                                           Claire Wernly, CBER/OCBQ/DBSQC/LMIVTS
+Clinical                                   Gumei Liu, CBER/OTP/PSPS
+  • Clinical (Product Office)              Rochelle DalsanVaughn, CBER/OBPV/DPV
+  • Postmarketing safety Pharmacovigilance Jennifer Chan, CBER/OCBQ/DIS
+      review (OBPV/DE)
+  • BIMO
+Statistical                                Freda Cooner, CBER/OBPV/DB
+  • Clinical data (OBPV/DB)                Jiang (Jessica) Hu, CBER/OBPV/DB
+  • Non-clinical data
+Non-clinical/Pharmacology/Toxicology       David Cantu, CBER/OTP/OPT
+Clinical Pharmacology                      Xing Jing, CBER/OTP/OCE/DCEH
+Labeling
+  • Clinical (OTP/OCE)                     Afsah Amin, CBER/OTP/OCE/DCEGM
+  • Promotional (OCBQ/APLB)                CAPT Teresa Vu, CBER/OCBQ/DCM/APLB
+
+Consults                                    Andrey Sarafanov, CBER/OTP/OPPT
+                                            Namangolwa Jane Mutanga,
+                                            CBER/OBPV/DABRA/ARWEB
+                                            Weidong Gu, CBER/OBPV/DABRA/ARWEB
+                                            Xinyi Ng, CBER/OBPV/DABRA/BRAB
+
+
+
+
+                                        2
