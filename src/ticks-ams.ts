@@ -375,6 +375,11 @@ export const AMS_NATIONAL_REPORTS: readonly AmsReport[] = [
   { slug: "3621", group: "inputs", region: "oklahoma", title: "Oklahoma Production Cost", esmisPublication: "" },
   { slug: "3657", group: "inputs", region: "pacific_northwest", title: "Pacific Northwest Production Cost", esmisPublication: "" },
   { slug: "3726", group: "inputs", region: "pennsylvania", title: "Pennsylvania Production Cost", esmisPublication: "" },
+  { slug: "2789", group: "inputs", region: "south_carolina", title: "South Carolina Production Cost", esmisPublication: "" },
+  { slug: "3927", group: "cattle", region: "tennessee", title: "Tennessee Direct-to-Consumer Beef", esmisPublication: "" },
+  { slug: "3727", group: "dairy", region: "vermont", title: "Vermont Monthly Organic Dairy", esmisPublication: "", pdfNames: ["vt_da001"] },
+  { slug: "3800", group: "dairy", region: "pennsylvania", title: "Pennsylvania Monthly Organic Dairy", esmisPublication: "", pdfNames: ["pn_da001"] },
+  { slug: "fvdidnop", group: "produce", region: "national", title: "National Potato and Onion Report", esmisPublication: "", pdfNames: ["fvdidnop"] },
 ];
 
 export const SKIPPED_SOURCES = [
@@ -5921,7 +5926,367 @@ export function parseActualSlaughterReport(text: string, report: AmsReport, sour
 }
 
 
+
+// --- leftover fat-cache parsers (AMS_3927, state organic dairy, FVDIDNOP) ---
+function monthKey(raw: string): string | null {
+  const m = raw.match(
+    /\b(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})\b/i,
+  );
+  if (!m) return null;
+  const mon = MONTHS[m[1].toLowerCase()];
+  return mon ? `${m[2]}-${mon}` : null;
+}
+
+function namedDay(raw: string): string | null {
+  const m = raw.match(
+    /\b(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun|Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)?,?\s*(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2}),\s+(\d{4})\b/i,
+  );
+  if (!m) return null;
+  const mon = MONTHS[m[1].toLowerCase()];
+  return mon ? `${m[3]}-${mon}-${m[2].padStart(2, "0")}` : null;
+}
+
+function fatMoney(raw: string): number | null {
+  const n = Number(String(raw).replace(/[$,%\s]/g, "").replace(/,/g, ""));
+  return Number.isFinite(n) ? n : null;
+}
+
+export function parseStateOrganicDairy(text: string, report: AmsReport, sourceUrl: string): AmsTick[] {
+  const hdr = text.match(
+    /(Pennsylvania|Vermont)\s+Monthly Organic Dairy Report\s*-?\s*((?:January|February|March|April|May|June|July|August|September|October|November|December)\s+\d{4})/i,
+  );
+  if (!hdr) return [];
+  const state = hdr[1][0].toUpperCase() + hdr[1].slice(1).toLowerCase();
+  const asOf = namedDay(text) ?? parseReportDate(text);
+  if (!asOf) return [];
+  const slugName = text.match(/Slug Name:\s*([A-Z]{2}_DA\d{3})/i)?.[1] ?? (state === "Pennsylvania" ? "PN_DA001" : "VT_DA001");
+  const partner = state === "Pennsylvania" ? "Center for Dairy Excellence + USDA AMS" : "VAAFM + USDA AMS";
+  const source = `${partner} ${slugName} (AMS_${report.slug})`;
+  const market = state;
+  const stateTok = hyphenSlug(state);
+  let section: "price" | "production" | "components" | "" = "";
+  const byMonth = new Map<string, { month: string; volume?: number; min?: number; max?: number; wavg?: number; daily?: number; monthly?: number; butterfat?: number; protein?: number }>();
+  const monthName = /^(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{4})\b/i;
+  for (const line of text.split(/\r?\n/)) {
+    const u = line.trim();
+    if (u.startsWith("Fluid Milk Price")) { section = "price"; continue; }
+    if (u.includes("Avg. Daily Production")) { section = "production"; continue; }
+    if (u.includes("Weighted Average Butterfat")) { section = "components"; continue; }
+    const m = u.match(monthName);
+    if (!m || !section) continue;
+    const month = `${m[1]} ${m[2]}`;
+    const key = monthKey(month);
+    if (!key) continue;
+    const vals = [...u.slice(m[0].length).matchAll(/\$?[\d,]+\.?\d*%?/g)].map((x) => fatMoney(x[0])).filter((n): n is number => n != null);
+    const row = byMonth.get(key) ?? { month };
+    if (section === "price" && vals.length >= 4) {
+      row.volume = vals[0];
+      row.min = Math.min(vals[1], vals[2]);
+      row.max = Math.max(vals[1], vals[2]);
+      row.wavg = vals[3];
+    } else if (section === "production" && vals.length >= 3) {
+      row.volume = vals[0];
+      row.daily = vals[1];
+      row.monthly = vals[2];
+    } else if (section === "components" && vals.length >= 2) {
+      row.butterfat = vals[0];
+      row.protein = vals[1];
+    } else continue;
+    byMonth.set(key, row);
+  }
+  const out: AmsTick[] = [];
+  const push = (partial: Omit<AmsTick, "group" | "asOf" | "source" | "sourceUrl" | "reportDate" | "market" | "series">) => {
+    out.push({
+      ...partial,
+      group: "dairy",
+      market,
+      asOf,
+      source,
+      sourceUrl,
+      reportDate: asOf,
+      series: slugName,
+    });
+  };
+  for (const [key, row] of [...byMonth.entries()].sort()) {
+    if (row.wavg != null) {
+      push({
+        id: `dairy.ams_${report.slug}.${stateTok}.${key}.fluid_pay_wavg`,
+        commodity: "Organic milk",
+        label: `${state} organic farm-gate milk pay price, ${row.month}`,
+        classGrade: `volume ${row.volume ?? ""} lb`.trim(),
+        unit: "$/cwt",
+        price: row.wavg,
+        lo: row.min,
+        hi: row.max,
+      });
+    }
+    if (row.daily != null) {
+      push({
+        id: `dairy.ams_${report.slug}.${stateTok}.${key}.daily_lb_per_cow`,
+        commodity: "Organic milk",
+        label: `${state} organic milk, average daily production per cow, ${row.month}`,
+        classGrade: row.monthly != null ? `${row.monthly} lb/cow/month` : "",
+        unit: "lb/cow/day",
+        price: row.daily,
+      });
+    }
+    if (row.butterfat != null) {
+      push({
+        id: `dairy.ams_${report.slug}.${stateTok}.${key}.butterfat_pct`,
+        commodity: "Organic milk",
+        label: `${state} organic milk, weighted average butterfat, ${row.month}`,
+        classGrade: row.protein != null ? `protein ${row.protein}%` : "",
+        unit: "%",
+        price: row.butterfat,
+      });
+    }
+    if (row.protein != null) {
+      push({
+        id: `dairy.ams_${report.slug}.${stateTok}.${key}.protein_pct`,
+        commodity: "Organic milk",
+        label: `${state} organic milk, weighted average protein, ${row.month}`,
+        classGrade: row.butterfat != null ? `butterfat ${row.butterfat}%` : "",
+        unit: "%",
+        price: row.protein,
+      });
+    }
+  }
+  return out;
+}
+
+const DTC_SECTIONS = [
+  "Variety Meats",
+  "Carcass Pricing ($/Each)",
+  "Carcass Pricing ($/lb)",
+  "Processed Product",
+  "Steaks/Roasts",
+  "Steaks",
+  "Roasts",
+  "Ground",
+  "Other",
+  "Processed",
+  "Carcass Pricing",
+] as const;
+
+function dtcUnit(section: string, item: string): string {
+  const m = item.match(/\((\$\/[A-Za-z]+)\)/);
+  if (m) return m[1];
+  return section.includes("$/Each") ? "$/each" : "$/lb";
+}
+
+export function parseTnDtcBeef(text: string, report: AmsReport, sourceUrl: string): AmsTick[] {
+  const asOf = namedDay(text) ?? parseReportDate(text);
+  if (!asOf) return [];
+  const source = `USDA AMS LPGMN + Tennessee Dept of Agriculture AMS_${report.slug} Tennessee Direct-to-Consumer Beef`;
+  const out: AmsTick[] = [];
+  let block: "conventional" | "grass-fed" | "" = "";
+  let split: number | null = null;
+  const stL: { section: string } = { section: "" };
+  const stR: { section: string } = { section: "" };
+  const parseSeg = (seg: string, state: { section: string }, which: "conventional" | "grass-fed") => {
+    if (!seg.trim()) return;
+    let body = seg.trim();
+    if (body.startsWith("Item")) return;
+    for (const sec of DTC_SECTIONS) {
+      const re = new RegExp("^" + sec.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "(\\s{2,}|$)");
+      const m = body.match(re);
+      if (m) {
+        state.section = sec;
+        body = body.slice(m[0].length).trim();
+        break;
+      }
+    }
+    if (!body) return;
+    const nums = [...body.matchAll(/\d+\.\d{2}/g)].map((m) => Number(m[0]));
+    const item = body.split(/\d+\.\d{2}/)[0].replace(/\s*-\s*$/, "").trim();
+    if (!item || item === "Item" || item === "Avg" || item.startsWith("Section")) return;
+    const sec = state.section;
+    if (!nums.length) return;
+    let lo = nums[0], hi = nums[0], avg = nums[0];
+    if (nums.length >= 3) { lo = nums[0]; hi = nums[1]; avg = nums[2]; }
+    else if (nums.length === 2) { lo = nums[0]; hi = nums[1]; avg = (nums[0] + nums[1]) / 2; }
+    const unit = dtcUnit(sec, item);
+    out.push({
+      id: `cattle.ams_${report.slug}.tennessee.${which}.${hyphenSlug(sec)}.${hyphenSlug(item)}`,
+      group: "cattle",
+      commodity: which === "grass-fed" ? "Grass-fed beef" : "Beef",
+      label: `Tennessee ${which === "grass-fed" ? "grass-fed " : ""}direct-to-consumer ${item}`,
+      market: "Tennessee direct-to-consumer",
+      classGrade: sec,
+      unit,
+      price: avg,
+      lo,
+      hi,
+      asOf,
+      source,
+      sourceUrl,
+      reportDate: asOf,
+      series: `AMS_${report.slug}`,
+    });
+  };
+  for (const line of text.split(/\r?\n/)) {
+    const s = line.trim();
+    if (s.startsWith("Tennessee Grass-Fed Beef")) {
+      block = "grass-fed";
+      stL.section = "";
+      stR.section = "";
+      continue;
+    }
+    if (s.startsWith("Tennessee Beef - Direct")) {
+      block = "conventional";
+      continue;
+    }
+    if (!block) continue;
+    if (s.startsWith("Source:")) break;
+    const hw = line.match(/\b(Section|Item)\b/);
+    if (hw) {
+      const hdr = [...line.matchAll(new RegExp("\\b" + hw[1] + "\\b", "g"))].map((m) => m.index ?? -1).filter((i) => i >= 0);
+      if (hdr.length >= 2 && line.includes("Avg") && s.startsWith(hw[1])) {
+        split = hdr[1] - 1;
+        continue;
+      }
+    }
+    if (split == null) continue;
+    parseSeg(line.slice(0, split), stL, block);
+    const right = line.slice(split);
+    if (right.trim()) parseSeg(right, stR, block);
+  }
+  return out;
+}
+
+const POTATO_COMMOD = /^(RUSSET|RED|WHITE|YELLOW|GOLD|PURPLE|ROUND|FINGERLING|LONG|SWEET)\b/;
+const PKG_RE = /(bags|sacks|cartons|bins|lb)\b/;
+
+function splitPotatoCols(page: string): string[][] {
+  const lines = page.split(/\r?\n/);
+  const starts = new Map<number, number>();
+  for (const ln of lines) {
+    for (const m of ln.matchAll(/\s{3,}(?=\S)/g)) {
+      const c = m.index != null ? m.index + m[0].length : -1;
+      if (c >= 45 && c <= 80) starts.set(c, (starts.get(c) ?? 0) + 1);
+    }
+  }
+  const hdr = lines.map((ln) => (ln.includes("---") && ln.indexOf("---") >= 45 ? ln.indexOf("---") : -1)).filter((n) => n >= 0);
+  let split: number | null = hdr.length ? Math.min(...hdr) : null;
+  if (split == null && starts.size) {
+    const best = [...starts.entries()].sort((a, b) => b[1] - a[1])[0];
+    if (best && best[1] >= 3) split = best[0];
+  }
+  if (split == null) return [lines];
+  const left: string[] = [];
+  const right: string[] = [];
+  for (const ln of lines) {
+    let cut = split;
+    if (ln.length > split && ln[split - 1] !== " ") {
+      const chunk = ln.slice(0, split + 12);
+      const spaces = [...chunk.matchAll(/\s{2,}/g)];
+      if (spaces.length) cut = (spaces[spaces.length - 1].index ?? 0) + spaces[spaces.length - 1][0].length;
+    }
+    left.push(ln.slice(0, cut).trimEnd());
+    right.push(ln.slice(cut).trimEnd());
+  }
+  return [left, right];
+}
+
+export function parsePotatoOnionReport(text: string, report: AmsReport, sourceUrl: string): AmsTick[] {
+  const issued = text.match(/Issued Daily\s+\w+day,\s+([A-Za-z]+ \d{1,2}, \d{4})/i)?.[1];
+  const asOf = issued ? namedDay(issued) : namedDay(text) ?? parseReportDate(text);
+  if (!asOf) return [];
+  const source = `USDA AMS National Potato and Onion Report (AMS_${report.slug})`;
+  const out: AmsTick[] = [];
+  const seen = new Map<string, number>();
+  const blocks: Array<{ crop: "potato" | "onion"; start: string; end: string }> = [
+    { crop: "potato", start: "POTATO SHIPPING POINT INFORMATION", end: "POTATOES - SHIPMENTS" },
+    { crop: "onion", start: "ONION SHIPPING POINT INFORMATION", end: "ONION - SHIPMENTS" },
+  ];
+  for (const { crop, start, end } of blocks) {
+    const a = text.indexOf(start);
+    if (a < 0) continue;
+    const rest = text.slice(a + start.length);
+    const b = rest.indexOf(end);
+    let sec = b >= 0 ? rest.slice(0, b) : rest;
+    const basis = sec.split("SHIPPING POINT BASI");
+    if (basis.length > 1) sec = basis[1].split("\n").slice(1).join("\n");
+    const stream: string[] = [];
+    for (const page of sec.split(/National Potato and Onion Report Vol\.[^\n]*\n|\f/)) {
+      for (const col of splitPotatoCols(page)) stream.push(...col);
+    }
+    let district = "";
+    let distOpen = false;
+    let commod = "";
+    let pkg: string | null = null;
+    for (const raw of stream) {
+      const s = raw.trim();
+      if (!s) continue;
+      if (s.startsWith("---")) {
+        district = s.replace(/^-+/, "").replace(/-+$/, "").trim();
+        distOpen = true;
+        commod = "";
+        pkg = null;
+        continue;
+      }
+      if (distOpen && s === s.toUpperCase() && !s.startsWith("DEMAND") && !s.startsWith("MARKET") && !POTATO_COMMOD.test(s)) {
+        district += " " + s;
+        continue;
+      }
+      if (s.startsWith("DEMAND") || s.startsWith("MARKET")) {
+        distOpen = false;
+        continue;
+      }
+      distOpen = false;
+      if (POTATO_COMMOD.test(s)) {
+        commod = s;
+        pkg = null;
+        continue;
+      }
+      const price = s.match(/^(.*?\S)\s+(\d+\.\d{2})-(\d+\.\d{2})(?:\s+mostly\s+(\d+\.\d{2})(?:-(\d+\.\d{2}))?)?(.*)$/);
+      if (price && district) {
+        const label = price[1].trim();
+        const isPkg = PKG_RE.test(label) && !/^\d+s$/.test(label);
+        const packageName = isPkg ? label : pkg;
+        const size = isPkg ? null : label;
+        const lo = Number(price[2]);
+        const hi = Number(price[3]);
+        const mostly = price[4] ? Number(price[4]) : null;
+        const note = (price[6] || "").trim() || undefined;
+        const idCore = hyphenSlug([crop, district, commod, packageName ?? "", size ?? ""].filter(Boolean).join("-"));
+        let id = `produce.ams_${report.slug}.${idCore}`;
+        const n = (seen.get(id) ?? 0) + 1;
+        seen.set(id, n);
+        if (n > 1) id = `${id}-${n}`;
+        out.push({
+          id,
+          group: "produce",
+          commodity: commod || crop,
+          label: `${district} ${commod} ${packageName ?? ""} ${size ?? ""}`.replace(/\s+/g, " ").trim(),
+          market: district,
+          classGrade: [packageName, size].filter(Boolean).join(", "),
+          unit: "$/package FOB shipping point",
+          price: mostly ?? (lo + hi) / 2,
+          lo,
+          hi,
+          asOf,
+          source,
+          sourceUrl,
+          reportDate: asOf,
+          series: `AMS_${report.slug}`,
+          note,
+        });
+        continue;
+      }
+      if (PKG_RE.test(s)) {
+        pkg = s;
+      }
+    }
+  }
+  return out;
+}
+
 export function parseAmsReportText(text: string, report: AmsReport, sourceUrl: string): AmsTick[] {
+  if (report.slug === "3927") return parseTnDtcBeef(text, report, sourceUrl);
+  if (report.slug === "3727" || report.slug === "3800") return parseStateOrganicDairy(text, report, sourceUrl);
+  if (report.slug === "fvdidnop") return parsePotatoOnionReport(text, report, sourceUrl);
+
   if (report.slug === "3658") return parseActualSlaughterReport(text, report, sourceUrl);
   if (report.group === "byproduct") {
     if (report.slug === "2838") return parseVarietyMeatReport(text, report, sourceUrl, false);

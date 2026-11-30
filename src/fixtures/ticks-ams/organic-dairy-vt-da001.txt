@@ -1,0 +1,50 @@
+ Vermont Monthly Organic Dairy Report                                                August 2026
+
+November 13, 2026
+     This report is part of a Pilot Program in partnership with the United States Department of Agriculture -
+     Agricultural Marketing Service Market News to collect organic dairy price data as part of the Organic
+     Data Initiative sponsored by the 2018 Farm bill. Data has not been collected or verified by the USDA
+     and its accuracy is the responsibility of the partnering institution.
+                                                               MMN Slug ID 3727/Slug Name: VT_DA001
+
+
+                    Comments                                                            Market Trends
+
+
+       Concern about tariffs on materials from Canada                               Weighted Average
+                                                                                    Price down from
+                                                                                    previous month.
+
+
+
+        Fluid Milk Price ($/cwt; does not include deductions for hauling)
+
+                               Volume (lbs.)      Min Price       Max Price      Weighted Average Price
+           June 2026              825,435            $38.61        $46.70                $39.85
+           July 2026             1,008,982           $32.50        $46.77                $38.49
+          August 2026             842,671            $32.50        $39.94                $37.88
+
+            Volume (daily and monthly production per lactating cow)
+
+                                               Avg. Daily Production/Cow Avg. Monthly Production/Cow
+                             Volume (lbs.)
+                                                          (lbs.)                    (lbs.)
+           June 2026            825,435                   54.81                   1,644.29
+           July 2026           1,008,982                  52.75                         1,635.30
+          August 2026           842,671                   51.00                         1,581.00
+
+
+            Volume (daily and monthly production per lactating cow)
+
+                                Weighted Average Butterfat                  Weighted Average Protein
+            June 2026                        3.93%                                   3.17%
+            July 2026                        3.92%                                   3.13%
+           August 2026                       4.01%                                   3.16%
+
+For questions please contact:
+Josh Knight, Agriculture Development Specialist, Vermont Agency of Agriculture, Food & Markets
+Josh.Knight@vermont.gov, (802) 636-7793
+Jasmine Fields, Organic Dairy Market News Reporter, USDA Agricultural Marketing Service, Jasmine.Fields@usda.gov
+agriculture.vermont.gov/development/local-food/data-tracking
+ams.usda.gov/mnreports/vt_da001.pdf
+

@@ -2052,7 +2052,7 @@ assert.ok(
   "keep first nationwide slice",
 );
 assert.ok(
-  ["2843", "1095", "3646", "2756", "2757", "2867", "2868", "3228", "3229", "3796", "3797", "2907", "1772", "1928", "1833", "2014", "3918", "1872", "3324", "3024", "3616", "3617", "3883", "3511", "2920", "2842", "1655", "2829", "2834", "2835", "2838", "3641"].every((s) => slugs.includes(s)),
+  ["2843", "1095", "3646", "2756", "2757", "2867", "2868", "3228", "3229", "3796", "3797", "2907", "1772", "1928", "1833", "2014", "3918", "1872", "3324", "3024", "3616", "3617", "3883", "3511", "2920", "2842", "1655", "2829", "2834", "2835", "2838", "3641", "3927", "3727", "3800", "fvdidnop"].every((s) => slugs.includes(s)),
   "fat AMS slugs are on the nationwide /ticks walk",
 );
 assert.ok(!slugs.includes("2830"), "AMS_2830 hides stay parked");
@@ -2162,7 +2162,7 @@ assert.ok(
 );
 assert.ok(slugs.includes("3096"), "Eastern Cornbelt Direct AMS_3096 is on the hay/cattle table");
 assert.ok(["2056", "3510", "3512"].every((s) => slugs.includes(s)), "Arkansas weekly and feed 3510/3512 are on the nationwide walk");
-assert.ok(["3051", "3195", "2863", "3159", "3621", "3657", "3726"].every((s) => slugs.includes(s)), "production-cost PDFs are on the nationwide walk");
+assert.ok(["3051", "3195", "2863", "3159", "3621", "3657", "3726", "2789"].every((s) => slugs.includes(s)), "production-cost PDFs are on the nationwide walk");
 assert.ok(slugs.includes("2805"), "AMS_2805 ag energy is on the nationwide /ticks walk");
 assert.ok(!slugs.includes("3798"), "AMS_3798 stays off this pass");
 assert.ok(!slugs.includes("3458") && !slugs.includes("2498"), "LMR hog/pork PDFs stay off the allowlist");
@@ -2590,6 +2590,23 @@ const map = intermountain.find((row) => row.commodity.includes("Phosphate 11-52-
 assert.ok(map, "wrapped MAP row");
 assert.equal(map.price, 1196);
 assert.ok(intermountain.every((row) => row.group === "inputs" && row.asOf === "2026-10-02" && row.source.includes("AMS_3883") && row.sourceUrl.endsWith("ams_3883.pdf")));
+
+const scCost = parseAmsReportText(
+  fx("production-cost-2789.txt"),
+  report("2789"),
+  "https://www.ams.usda.gov/mnreports/ams_2789.pdf",
+);
+assert.ok(scCost.length >= 6, `AMS_2789 rows, got ${scCost.length}`);
+assert.ok(scCost.every((row) => row.group === "inputs" && row.source.includes("AMS_2789") && row.sourceUrl.endsWith("ams_2789.pdf")));
+const scUrea = scCost.find((row) => /urea/i.test(row.id) || /urea/i.test(row.label) || /urea/i.test(row.commodity));
+assert.ok(scUrea, "AMS_2789 urea row");
+assert.equal(scUrea?.price, 581.67);
+const scDap = scCost.find((row) => /dap/i.test(row.id) || /diammonium/i.test(row.label) || /dap/i.test(row.commodity));
+assert.ok(scDap, "AMS_2789 DAP row");
+assert.equal(scDap?.price, 918.33);
+assert.equal(scDap?.lo, 700);
+assert.equal(scDap?.hi, 1055);
+
 assert.ok(!intermountain.some((row) => /interest|fsa/i.test(row.commodity)), "FSA interest link is not a tick");
 
 const processorFeed = parseAmsReportText(

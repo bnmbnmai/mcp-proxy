@@ -5250,6 +5250,7 @@ const GROUP_LABELS: { id: string; name: string }[] = [
   { id: "pulses", name: "Pulses" },
   { id: "wool", name: "Wool" },
   { id: "inputs", name: "Inputs" },
+  { id: "byproduct", name: "By-product drop value" },
   { id: "livestock", name: "Federally inspected slaughter" },
 ];
 
