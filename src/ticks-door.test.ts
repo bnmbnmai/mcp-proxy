@@ -495,6 +495,18 @@ import {
   PRODUCT_ID as USDA_OIG_REPORTS_PRODUCT_ID,
 } from "./usda-oig-reports.js";
 import {
+  NSIA_REPORTS_AMOUNT_ATOMIC,
+  NSIA_REPORTS_MANIFEST_PATH,
+  NSIA_REPORTS_PATH,
+  PRODUCT_ID as NSIA_REPORTS_PRODUCT_ID,
+} from "./nsia-reports.js";
+import {
+  TAIC_REPORTS_AMOUNT_ATOMIC,
+  TAIC_REPORTS_MANIFEST_PATH,
+  TAIC_REPORTS_PATH,
+  PRODUCT_ID as TAIC_REPORTS_PRODUCT_ID,
+} from "./taic-reports.js";
+import {
   FORM_483_AMOUNT_ATOMIC,
   FORM_483_MANIFEST_PATH,
   FORM_483_PATH,
@@ -1247,6 +1259,8 @@ async function main(): Promise<void> {
     assert.ok(spec.paths["/osc-disclosures"]?.get?.["x-payment-info"]);
     assert.ok(spec.paths["/jtsb-reports"]?.get?.["x-payment-info"]);
     assert.ok(spec.paths["/usda-oig-reports"]?.get?.["x-payment-info"]);
+    assert.ok(spec.paths["/nsia-reports"]?.get?.["x-payment-info"]);
+    assert.ok(spec.paths["/taic-reports"]?.get?.["x-payment-info"]);
     assert.equal(
       Object.keys(spec.paths).filter((p) => spec.paths[p].get?.["x-payment-info"]).length,
       PUBLIC_BAZAAR_SKUS.length,
@@ -1514,6 +1528,8 @@ async function main(): Promise<void> {
       OSC_DISCLOSURES_PATH,
       JTSB_REPORTS_PATH,
       USDA_OIG_REPORTS_PATH,
+      NSIA_REPORTS_PATH,
+      TAIC_REPORTS_PATH,
     ]);
     assert.equal(shop.products.find((p) => p.path === TICKS_PATH)?.priceUsdc, "0.05");
     assert.ok(!shop.products.some((p) => p.path === FORM_483_PATH));
@@ -10940,6 +10956,8 @@ async function main(): Promise<void> {
     osc: mkdtempSync(join(tmpdir(), "osc-disclosures-door-")),
     jtsb: mkdtempSync(join(tmpdir(), "jtsb-reports-door-")),
     usda: mkdtempSync(join(tmpdir(), "usda-oig-reports-door-")),
+    nsia: mkdtempSync(join(tmpdir(), "nsia-reports-door-")),
+    taic: mkdtempSync(join(tmpdir(), "taic-reports-door-")),
   };
   const writeInklingSnap = (dir: string, product: string, asOf: string, card: Record<string, unknown>) => {
     writeFileSync(join(dir, "snapshot.json"), JSON.stringify({
@@ -11089,6 +11107,30 @@ async function main(): Promise<void> {
     institution: 'USDA OIG',
     body: `usda-body-needle-oig\n${inklingPad}`,
   });
+  writeInklingSnap(inklingDirs.nsia, NSIA_REPORTS_PRODUCT_ID, "2026-03-19", {
+    id: "nsia-av-2026-08",
+    reportNumber: "2026/08",
+    kind: "aviation",
+    date: "2026-03-19",
+    title: "Textron Aviation Inc.172S LN-AZE Skien airport, Geiteryggen, Norway",
+    pageUrl: "https://www.nsia.no/Aviation/Aviation/Published-reports/2026-08",
+    sourceUrl: "https://www.nsia.no/Aviation/Aviation/Published-reports/2026-08?pid=SHT-Report-ReportFile&attach=1",
+    firm: "NSIA",
+    institution: "NSIA",
+    body: `nsia-body-needle-lnaze\n${inklingPad}`,
+  });
+  writeInklingSnap(inklingDirs.taic, TAIC_REPORTS_PRODUCT_ID, "2025-10-15", {
+    id: "ro-2025-108",
+    reportNumber: "RO-2025-108",
+    kind: "rail",
+    date: "2025-10-15",
+    title: "Freight train 234 Collision with heavy vehicle Elizabeth Street, Waikanae 15 October 2025",
+    pageUrl: "https://www.taic.org.nz/inquiry/ro-2025-108",
+    sourceUrl: "https://www.taic.org.nz/sites/default/files/reports/2026-11/RO-2025-108%20Final%20Report.pdf",
+    firm: "TAIC",
+    institution: "TAIC",
+    body: `taic-body-needle-rail\n${inklingPad}`,
+  });
   await withServer(
     {
       DHS_OIG_REPORTS_DIR: inklingDirs.dhs,
@@ -11102,6 +11144,8 @@ async function main(): Promise<void> {
       OSC_DISCLOSURES_DIR: inklingDirs.osc,
       JTSB_REPORTS_DIR: inklingDirs.jtsb,
       USDA_OIG_REPORTS_DIR: inklingDirs.usda,
+      NSIA_REPORTS_DIR: inklingDirs.nsia,
+      TAIC_REPORTS_DIR: inklingDirs.taic,
       X402_SKIP_SETTLE: "1",
       FORM_483_DIR: join(tmpdir(), "form-483-absent-inkling-doors-"),
     },
@@ -11118,6 +11162,8 @@ async function main(): Promise<void> {
         { path: OSC_DISCLOSURES_PATH, manifest: OSC_DISCLOSURES_MANIFEST_PATH, amount: OSC_DISCLOSURES_AMOUNT_ATOMIC, id: "di-25-001246", needle: "osc-body-needle-di", qHit: '001246', qMiss: '~assets' },
         { path: JTSB_REPORTS_PATH, manifest: JTSB_REPORTS_MANIFEST_PATH, amount: JTSB_REPORTS_AMOUNT_ATOMIC, id: "jtsb-aa2026-8-1", needle: "jtsb-body-needle-air", qHit: 'aircraft', qMiss: 'eng/rep-acci' },
         { path: USDA_OIG_REPORTS_PATH, manifest: USDA_OIG_REPORTS_MANIFEST_PATH, amount: USDA_OIG_REPORTS_AMOUNT_ATOMIC, id: "usda-oig-placeholder", needle: "usda-body-needle-oig", qHit: 'OIG', qMiss: 'sites/default' },
+        { path: NSIA_REPORTS_PATH, manifest: NSIA_REPORTS_MANIFEST_PATH, amount: NSIA_REPORTS_AMOUNT_ATOMIC, id: "nsia-av-2026-08", needle: "nsia-body-needle-lnaze", qHit: 'Geiteryggen', qMiss: 'attach=1' },
+        { path: TAIC_REPORTS_PATH, manifest: TAIC_REPORTS_MANIFEST_PATH, amount: TAIC_REPORTS_AMOUNT_ATOMIC, id: "ro-2025-108", needle: "taic-body-needle-rail", qHit: 'Waikanae', qMiss: 'Final%20Report' },
       ];
       const wk = (await (await fetch(`${base}${WELL_KNOWN_PATH}`)).json()) as { resources: string[] };
       const llms = await (await fetch(`${base}${LLMS_PATH}`)).text();
@@ -12152,7 +12198,7 @@ async function main(): Promise<void> {
   process.env.FORM_483_DIR = join(tmpdir(), "form-483-absent-final-");
   process.env.GMP_DIR = join(tmpdir(), "gmp-absent-final-");
   process.env.GMP_MD_DIR = join(tmpdir(), "gmp-md-absent-final-");
-  assert.deepEqual(PUBLIC_BAZAAR_SKUS, ["ticks", "import-alerts", "mariners", "mariners-d11", "mariners-d7", "mariners-d8", "mariners-d1", "mariners-d5", "mariners-d9", "mariners-d14", "mariners-d17", "warning-letters", "untitled-letters", "awa", "swisspar", "pcac", "ftc-wl", "cfpb-orders", "occ-cd", "fdic-orders", "frb-orders", "ncua-orders", "fincen-orders", "ferc-orders", "ofac-orders", "bis-orders", "cftc-orders", "fifra-orders", "denovo-orders", "ttb-oic", "air-letters", "superfund-rods", "ico-mpn", "cma-ca98", "ema-referrals", "cder-reviews", "npdes-permits", "ofsted-inspections", "ofwat-enforcement", "ofgem-enforcement", "gain", "orr-enforcement", "phmsa-orders", "aaib-reports", "csb-reports", "hhs-oig-reports", "eis-reports", "fsis-humane", "epa-cafo", "fmshrc-orders", "msha-fatals", "bsee-reports", "oshrc-orders", "epa-alj", "epa-eab", "faa-civil-penalty", "stb-decisions", "oalj-decisions", "fmc-orders", "ftc-orders", "nlrb-decisions", "flra-decisions", "ecab-decisions", "fcc-eb-orders", "nmb-determinations", "eeoc-appellate", "ttab-decisions", "ibla-decisions", "ccb-determinations", "uscg-alj-decisions", "cbca-decisions", "mspb-decisions", "ferc-issuances", "cftc-reparations", "pma-ssed", "cber-reviews", "niosh-fffipp", "dhs-oig-reports", "dot-oig-reports", "doj-oig-reports", "treasury-oig-reports", "ntsb-orders", "doi-oig-reports", "dol-oig-reports", "doe-oha-psh", "osc-disclosures", "jtsb-reports", "usda-oig-reports"]);
+  assert.deepEqual(PUBLIC_BAZAAR_SKUS, ["ticks", "import-alerts", "mariners", "mariners-d11", "mariners-d7", "mariners-d8", "mariners-d1", "mariners-d5", "mariners-d9", "mariners-d14", "mariners-d17", "warning-letters", "untitled-letters", "awa", "swisspar", "pcac", "ftc-wl", "cfpb-orders", "occ-cd", "fdic-orders", "frb-orders", "ncua-orders", "fincen-orders", "ferc-orders", "ofac-orders", "bis-orders", "cftc-orders", "fifra-orders", "denovo-orders", "ttb-oic", "air-letters", "superfund-rods", "ico-mpn", "cma-ca98", "ema-referrals", "cder-reviews", "npdes-permits", "ofsted-inspections", "ofwat-enforcement", "ofgem-enforcement", "gain", "orr-enforcement", "phmsa-orders", "aaib-reports", "csb-reports", "hhs-oig-reports", "eis-reports", "fsis-humane", "epa-cafo", "fmshrc-orders", "msha-fatals", "bsee-reports", "oshrc-orders", "epa-alj", "epa-eab", "faa-civil-penalty", "stb-decisions", "oalj-decisions", "fmc-orders", "ftc-orders", "nlrb-decisions", "flra-decisions", "ecab-decisions", "fcc-eb-orders", "nmb-determinations", "eeoc-appellate", "ttab-decisions", "ibla-decisions", "ccb-determinations", "uscg-alj-decisions", "cbca-decisions", "mspb-decisions", "ferc-issuances", "cftc-reparations", "pma-ssed", "cber-reviews", "niosh-fffipp", "dhs-oig-reports", "dot-oig-reports", "doj-oig-reports", "treasury-oig-reports", "ntsb-orders", "doi-oig-reports", "dol-oig-reports", "doe-oha-psh", "osc-disclosures", "jtsb-reports", "usda-oig-reports", "nsia-reports", "taic-reports"]);
   assert.equal(isPublicBazaarSku("warning-letters"), true);
   assert.equal(isPublicBazaarSku("untitled-letters"), true);
   assert.equal(isPublicBazaarSku("awa"), true);
@@ -12230,6 +12276,8 @@ async function main(): Promise<void> {
   assert.equal(isPublicBazaarSku("osc-disclosures"), true);
   assert.equal(isPublicBazaarSku("jtsb-reports"), true);
   assert.equal(isPublicBazaarSku("usda-oig-reports"), true);
+  assert.equal(isPublicBazaarSku("nsia-reports"), true);
+  assert.equal(isPublicBazaarSku("taic-reports"), true);
   assert.equal(isPublicBazaarSku("form-483"), false, "do not persist /form-483 to Bazaar without a cached body");
   assert.equal(isPublicBazaarSku("gmp"), false, "do not persist /gmp to Bazaar without a cached observation body");
   assert.equal(isPublicBazaarSku("gmp-md"), false, "do not persist /gmp-md to Bazaar without a cached observation body");

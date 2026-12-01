@@ -127,14 +127,88 @@ function safeFileId(id: string): string {
   return id.toLowerCase().replace(/[^a-z0-9._-]/g, "_");
 }
 
-function firstOfficialPdf(html: string, pageUrl: string, hosts: string[], rejectUrl?: OfficialIndexDoorSpec["rejectUrl"]): string | null {
+function decodeHref(raw: string): string {
+  return raw.replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#39;/g, "'").trim();
+}
+
+export function isPdfMagic(bytes: Uint8Array): boolean {
+  return bytes.length >= 5 && new TextDecoder().decode(bytes.slice(0, 5)) === "%PDF-";
+}
+
+export function isPdfContentType(value: string | null | undefined): boolean {
+  const ct = String(value ?? "").split(";")[0].trim().toLowerCase();
+  return ct === "application/pdf";
+}
+
+export function looksLikePdfUrl(url: string): boolean {
+  try {
+    return /\.pdf$/i.test(decodeURIComponent(new URL(url).pathname));
+  } catch {
+    try {
+      return /\.pdf(?:$|[?#])/i.test(decodeURIComponent(url));
+    } catch {
+      return /\.pdf(?:$|[?#])/i.test(url);
+    }
+  }
+}
+
+function hrefsOf(html: string): string[] {
+  const out: string[] = [];
+  for (const match of html.matchAll(/href\s*=\s*(?:"([^"]+)"|'([^']+)')/gi)) {
+    const raw = match[1] ?? match[2] ?? "";
+    if (raw) out.push(decodeHref(raw));
+  }
+  return out;
+}
+
+const SKIP_DOC_PATH = /\.(css|js|mjs|map|png|jpe?g|gif|svg|webp|ico|woff2?|ttf|eot)(?:$|[?#])/i;
+const SKIP_DOC_DIR = /\/(?:css|js|inline-images|styles|themes)\//i;
+
+export function firstOfficialPdf(html: string, pageUrl: string, hosts: string[], rejectUrl?: OfficialIndexDoorSpec["rejectUrl"]): string | null {
+  for (const href of hrefsOf(html)) {
+    const url = absUrl(href, pageUrl);
+    if (!url || !looksLikePdfUrl(url) || !isOfficialUrl(url, hosts)) continue;
+    if (SKIP_PDF.test(url) || rejectUrl?.(url)) continue;
+    return url;
+  }
+  // Unquoted href=file.pdf leftovers, same as the original scanner, so existing pages stay covered.
   for (const match of html.matchAll(/href=["']?([^"'\s>]+\.pdf)(?:[?#][^"'\s>]*)?["']?/gi)) {
-    const url = absUrl(match[1], pageUrl);
+    const url = absUrl(decodeHref(match[1]), pageUrl);
     if (!url || !isOfficialUrl(url, hosts)) continue;
     if (SKIP_PDF.test(url) || rejectUrl?.(url)) continue;
     return url;
   }
   return null;
+}
+
+export function officialDocumentCandidates(
+  html: string,
+  pageUrl: string,
+  hosts: string[],
+  rejectUrl?: OfficialIndexDoorSpec["rejectUrl"],
+): string[] {
+  const scored: { url: string; score: number }[] = [];
+  const seen = new Set<string>();
+  for (const href of hrefsOf(html)) {
+    const url = absUrl(href, pageUrl);
+    if (!url || seen.has(url)) continue;
+    if (!isOfficialUrl(url, hosts)) continue;
+    if (looksLikePdfUrl(url)) continue;
+    if (SKIP_PDF.test(url) || rejectUrl?.(url)) continue;
+    if (SKIP_DOC_PATH.test(url) || SKIP_DOC_DIR.test(url)) continue;
+    if (/Native-InnerFile-File/i.test(url) || /[?&]pid=SH-ControlPanel-Logo\b/i.test(url)) continue;
+    let score = 0;
+    if (/[?&]pid=SHT-Report-ReportFile\b/i.test(url)) score += 80;
+    if (/[?&]attach=1\b/i.test(url)) score += 40;
+    if (/[?&]pid=[^&#]*ReportFile/i.test(url)) score += 30;
+    if (/[?&](download|file|document|attach)=/i.test(url)) score += 15;
+    if (/\/(?:download|document|reports|files|media|publications)\b/i.test(url)) score += 10;
+    if (score <= 0) continue;
+    seen.add(url);
+    scored.push({ url, score });
+  }
+  scored.sort((a, b) => b.score - a.score || a.url.localeCompare(b.url));
+  return scored.map((row) => row.url);
 }
 
 export function createOfficialIndexDoor(spec: OfficialIndexDoorSpec): OfficialIndexDoor {
@@ -281,13 +355,33 @@ export function createOfficialIndexDoor(spec: OfficialIndexDoorSpec): OfficialIn
     return result.stdout || "";
   }
 
+  async function fetchPdfProbe(url: string): Promise<boolean> {
+    const res = await fetch(url, {
+      headers: { "User-Agent": HTTP_UA, Accept: "application/pdf,*/*" },
+      redirect: "follow",
+      signal: AbortSignal.timeout(60000),
+    });
+    if (!res.ok) return false;
+    const bytes = new Uint8Array(await res.arrayBuffer());
+    return isPdfMagic(bytes) || isPdfContentType(res.headers.get("content-type"));
+  }
+
   async function resolvePdf(row: Listing): Promise<string | null> {
     if (row.pdfUrl && isOfficialUrl(row.pdfUrl, hosts) && !SKIP_PDF.test(row.pdfUrl) && !spec.rejectUrl?.(row.pdfUrl)) {
       return row.pdfUrl;
     }
     if (!row.pageUrl || !isOfficialUrl(row.pageUrl, hosts)) return null;
     const page = new TextDecoder().decode(await fetchBytes(row.pageUrl, "text/html,application/xhtml+xml;q=0.9,*/*;q=0.8"));
-    return firstOfficialPdf(page, row.pageUrl, hosts, spec.rejectUrl);
+    const fromHref = firstOfficialPdf(page, row.pageUrl, hosts, spec.rejectUrl);
+    if (fromHref) return fromHref;
+    for (const url of officialDocumentCandidates(page, row.pageUrl, hosts, spec.rejectUrl)) {
+      try {
+        if (await fetchPdfProbe(url)) return url;
+      } catch {
+        /* try the next official document candidate */
+      }
+    }
+    return null;
   }
 
   function loadListings(htmlDir: string): Listing[] {
@@ -354,7 +448,7 @@ export function createOfficialIndexDoor(spec: OfficialIndexDoorSpec): OfficialIn
             if (!existsSync(pdfFile)) {
               const bytes = await fetchBytes(pdf, "application/pdf,*/*");
               if (spec.rejectUrl?.(pdf, bytes.length)) return "";
-              if (new TextDecoder().decode(bytes.slice(0, 5)) !== "%PDF-") return "";
+              if (!isPdfMagic(bytes)) return "";
               writeFileSync(pdfFile, bytes);
               fetchedPdfs += 1;
             }

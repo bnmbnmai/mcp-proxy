@@ -248,6 +248,8 @@ async function main(): Promise<void> {
       assert.ok(shop.products.some((p) => p.path === "/osc-disclosures"));
       assert.ok(shop.products.some((p) => p.path === "/jtsb-reports"));
       assert.ok(shop.products.some((p) => p.path === "/usda-oig-reports"));
+      assert.ok(shop.products.some((p) => p.path === "/nsia-reports"));
+      assert.ok(shop.products.some((p) => p.path === "/taic-reports"));
 
       const wellKnown = (await (await fetch(`${base}${WELL_KNOWN_PATH}`)).json()) as {
         mcp?: string;
@@ -313,6 +315,8 @@ async function main(): Promise<void> {
       assert.ok(localPaths.includes("/osc-disclosures"), "local well-known lists /osc-disclosures");
       assert.ok(localPaths.includes("/jtsb-reports"), "local well-known lists /jtsb-reports");
       assert.ok(localPaths.includes("/usda-oig-reports"), "local well-known lists /usda-oig-reports");
+      assert.ok(localPaths.includes("/nsia-reports"), "local well-known lists /nsia-reports");
+      assert.ok(localPaths.includes("/taic-reports"), "local well-known lists /taic-reports");
 
       const llms = await (await fetch(`${base}${LLMS_PATH}`)).text();
       assert.ok(llms.includes("GET/POST /mcp"));
@@ -427,6 +431,8 @@ async function main(): Promise<void> {
       assert.ok(listBody.result.tools.some((t) => t.name === "osc-disclosures"), "MCP tools include /osc-disclosures from well-known");
       assert.ok(listBody.result.tools.some((t) => t.name === "jtsb-reports"), "MCP tools include /jtsb-reports from well-known");
       assert.ok(listBody.result.tools.some((t) => t.name === "usda-oig-reports"), "MCP tools include /usda-oig-reports from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "nsia-reports"), "MCP tools include /nsia-reports from well-known");
+      assert.ok(listBody.result.tools.some((t) => t.name === "taic-reports"), "MCP tools include /taic-reports from well-known");
 
       const unpaid = await fetch(`${base}${MCP_PATH}`, {
         method: "POST",

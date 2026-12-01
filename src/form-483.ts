@@ -506,9 +506,14 @@ async function loadOfficialListings(dir: string): Promise<Form483Listing[]> {
     const listed = parseListingJson(await fetchFdaJson(LISTING_JSON_URL));
     if (listed.length > 0) return listed;
   } catch {
-    /* official JSON missed; HTML first page still has posted 483 rows */
+    /* official JSON missed or 5xx; HTML first page still has posted 483 rows */
   }
-  return parseListingHtml(await fetchFdaText(LISTING_URL));
+  try {
+    return parseListingHtml(await fetchFdaText(LISTING_URL));
+  } catch {
+    /* Akamai 403/503 from this host must not wipe or fail the cached bag. */
+    return [];
+  }
 }
 
 function priorBodies(): Map<string, Form483Letter> {
