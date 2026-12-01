@@ -97,6 +97,12 @@ export const EXTRACTED_BODY_SKUS = [
   "doj-oig-reports",
   "treasury-oig-reports",
   "ntsb-orders",
+  "doi-oig-reports",
+  "dol-oig-reports",
+  "doe-oha-psh",
+  "osc-disclosures",
+  "jtsb-reports",
+  "usda-oig-reports",
 ] as const;
 
 export type ExtractedBodySku = (typeof EXTRACTED_BODY_SKUS)[number];
@@ -217,6 +223,12 @@ export const DOT_OIG_REPORTS_TYPE = "dot-oig-reports";
 export const DOJ_OIG_REPORTS_TYPE = "doj-oig-reports";
 export const TREASURY_OIG_REPORTS_TYPE = "treasury-oig-reports";
 export const NTSB_ORDERS_TYPE = "ntsb-orders";
+export const DOI_OIG_REPORTS_TYPE = "doi-oig-reports";
+export const DOL_OIG_REPORTS_TYPE = "dol-oig-reports";
+export const DOE_OHA_PSH_TYPE = "doe-oha-psh";
+export const OSC_DISCLOSURES_TYPE = "osc-disclosures";
+export const JTSB_REPORTS_TYPE = "jtsb-reports";
+export const USDA_OIG_REPORTS_TYPE = "usda-oig-reports";
 export const CFPB_ORDER_TYPE = "cfpb-order";
 export const OFAC_ORDER_TYPE = "ofac-order";
 export const FRB_ORDER_TYPE = "frb-order";
@@ -311,6 +323,12 @@ export const DOJ_OIG_REPORTS_SOURCE = "https://oig.justice.gov/reports";
 export const TREASURY_OIG_REPORTS_SOURCE = "https://oig.treasury.gov/reports/audit-and-evaluation/";
 export const NTSB_ORDERS_SOURCE =
   "https://www.ntsb.gov/legal/alj/_api/web/lists/getbyTitle('OnO%20Documents')/items";
+export const DOI_OIG_REPORTS_SOURCE = "https://www.doioig.gov/reports";
+export const DOL_OIG_REPORTS_SOURCE = "https://www.oig.dol.gov/audit-reports-results.htm?s=&y=2026&a=all";
+export const DOE_OHA_PSH_SOURCE = "https://www.energy.gov/oha/listings/security-cases";
+export const OSC_DISCLOSURES_SOURCE = "https://osc.gov/cases";
+export const JTSB_REPORTS_SOURCE = "https://jtsb.mlit.go.jp/airrep.html";
+export const USDA_OIG_REPORTS_SOURCE = "https://www.oig.usda.gov/reports/list/audit";
 export const CFPB_ORDER_SOURCE = "https://www.consumerfinance.gov/enforcement/actions/";
 export const OFAC_ORDER_SOURCE = "https://ofac.treasury.gov/civil-penalties-and-enforcement-information";
 export const FRB_ORDER_SOURCE = "https://www.federalreserve.gov/supervisionreg/enforcementactions.htm";
@@ -1385,6 +1403,48 @@ export function paidNtsbOrdersBody<T extends CardPayload>(
   opts?: PaidBodyOpts,
 ): T & PaidBodyWindowEnvelope {
   return paidCardBody(payload, NTSB_ORDERS_TYPE, NTSB_ORDERS_SOURCE, opts);
+}
+
+export function paidDoiOigReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, DOI_OIG_REPORTS_TYPE, DOI_OIG_REPORTS_SOURCE, opts);
+}
+
+export function paidDolOigReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, DOL_OIG_REPORTS_TYPE, DOL_OIG_REPORTS_SOURCE, opts);
+}
+
+export function paidDoeOhaPshBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, DOE_OHA_PSH_TYPE, DOE_OHA_PSH_SOURCE, opts);
+}
+
+export function paidOscDisclosuresBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, OSC_DISCLOSURES_TYPE, OSC_DISCLOSURES_SOURCE, opts);
+}
+
+export function paidJtsbReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, JTSB_REPORTS_TYPE, JTSB_REPORTS_SOURCE, opts);
+}
+
+export function paidUsdaOigReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, USDA_OIG_REPORTS_TYPE, USDA_OIG_REPORTS_SOURCE, opts);
 }
 
 export function paidIcoMpnBody<T extends CardPayload>(payload: T, opts?: PaidBodyOpts): T & PaidBodyWindowEnvelope {

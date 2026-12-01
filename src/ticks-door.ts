@@ -169,6 +169,18 @@
  * GET /treasury-oig-reports/manifest.json — free count + report number/agency/title/date (no report text; Non-508 placeholders stay off)
  * GET /ntsb-orders — NTSB Board opinion and order text ($0.02 id / $0.05 page)
  * GET /ntsb-orders/manifest.json — free count + order number/kind/title/date (no order text, no PDF URL)
+ * GET /doi-oig-reports — DOI OIG audit, inspection, and evaluation report text ($0.02 id / $0.05 page)
+ * GET /doi-oig-reports/manifest.json — free count + report number/type/title/date (no report text, no PDF URL)
+ * GET /dol-oig-reports — DOL OIG audit report text ($0.02 id / $0.05 page)
+ * GET /dol-oig-reports/manifest.json — free count + report number/title/date (no report text, no PDF URL)
+ * GET /doe-oha-psh — DOE OHA personnel security hearing decision text ($0.02 id / $0.05 page)
+ * GET /doe-oha-psh/manifest.json — free count + decision number/title/date (no decision text, no PDF URL)
+ * GET /osc-disclosures — OSC 5 USC 1213 disclosure case-file text ($0.02 id / $0.05 page)
+ * GET /osc-disclosures/manifest.json — free count + case number/title/date (no case-file text, no PDF URL)
+ * GET /jtsb-reports — JTSB aircraft accident and serious incident report text ($0.02 id / $0.05 page)
+ * GET /jtsb-reports/manifest.json — free count + report number/title/date (no report text, no PDF URL)
+ * GET /usda-oig-reports — USDA OIG audit and inspection report text ($0.02 id / $0.05 page)
+ * GET /usda-oig-reports/manifest.json — free count + report number/type/title/date (no report text, no PDF URL)
  * GET /form-483 — FDA Form 483 observation bodies ($0.05). Listed only when a real body is cached.
  * GET /form-483/manifest.json — free id / date / firm (no observation body)
  * GET /gmp — Health Canada Drug GMP report-card observation bodies ($0.05). Listed only when a real body is cached.
@@ -748,6 +760,54 @@ import {
   loadNtsbOrders,
   loadNtsbOrdersManifest,
 } from "./ntsb-orders.js";
+
+import {
+  DOI_OIG_REPORTS_AMOUNT_ATOMIC,
+  DOI_OIG_REPORTS_MANIFEST_PATH,
+  DOI_OIG_REPORTS_PATH,
+  loadDoiOigReports,
+  loadDoiOigReportsManifest,
+} from "./doi-oig-reports.js";
+
+import {
+  DOL_OIG_REPORTS_AMOUNT_ATOMIC,
+  DOL_OIG_REPORTS_MANIFEST_PATH,
+  DOL_OIG_REPORTS_PATH,
+  loadDolOigReports,
+  loadDolOigReportsManifest,
+} from "./dol-oig-reports.js";
+
+import {
+  DOE_OHA_PSH_AMOUNT_ATOMIC,
+  DOE_OHA_PSH_MANIFEST_PATH,
+  DOE_OHA_PSH_PATH,
+  loadDoeOhaPsh,
+  loadDoeOhaPshManifest,
+} from "./doe-oha-psh.js";
+
+import {
+  OSC_DISCLOSURES_AMOUNT_ATOMIC,
+  OSC_DISCLOSURES_MANIFEST_PATH,
+  OSC_DISCLOSURES_PATH,
+  loadOscDisclosures,
+  loadOscDisclosuresManifest,
+} from "./osc-disclosures.js";
+
+import {
+  JTSB_REPORTS_AMOUNT_ATOMIC,
+  JTSB_REPORTS_MANIFEST_PATH,
+  JTSB_REPORTS_PATH,
+  loadJtsbReports,
+  loadJtsbReportsManifest,
+} from "./jtsb-reports.js";
+
+import {
+  USDA_OIG_REPORTS_AMOUNT_ATOMIC,
+  USDA_OIG_REPORTS_MANIFEST_PATH,
+  USDA_OIG_REPORTS_PATH,
+  loadUsdaOigReports,
+  loadUsdaOigReportsManifest,
+} from "./usda-oig-reports.js";
 import {
   PMA_SSED_AMOUNT_ATOMIC,
   PMA_SSED_MANIFEST_PATH,
@@ -815,6 +875,12 @@ import {
   paidDojOigReportsBody,
   paidTreasuryOigReportsBody,
   paidNtsbOrdersBody,
+  paidDoiOigReportsBody,
+  paidDolOigReportsBody,
+  paidDoeOhaPshBody,
+  paidOscDisclosuresBody,
+  paidJtsbReportsBody,
+  paidUsdaOigReportsBody,
   paidFsisHumaneBody,
   paidDenovoOrdersBody,
   paidFdicOrdersBody,
@@ -1324,7 +1390,7 @@ function env(name: string, fallback = ""): string {
   return (process.env[name] ?? fallback).trim();
 }
 
-export type DoorSku = "ticks" | "import-alerts" | "mariners" | "mariners-d11" | "mariners-d7" | "mariners-d8" | "mariners-d1" | "mariners-d5" | "mariners-d9" | "mariners-d14" | "mariners-d17" | "warning-letters" | "untitled-letters" | "awa" | "swisspar" | "pcac" | "ftc-wl" | "cfpb-orders" | "occ-cd" | "fdic-orders" | "frb-orders" | "ncua-orders" | "fincen-orders" | "ferc-orders" | "ofac-orders" | "bis-orders" | "cftc-orders" | "fifra-orders" | "denovo-orders" | "ttb-oic" | "air-letters" | "superfund-rods" | "ico-mpn" | "cma-ca98" | "ema-referrals" | "cder-reviews" | "npdes-permits" | "ofsted-inspections" | "ofwat-enforcement" | "ofgem-enforcement" | "gain" | "orr-enforcement" | "phmsa-orders" | "aaib-reports" | "csb-reports" | "hhs-oig-reports" | "eis-reports" | "fsis-humane" | "epa-cafo" | "fmshrc-orders" | "msha-fatals" | "bsee-reports" | "oshrc-orders" | "epa-alj" | "epa-eab" | "faa-civil-penalty" | "stb-decisions" | "oalj-decisions" | "fmc-orders" | "ftc-orders" | "nlrb-decisions" | "flra-decisions" | "ecab-decisions" | "fcc-eb-orders" | "nmb-determinations" | "eeoc-appellate" | "ttab-decisions" | "ibla-decisions" | "ccb-determinations" | "uscg-alj-decisions" | "cbca-decisions" | "mspb-decisions" | "ferc-issuances" | "cftc-reparations" | "pma-ssed" | "cber-reviews" | "niosh-fffipp" | "dhs-oig-reports" | "dot-oig-reports" | "doj-oig-reports" | "treasury-oig-reports" | "ntsb-orders" | "form-483" | "gmp" | "gmp-md";
+export type DoorSku = "ticks" | "import-alerts" | "mariners" | "mariners-d11" | "mariners-d7" | "mariners-d8" | "mariners-d1" | "mariners-d5" | "mariners-d9" | "mariners-d14" | "mariners-d17" | "warning-letters" | "untitled-letters" | "awa" | "swisspar" | "pcac" | "ftc-wl" | "cfpb-orders" | "occ-cd" | "fdic-orders" | "frb-orders" | "ncua-orders" | "fincen-orders" | "ferc-orders" | "ofac-orders" | "bis-orders" | "cftc-orders" | "fifra-orders" | "denovo-orders" | "ttb-oic" | "air-letters" | "superfund-rods" | "ico-mpn" | "cma-ca98" | "ema-referrals" | "cder-reviews" | "npdes-permits" | "ofsted-inspections" | "ofwat-enforcement" | "ofgem-enforcement" | "gain" | "orr-enforcement" | "phmsa-orders" | "aaib-reports" | "csb-reports" | "hhs-oig-reports" | "eis-reports" | "fsis-humane" | "epa-cafo" | "fmshrc-orders" | "msha-fatals" | "bsee-reports" | "oshrc-orders" | "epa-alj" | "epa-eab" | "faa-civil-penalty" | "stb-decisions" | "oalj-decisions" | "fmc-orders" | "ftc-orders" | "nlrb-decisions" | "flra-decisions" | "ecab-decisions" | "fcc-eb-orders" | "nmb-determinations" | "eeoc-appellate" | "ttab-decisions" | "ibla-decisions" | "ccb-determinations" | "uscg-alj-decisions" | "cbca-decisions" | "mspb-decisions" | "ferc-issuances" | "cftc-reparations" | "pma-ssed" | "cber-reviews" | "niosh-fffipp" | "dhs-oig-reports" | "dot-oig-reports" | "doj-oig-reports" | "treasury-oig-reports" | "ntsb-orders" | "doi-oig-reports" | "dol-oig-reports" | "doe-oha-psh" | "osc-disclosures" | "jtsb-reports" | "usda-oig-reports" | "form-483" | "gmp" | "gmp-md";
 /** Always-public SKUs. /form-483, /gmp, and /gmp-md join only when a real observation body is cached. */
 export const PUBLIC_BAZAAR_SKUS: readonly DoorSku[] = [
   "ticks",
@@ -1409,6 +1475,12 @@ export const PUBLIC_BAZAAR_SKUS: readonly DoorSku[] = [
   "doj-oig-reports",
   "treasury-oig-reports",
   "ntsb-orders",
+  "doi-oig-reports",
+  "dol-oig-reports",
+  "doe-oha-psh",
+  "osc-disclosures",
+  "jtsb-reports",
+  "usda-oig-reports",
 ];
 
 export function form483IsPublic(): boolean {
@@ -1824,6 +1896,30 @@ function amountAtomicFor(sku: DoorSku): string {
   if (sku === "ntsb-orders") {
     const raw = env("NTSB_ORDERS_USDC_ATOMIC");
     return raw.length > 0 ? raw : NTSB_ORDERS_AMOUNT_ATOMIC;
+  }
+  if (sku === "doi-oig-reports") {
+    const raw = env("DOI_OIG_REPORTS_USDC_ATOMIC");
+    return raw.length > 0 ? raw : DOI_OIG_REPORTS_AMOUNT_ATOMIC;
+  }
+  if (sku === "dol-oig-reports") {
+    const raw = env("DOL_OIG_REPORTS_USDC_ATOMIC");
+    return raw.length > 0 ? raw : DOL_OIG_REPORTS_AMOUNT_ATOMIC;
+  }
+  if (sku === "doe-oha-psh") {
+    const raw = env("DOE_OHA_PSH_USDC_ATOMIC");
+    return raw.length > 0 ? raw : DOE_OHA_PSH_AMOUNT_ATOMIC;
+  }
+  if (sku === "osc-disclosures") {
+    const raw = env("OSC_DISCLOSURES_USDC_ATOMIC");
+    return raw.length > 0 ? raw : OSC_DISCLOSURES_AMOUNT_ATOMIC;
+  }
+  if (sku === "jtsb-reports") {
+    const raw = env("JTSB_REPORTS_USDC_ATOMIC");
+    return raw.length > 0 ? raw : JTSB_REPORTS_AMOUNT_ATOMIC;
+  }
+  if (sku === "usda-oig-reports") {
+    const raw = env("USDA_OIG_REPORTS_USDC_ATOMIC");
+    return raw.length > 0 ? raw : USDA_OIG_REPORTS_AMOUNT_ATOMIC;
   }
   if (sku === "form-483") {
     const raw = env("FORM_483_USDC_ATOMIC");
@@ -2434,6 +2530,42 @@ const SKU_COPY: Record<DoorSku, { description: string; resourcePath: string }> =
       "Call GET /ntsb-orders when you need official NTSB Board opinion and order text extracted from ntsb.gov PDFs. License 17 USC 105. Does not invent order text. Free index is order number, kind, title, and date. asOf is the newest order date in the cache. EA aviation and EM marine orders are this SKU. " +
       PAID_WINDOW_COPY,
     resourcePath: NTSB_ORDERS_PATH,
+  },
+  "doi-oig-reports": {
+    description:
+      "Call GET /doi-oig-reports when you need official DOI OIG audit, inspection, and evaluation report text extracted from doioig.gov PDFs. License 17 USC 105. Does not invent report text. Free index is report number, type, title, and date. asOf is the newest report date in the cache. " +
+      PAID_WINDOW_COPY,
+    resourcePath: DOI_OIG_REPORTS_PATH,
+  },
+  "dol-oig-reports": {
+    description:
+      "Call GET /dol-oig-reports when you need official DOL OIG audit report text extracted from oig.dol.gov PDFs. License 17 USC 105. Does not invent report text. Free index is report number, title, and date. asOf is the newest report date in the cache. " +
+      PAID_WINDOW_COPY,
+    resourcePath: DOL_OIG_REPORTS_PATH,
+  },
+  "doe-oha-psh": {
+    description:
+      "Call GET /doe-oha-psh when you need official DOE Office of Hearings and Appeals personnel security hearing decision text extracted from energy.gov PDFs. License 17 USC 105. Individuals are redacted by DOE. Does not invent decision text. Free index is decision number, title, and date. asOf is the newest decision date in the cache. " +
+      PAID_WINDOW_COPY,
+    resourcePath: DOE_OHA_PSH_PATH,
+  },
+  "osc-disclosures": {
+    description:
+      "Call GET /osc-disclosures when you need official U.S. Office of Special Counsel 5 USC 1213 whistleblower disclosure case-file text extracted from redacted osc.gov PDFs. License 17 USC 105. Agency reports and OSC letters only; whistleblower comments are not this SKU. Allegations are not findings. Does not invent case-file text. Free index is case number, title, and date. asOf is the newest case date in the cache. " +
+      PAID_WINDOW_COPY,
+    resourcePath: OSC_DISCLOSURES_PATH,
+  },
+  "jtsb-reports": {
+    description:
+      "Call GET /jtsb-reports when you need official Japan Transport Safety Board aircraft accident and serious incident report text extracted from jtsb.mlit.go.jp PDFs. License Public Data License 1.0 (PDL1.0). JTSB investigations are to prevent accidents, not to apportion blame (ICAO Annex 13). Does not invent report text. Free index is report number, title, and date. asOf is the newest report date in the cache. " +
+      PAID_WINDOW_COPY,
+    resourcePath: JTSB_REPORTS_PATH,
+  },
+  "usda-oig-reports": {
+    description:
+      "Call GET /usda-oig-reports when you need official USDA OIG audit and inspection report text extracted from oig.usda.gov PDFs. License 17 USC 105. Does not invent report text. Free index is report number, type, title, and date. asOf is the newest report date in the cache. " +
+      PAID_WINDOW_COPY,
+    resourcePath: USDA_OIG_REPORTS_PATH,
   },
   "form-483": {
     description:
@@ -4904,6 +5036,168 @@ const BAZAAR_OUTPUT_EXAMPLE: Record<DoorSku, Record<string, unknown>> = {
       },
     ],
   },
+  "doi-oig-reports": {
+    ok: true,
+    product: "doi-oig-report-pdfs",
+    status: "ok",
+    fetchedAt: "2026-09-29T12:00:00.000Z",
+    asOf: "2026-09-29",
+    source: "https://www.doioig.gov/reports",
+    recordCount: 1,
+    records: [
+      {
+        id: "doi-2024-cgd-039",
+        date: "2026-09-29",
+        firm: "DOI OIG",
+        url: "https://www.doioig.gov/sites/default/files/2021-migration/Final-Audit-Report_WSFR-Rhode-Island_Public.pdf",
+        type: "doi-oig-reports",
+      },
+    ],
+    cards: [
+      {
+        id: "doi-2024-cgd-039",
+        reportNumber: '2024-CGD-039',
+        title: 'Wildlife and Sport Fish Restoration Program — Rhode Island',
+        date: "2026-09-29",
+        kind: 'audit',
+      },
+    ],
+  },
+  "dol-oig-reports": {
+    ok: true,
+    product: "dol-oig-report-pdfs",
+    status: "ok",
+    fetchedAt: "2026-11-24T12:00:00.000Z",
+    asOf: "2026-11-24",
+    source: "https://www.oig.dol.gov/audit-reports-results.htm?s=&y=2026&a=all",
+    recordCount: 1,
+    records: [
+      {
+        id: "dol-22-26-008-13-001",
+        date: "2026-11-24",
+        firm: "DOL OIG",
+        url: "https://www.oig.dol.gov/public/reports/oa/2025/22-26-008-13-001.pdf",
+        type: "dol-oig-reports",
+      },
+    ],
+    cards: [
+      {
+        id: "dol-22-26-008-13-001",
+        reportNumber: '22-26-008-13-001',
+        title: 'DOL OIG audit report 22-26-008-13-001',
+        date: "2026-11-24",
+        kind: null,
+      },
+    ],
+  },
+  "doe-oha-psh": {
+    ok: true,
+    product: "doe-oha-personnel-security-decisions",
+    status: "ok",
+    fetchedAt: "2026-11-25T12:00:00.000Z",
+    asOf: "2026-11-25",
+    source: "https://www.energy.gov/oha/listings/security-cases",
+    recordCount: 1,
+    records: [
+      {
+        id: "psh-26-0164",
+        date: "2026-11-25",
+        firm: "DOE OHA",
+        url: "https://www.energy.gov/sites/default/files/2026-11/PSH-26-0164.pdf",
+        type: "doe-oha-psh",
+      },
+    ],
+    cards: [
+      {
+        id: "psh-26-0164",
+        reportNumber: 'PSH-26-0164',
+        title: 'Personnel Security Hearing PSH-26-0164',
+        date: "2026-11-25",
+        kind: null,
+      },
+    ],
+  },
+  "osc-disclosures": {
+    ok: true,
+    product: "osc-1213-disclosure-case-files",
+    status: "ok",
+    fetchedAt: "2026-11-02T12:00:00.000Z",
+    asOf: "2026-11-02",
+    source: "https://osc.gov/cases",
+    recordCount: 1,
+    records: [
+      {
+        id: "di-25-001246",
+        date: "2026-11-02",
+        firm: "OSC",
+        url: "https://osc.gov/~assets/agency-report-di-25-001246.pdf",
+        type: "osc-disclosures",
+      },
+    ],
+    cards: [
+      {
+        id: "di-25-001246",
+        reportNumber: 'DI-25-001246',
+        title: 'OSC disclosure case DI-25-001246',
+        date: "2026-11-02",
+        kind: null,
+      },
+    ],
+  },
+  "jtsb-reports": {
+    ok: true,
+    product: "jtsb-aircraft-accident-report-pdfs",
+    status: "ok",
+    fetchedAt: "2026-08-27T12:00:00.000Z",
+    asOf: "2026-08-27",
+    source: "https://jtsb.mlit.go.jp/airrep.html",
+    recordCount: 1,
+    records: [
+      {
+        id: "jtsb-aa2026-8-1",
+        date: "2026-08-27",
+        firm: "JTSB",
+        url: "https://jtsb.mlit.go.jp/eng/rep-acci/example.pdf",
+        type: "jtsb-reports",
+      },
+    ],
+    cards: [
+      {
+        id: "jtsb-aa2026-8-1",
+        reportNumber: null,
+        title: 'JTSB aircraft accident report',
+        date: "2026-08-27",
+        kind: 'aviation',
+      },
+    ],
+  },
+  "usda-oig-reports": {
+    ok: true,
+    product: "usda-oig-report-pdfs",
+    status: "ok",
+    fetchedAt: "2026-11-24T12:00:00.000Z",
+    asOf: "2026-11-24",
+    source: "https://www.oig.usda.gov/reports/list/audit",
+    recordCount: 1,
+    records: [
+      {
+        id: "usda-oig-placeholder",
+        date: "2026-11-24",
+        firm: "USDA OIG",
+        url: "https://www.oig.usda.gov/sites/default/files/usda-hidden.pdf",
+        type: "usda-oig-reports",
+      },
+    ],
+    cards: [
+      {
+        id: "usda-oig-placeholder",
+        reportNumber: null,
+        title: 'USDA OIG audit report',
+        date: "2026-11-24",
+        kind: 'audit',
+      },
+    ],
+  },
   "form-483": {
     ok: true,
     product: "fda-form-483-bodies",
@@ -6446,6 +6740,12 @@ export function llmsTxt(): string {
     `- GET /doj-oig-reports — $0.05 — DOJ OIG audit, inspection, and evaluation report text (official oig.justice.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
     `- GET /treasury-oig-reports — $0.05 — Treasury OIG audit and evaluation report text (official oig.treasury.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
     `- GET /ntsb-orders — $0.05 — NTSB Board opinion and order text (official ntsb.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /doi-oig-reports — $0.05 — DOI OIG audit, inspection, and evaluation report text (official doioig.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /dol-oig-reports — $0.05 — DOL OIG audit report text (official oig.dol.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /doe-oha-psh — $0.05 — DOE OHA personnel security hearing decision text (official energy.gov PDFs; individuals redacted by DOE). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /osc-disclosures — $0.05 — OSC 5 USC 1213 disclosure case-file text (official redacted osc.gov PDFs; whistleblower comments excluded). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /jtsb-reports — $0.05 — JTSB aircraft accident and serious incident report text (official jtsb.mlit.go.jp PDFs, PDL1.0). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
+    `- GET /usda-oig-reports — $0.05 — USDA OIG audit and inspection report text (official oig.usda.gov PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`,
   ];
   if (listed483) {
     paid.push(`- GET /form-483 — $0.05 — FDA Form 483 inspectional observation bodies (posted OII FOIA PDFs). Newest ${PAID_BODY_N} official texts. Same URL ?before=<id or date> is the next older ${PAID_BODY_N} for another $0.05.`);
@@ -6546,6 +6846,12 @@ export function llmsTxt(): string {
     "- GET /doj-oig-reports/manifest.json — DOJ OIG report count + title/type/date (full catalog + page cursor; ?q= is free search; not the report text or PDF URL)",
     "- GET /treasury-oig-reports/manifest.json — Treasury OIG report count + report number/agency/title/date (full catalog + page cursor; ?q= is free search; not the report text or PDF URL)",
     "- GET /ntsb-orders/manifest.json — NTSB order count + order number/kind/title/date (full catalog + page cursor; ?q= is free search; not the order text or PDF URL)",
+    "- GET /doi-oig-reports/manifest.json — DOI OIG report count + report number/type/title/date (full catalog + page cursor; ?q= is free search; not the report body)",
+    "- GET /dol-oig-reports/manifest.json — DOL OIG report count + report number/title/date (full catalog + page cursor; ?q= is free search; not the report body)",
+    "- GET /doe-oha-psh/manifest.json — DOE OHA PSH decision count + number/title/date (full catalog + page cursor; ?q= is free search; not the decision body)",
+    "- GET /osc-disclosures/manifest.json — OSC disclosure case count + case number/title/date (full catalog + page cursor; ?q= is free search; not the case-file body)",
+    "- GET /jtsb-reports/manifest.json — JTSB report count + report number/title/date (full catalog + page cursor; ?q= is free search; not the report body)",
+    "- GET /usda-oig-reports/manifest.json — USDA OIG report count + report number/type/title/date (full catalog + page cursor; ?q= is free search; not the report body)",
   ];
   if (listed483) {
     free.push("- GET /form-483/manifest.json — FDA 483 count + id/date/firm (full catalog + page cursor; ?q= is free search; not the observation body)");
@@ -6612,7 +6918,7 @@ function discoveryOrigin(req: IncomingMessage, port: number): string {
 }
 
 function paidDiscoveryPaths(): string[] {
-  const paths = [TICKS_PATH, IMPORT_ALERTS_PATH, MARINERS_PATH, MARINERS_D11_PATH, MARINERS_D7_PATH, MARINERS_D8_PATH, MARINERS_D1_PATH, MARINERS_D5_PATH, MARINERS_D9_PATH, MARINERS_D14_PATH, MARINERS_D17_PATH, WARNING_LETTERS_PATH, UNTITLED_LETTERS_PATH, AWA_PATH, SWISSPAR_PATH, PCAC_PATH, FTC_WL_PATH, CFPB_ORDERS_PATH, OCC_CD_PATH, FDIC_ORDERS_PATH, FRB_ORDERS_PATH, NCUA_ORDERS_PATH, FINCEN_ORDERS_PATH, FERC_ORDERS_PATH, OFAC_ORDERS_PATH, BIS_ORDERS_PATH, CFTC_ORDERS_PATH, FIFRA_ORDERS_PATH, DENOVO_ORDERS_PATH, TTB_OIC_PATH, AIR_LETTERS_PATH, SUPERFUND_RODS_PATH, ICO_MPN_PATH, CMA_CA98_PATH, EMA_REFERRALS_PATH, CDER_REVIEWS_PATH, NPDES_PERMITS_PATH, OFSTED_INSPECTIONS_PATH, OFWAT_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_PATH, GAIN_PATH, ORR_ENFORCEMENT_PATH, PHMSA_ORDERS_PATH, AAIB_REPORTS_PATH, CSB_REPORTS_PATH, HHS_OIG_REPORTS_PATH, EIS_REPORTS_PATH, FSIS_HUMANE_PATH, EPA_CAFO_PATH, FMSHRC_ORDERS_PATH, MSHA_FATALS_PATH, BSEE_REPORTS_PATH, OSHRC_ORDERS_PATH, EPA_ALJ_PATH, EPA_EAB_PATH, FAA_CIVIL_PENALTY_PATH, STB_DECISIONS_PATH, OALJ_DECISIONS_PATH, FMC_ORDERS_PATH, FTC_ORDERS_PATH, NLRB_DECISIONS_PATH, FLRA_DECISIONS_PATH, ECAB_DECISIONS_PATH, FCC_EB_ORDERS_PATH, NMB_DETERMINATIONS_PATH, EEOC_APPELLATE_PATH, TTAB_DECISIONS_PATH, IBLA_DECISIONS_PATH, CCB_DETERMINATIONS_PATH, USCG_ALJ_DECISIONS_PATH, CBCA_DECISIONS_PATH, MSPB_DECISIONS_PATH, FERC_ISSUANCES_PATH, CFTC_REPARATIONS_PATH, PMA_SSED_PATH, CBER_REVIEWS_PATH, NIOSH_FFFIPP_PATH, DHS_OIG_REPORTS_PATH, DOT_OIG_REPORTS_PATH, DOJ_OIG_REPORTS_PATH, TREASURY_OIG_REPORTS_PATH, NTSB_ORDERS_PATH];
+  const paths = [TICKS_PATH, IMPORT_ALERTS_PATH, MARINERS_PATH, MARINERS_D11_PATH, MARINERS_D7_PATH, MARINERS_D8_PATH, MARINERS_D1_PATH, MARINERS_D5_PATH, MARINERS_D9_PATH, MARINERS_D14_PATH, MARINERS_D17_PATH, WARNING_LETTERS_PATH, UNTITLED_LETTERS_PATH, AWA_PATH, SWISSPAR_PATH, PCAC_PATH, FTC_WL_PATH, CFPB_ORDERS_PATH, OCC_CD_PATH, FDIC_ORDERS_PATH, FRB_ORDERS_PATH, NCUA_ORDERS_PATH, FINCEN_ORDERS_PATH, FERC_ORDERS_PATH, OFAC_ORDERS_PATH, BIS_ORDERS_PATH, CFTC_ORDERS_PATH, FIFRA_ORDERS_PATH, DENOVO_ORDERS_PATH, TTB_OIC_PATH, AIR_LETTERS_PATH, SUPERFUND_RODS_PATH, ICO_MPN_PATH, CMA_CA98_PATH, EMA_REFERRALS_PATH, CDER_REVIEWS_PATH, NPDES_PERMITS_PATH, OFSTED_INSPECTIONS_PATH, OFWAT_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_PATH, GAIN_PATH, ORR_ENFORCEMENT_PATH, PHMSA_ORDERS_PATH, AAIB_REPORTS_PATH, CSB_REPORTS_PATH, HHS_OIG_REPORTS_PATH, EIS_REPORTS_PATH, FSIS_HUMANE_PATH, EPA_CAFO_PATH, FMSHRC_ORDERS_PATH, MSHA_FATALS_PATH, BSEE_REPORTS_PATH, OSHRC_ORDERS_PATH, EPA_ALJ_PATH, EPA_EAB_PATH, FAA_CIVIL_PENALTY_PATH, STB_DECISIONS_PATH, OALJ_DECISIONS_PATH, FMC_ORDERS_PATH, FTC_ORDERS_PATH, NLRB_DECISIONS_PATH, FLRA_DECISIONS_PATH, ECAB_DECISIONS_PATH, FCC_EB_ORDERS_PATH, NMB_DETERMINATIONS_PATH, EEOC_APPELLATE_PATH, TTAB_DECISIONS_PATH, IBLA_DECISIONS_PATH, CCB_DETERMINATIONS_PATH, USCG_ALJ_DECISIONS_PATH, CBCA_DECISIONS_PATH, MSPB_DECISIONS_PATH, FERC_ISSUANCES_PATH, CFTC_REPARATIONS_PATH, PMA_SSED_PATH, CBER_REVIEWS_PATH, NIOSH_FFFIPP_PATH, DHS_OIG_REPORTS_PATH, DOT_OIG_REPORTS_PATH, DOJ_OIG_REPORTS_PATH, TREASURY_OIG_REPORTS_PATH, NTSB_ORDERS_PATH, DOI_OIG_REPORTS_PATH, DOL_OIG_REPORTS_PATH, DOE_OHA_PSH_PATH, OSC_DISCLOSURES_PATH, JTSB_REPORTS_PATH, USDA_OIG_REPORTS_PATH];
   if (form483IsPublic()) paths.push(FORM_483_PATH);
   if (gmpIsPublic()) paths.push(GMP_PATH);
   if (gmpMdIsPublic()) paths.push(GMP_MD_PATH);
@@ -6943,6 +7249,12 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
   const dojOigReportsAtomic = amountAtomicFor("doj-oig-reports");
   const treasuryOigReportsAtomic = amountAtomicFor("treasury-oig-reports");
   const ntsbOrdersAtomic = amountAtomicFor("ntsb-orders");
+  const doiOigReportsAtomic = amountAtomicFor("doi-oig-reports");
+  const dolOigReportsAtomic = amountAtomicFor("dol-oig-reports");
+  const doeOhaPshAtomic = amountAtomicFor("doe-oha-psh");
+  const oscDisclosuresAtomic = amountAtomicFor("osc-disclosures");
+  const jtsbReportsAtomic = amountAtomicFor("jtsb-reports");
+  const usdaOigReportsAtomic = amountAtomicFor("usda-oig-reports");
   const f483Atomic = amountAtomicFor("form-483");
   const gmpAtomic = amountAtomicFor("gmp");
   const gmpMdAtomic = amountAtomicFor("gmp-md");
@@ -7028,6 +7340,12 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
   const dojOigReportsPrice = (Number(dojOigReportsAtomic) / 1e6).toFixed(2);
   const treasuryOigReportsPrice = (Number(treasuryOigReportsAtomic) / 1e6).toFixed(2);
   const ntsbOrdersPrice = (Number(ntsbOrdersAtomic) / 1e6).toFixed(2);
+  const doiOigReportsPrice = (Number(doiOigReportsAtomic) / 1e6).toFixed(2);
+  const dolOigReportsPrice = (Number(dolOigReportsAtomic) / 1e6).toFixed(2);
+  const doeOhaPshPrice = (Number(doeOhaPshAtomic) / 1e6).toFixed(2);
+  const oscDisclosuresPrice = (Number(oscDisclosuresAtomic) / 1e6).toFixed(2);
+  const jtsbReportsPrice = (Number(jtsbReportsAtomic) / 1e6).toFixed(2);
+  const usdaOigReportsPrice = (Number(usdaOigReportsAtomic) / 1e6).toFixed(2);
   const f483Price = (Number(f483Atomic) / 1e6).toFixed(2);
   const gmpPrice = (Number(gmpAtomic) / 1e6).toFixed(2);
   const gmpMdPrice = (Number(gmpMdAtomic) / 1e6).toFixed(2);
@@ -7117,6 +7435,12 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
     "/doj-oig-reports ($0.05)",
     "/treasury-oig-reports ($0.05)",
     "/ntsb-orders ($0.05)",
+    "/doi-oig-reports ($0.05)",
+    "/dol-oig-reports ($0.05)",
+    "/doe-oha-psh ($0.05)",
+    "/osc-disclosures ($0.05)",
+    "/jtsb-reports ($0.05)",
+    "/usda-oig-reports ($0.05)",
   ];
   if (listed483) paidBits.push("/form-483 ($0.05)");
   if (listedGmp) paidBits.push("/gmp ($0.05)");
@@ -9057,6 +9381,150 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
           },
         }),
       },
+      [DOI_OIG_REPORTS_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getDoiOigReports",
+          summary: 'DOI OIG audit, inspection, and evaluation report text',
+          description: SKU_COPY["doi-oig-reports"].description,
+          priceUsdc: doiOigReportsPrice,
+          amountAtomic: doiOigReportsAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["doi-oig-reports"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
+      [DOL_OIG_REPORTS_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getDolOigReports",
+          summary: 'DOL OIG audit report text',
+          description: SKU_COPY["dol-oig-reports"].description,
+          priceUsdc: dolOigReportsPrice,
+          amountAtomic: dolOigReportsAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["dol-oig-reports"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
+      [DOE_OHA_PSH_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getDoeOhaPsh",
+          summary: 'DOE OHA personnel security hearing decision text',
+          description: SKU_COPY["doe-oha-psh"].description,
+          priceUsdc: doeOhaPshPrice,
+          amountAtomic: doeOhaPshAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["doe-oha-psh"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
+      [OSC_DISCLOSURES_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getOscDisclosures",
+          summary: 'OSC 5 USC 1213 disclosure case-file text',
+          description: SKU_COPY["osc-disclosures"].description,
+          priceUsdc: oscDisclosuresPrice,
+          amountAtomic: oscDisclosuresAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["osc-disclosures"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
+      [JTSB_REPORTS_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getJtsbReports",
+          summary: 'JTSB aircraft accident and serious incident report text',
+          description: SKU_COPY["jtsb-reports"].description,
+          priceUsdc: jtsbReportsPrice,
+          amountAtomic: jtsbReportsAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["jtsb-reports"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
+      [USDA_OIG_REPORTS_PATH]: {
+        get: paidOpenApiOp({
+          operationId: "getUsdaOigReports",
+          summary: 'USDA OIG audit and inspection report text',
+          description: SKU_COPY["usda-oig-reports"].description,
+          priceUsdc: usdaOigReportsPrice,
+          amountAtomic: usdaOigReportsAtomic,
+          example: BAZAAR_OUTPUT_EXAMPLE["usda-oig-reports"],
+          outputSchema: {
+            type: "object",
+            properties: {
+              ok: { type: "boolean" },
+              product: { type: "string" },
+              status: { type: "string" },
+              fetchedAt: { type: "string" },
+              asOf: { type: "string" },
+              source: { type: "string" },
+              recordCount: { type: "integer" },
+              records: { type: "array", items: { type: "object" } },
+              cards: { type: "array", items: { type: "object" } },
+            },
+          },
+        }),
+      },
       [MSPB_DECISIONS_PATH]: {
         get: paidOpenApiOp({
           operationId: "getMspbDecisions",
@@ -9651,6 +10119,42 @@ export function buildOpenApi(req: IncomingMessage, port: number): Record<string,
         get: freeOpenApiOp(
           "NTSB orders free manifest",
           "Count, order number, kind, title, date, and paidUrl. Not the order text. Not the PDF URL.",
+        ),
+      },
+      [DOI_OIG_REPORTS_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "DOI OIG reports free manifest",
+          "Count, report number, type, title, date, and paidUrl. Not the report text. Not the PDF URL.",
+        ),
+      },
+      [DOL_OIG_REPORTS_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "DOL OIG reports free manifest",
+          "Count, report number, title, date, and paidUrl. Not the report text. Not the PDF URL.",
+        ),
+      },
+      [DOE_OHA_PSH_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "DOE OHA PSH free manifest",
+          "Count, decision number, title, date, and paidUrl. Not the decision text. Not the PDF URL.",
+        ),
+      },
+      [OSC_DISCLOSURES_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "OSC disclosures free manifest",
+          "Count, case number, title, date, and paidUrl. Not the case-file text. Not the PDF URL.",
+        ),
+      },
+      [JTSB_REPORTS_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "JTSB reports free manifest",
+          "Count, report number, title, date, and paidUrl. Not the report text. Not the PDF URL.",
+        ),
+      },
+      [USDA_OIG_REPORTS_MANIFEST_PATH]: {
+        get: freeOpenApiOp(
+          "USDA OIG reports free manifest",
+          "Count, report number, type, title, date, and paidUrl. Not the report text. Not the PDF URL.",
         ),
       },
       ...(listed483
@@ -10739,6 +11243,48 @@ export async function handleRequest(req: IncomingMessage, res: ServerResponse, p
           amountAtomic: amountAtomicFor("ntsb-orders"),
           manifest: NTSB_ORDERS_MANIFEST_PATH,
         },
+        {
+          path: DOI_OIG_REPORTS_PATH,
+          product: "doi-oig-report-pdfs",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("doi-oig-reports"),
+          manifest: DOI_OIG_REPORTS_MANIFEST_PATH,
+        },
+        {
+          path: DOL_OIG_REPORTS_PATH,
+          product: "dol-oig-report-pdfs",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("dol-oig-reports"),
+          manifest: DOL_OIG_REPORTS_MANIFEST_PATH,
+        },
+        {
+          path: DOE_OHA_PSH_PATH,
+          product: "doe-oha-personnel-security-decisions",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("doe-oha-psh"),
+          manifest: DOE_OHA_PSH_MANIFEST_PATH,
+        },
+        {
+          path: OSC_DISCLOSURES_PATH,
+          product: "osc-1213-disclosure-case-files",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("osc-disclosures"),
+          manifest: OSC_DISCLOSURES_MANIFEST_PATH,
+        },
+        {
+          path: JTSB_REPORTS_PATH,
+          product: "jtsb-aircraft-accident-report-pdfs",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("jtsb-reports"),
+          manifest: JTSB_REPORTS_MANIFEST_PATH,
+        },
+        {
+          path: USDA_OIG_REPORTS_PATH,
+          product: "usda-oig-report-pdfs",
+          priceUsdc: "0.05",
+          amountAtomic: amountAtomicFor("usda-oig-reports"),
+          manifest: USDA_OIG_REPORTS_MANIFEST_PATH,
+        },
         ...(form483IsPublic()
           ? [
               {
@@ -11746,6 +12292,66 @@ export async function handleRequest(req: IncomingMessage, res: ServerResponse, p
     return;
   }
 
+  if (path === DOI_OIG_REPORTS_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadDoiOigReportsManifest());
+    return;
+  }
+
+  if (path === DOI_OIG_REPORTS_PATH) {
+    await servePaid(req, res, port, "doi-oig-reports", async (opts) => paidDoiOigReportsBody(await loadDoiOigReports(), opts));
+    return;
+  }
+
+  if (path === DOL_OIG_REPORTS_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadDolOigReportsManifest());
+    return;
+  }
+
+  if (path === DOL_OIG_REPORTS_PATH) {
+    await servePaid(req, res, port, "dol-oig-reports", async (opts) => paidDolOigReportsBody(await loadDolOigReports(), opts));
+    return;
+  }
+
+  if (path === DOE_OHA_PSH_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadDoeOhaPshManifest());
+    return;
+  }
+
+  if (path === DOE_OHA_PSH_PATH) {
+    await servePaid(req, res, port, "doe-oha-psh", async (opts) => paidDoeOhaPshBody(await loadDoeOhaPsh(), opts));
+    return;
+  }
+
+  if (path === OSC_DISCLOSURES_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadOscDisclosuresManifest());
+    return;
+  }
+
+  if (path === OSC_DISCLOSURES_PATH) {
+    await servePaid(req, res, port, "osc-disclosures", async (opts) => paidOscDisclosuresBody(await loadOscDisclosures(), opts));
+    return;
+  }
+
+  if (path === JTSB_REPORTS_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadJtsbReportsManifest());
+    return;
+  }
+
+  if (path === JTSB_REPORTS_PATH) {
+    await servePaid(req, res, port, "jtsb-reports", async (opts) => paidJtsbReportsBody(await loadJtsbReports(), opts));
+    return;
+  }
+
+  if (path === USDA_OIG_REPORTS_MANIFEST_PATH) {
+    sendExtractedManifest(req, res, port, url, await loadUsdaOigReportsManifest());
+    return;
+  }
+
+  if (path === USDA_OIG_REPORTS_PATH) {
+    await servePaid(req, res, port, "usda-oig-reports", async (opts) => paidUsdaOigReportsBody(await loadUsdaOigReports(), opts));
+    return;
+  }
+
   if (path === FORM_483_MANIFEST_PATH) {
     sendExtractedManifest(req, res, port, url, await loadForm483Manifest());
     return;
@@ -11781,7 +12387,7 @@ export async function handleRequest(req: IncomingMessage, res: ServerResponse, p
     return;
   }
 
-  sendJson(res, 404, { error: "not_found", paths: [TICKS_PATH, TICKS_MANIFEST_PATH, MANIFEST_PATH, CATALOG_PATH, IMPORT_ALERTS_PATH, IMPORT_ALERTS_MANIFEST_PATH, MARINERS_PATH, MARINERS_MANIFEST_PATH, MARINERS_D11_PATH, MARINERS_D11_MANIFEST_PATH, MARINERS_D7_PATH, MARINERS_D7_MANIFEST_PATH, MARINERS_D8_PATH, MARINERS_D8_MANIFEST_PATH, MARINERS_D1_PATH, MARINERS_D1_MANIFEST_PATH, MARINERS_D5_PATH, MARINERS_D5_MANIFEST_PATH, MARINERS_D9_PATH, MARINERS_D9_MANIFEST_PATH, MARINERS_D14_PATH, MARINERS_D14_MANIFEST_PATH, MARINERS_D17_PATH, MARINERS_D17_MANIFEST_PATH, WARNING_LETTERS_PATH, WARNING_LETTERS_MANIFEST_PATH, UNTITLED_LETTERS_PATH, UNTITLED_LETTERS_MANIFEST_PATH, AWA_PATH, AWA_MANIFEST_PATH, SWISSPAR_PATH, SWISSPAR_MANIFEST_PATH, PCAC_PATH, PCAC_MANIFEST_PATH, FTC_WL_PATH, FTC_WL_MANIFEST_PATH, CFPB_ORDERS_PATH, CFPB_ORDERS_MANIFEST_PATH, OCC_CD_PATH, OCC_CD_MANIFEST_PATH, FDIC_ORDERS_PATH, FDIC_ORDERS_MANIFEST_PATH, FRB_ORDERS_PATH, FRB_ORDERS_MANIFEST_PATH, NCUA_ORDERS_PATH, NCUA_ORDERS_MANIFEST_PATH, FINCEN_ORDERS_PATH, FINCEN_ORDERS_MANIFEST_PATH, FERC_ORDERS_PATH, FERC_ORDERS_MANIFEST_PATH, OFAC_ORDERS_PATH, OFAC_ORDERS_MANIFEST_PATH, BIS_ORDERS_PATH, BIS_ORDERS_MANIFEST_PATH, CFTC_ORDERS_PATH, CFTC_ORDERS_MANIFEST_PATH, FIFRA_ORDERS_PATH, FIFRA_ORDERS_MANIFEST_PATH, DENOVO_ORDERS_PATH, DENOVO_ORDERS_MANIFEST_PATH, TTB_OIC_PATH, TTB_OIC_MANIFEST_PATH, AIR_LETTERS_PATH, AIR_LETTERS_MANIFEST_PATH, SUPERFUND_RODS_PATH, SUPERFUND_RODS_MANIFEST_PATH, ICO_MPN_PATH, ICO_MPN_MANIFEST_PATH, CMA_CA98_PATH, CMA_CA98_MANIFEST_PATH, EMA_REFERRALS_PATH, EMA_REFERRALS_MANIFEST_PATH, CDER_REVIEWS_PATH, CDER_REVIEWS_MANIFEST_PATH, NPDES_PERMITS_PATH, NPDES_PERMITS_MANIFEST_PATH, OFSTED_INSPECTIONS_PATH, OFSTED_INSPECTIONS_MANIFEST_PATH, OFWAT_ENFORCEMENT_PATH, OFWAT_ENFORCEMENT_MANIFEST_PATH, OFGEM_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_MANIFEST_PATH, GAIN_PATH, GAIN_MANIFEST_PATH, ORR_ENFORCEMENT_PATH, ORR_ENFORCEMENT_MANIFEST_PATH, PHMSA_ORDERS_PATH, PHMSA_ORDERS_MANIFEST_PATH, AAIB_REPORTS_PATH, AAIB_REPORTS_MANIFEST_PATH, CSB_REPORTS_PATH, CSB_REPORTS_MANIFEST_PATH, HHS_OIG_REPORTS_PATH, HHS_OIG_REPORTS_MANIFEST_PATH, EIS_REPORTS_PATH, EIS_REPORTS_MANIFEST_PATH, FSIS_HUMANE_PATH, FSIS_HUMANE_MANIFEST_PATH, EPA_CAFO_PATH, EPA_CAFO_MANIFEST_PATH, FMSHRC_ORDERS_PATH, FMSHRC_ORDERS_MANIFEST_PATH, MSHA_FATALS_PATH, MSHA_FATALS_MANIFEST_PATH, BSEE_REPORTS_PATH, BSEE_REPORTS_MANIFEST_PATH, OSHRC_ORDERS_PATH, OSHRC_ORDERS_MANIFEST_PATH, EPA_ALJ_PATH, EPA_ALJ_MANIFEST_PATH, EPA_EAB_PATH, EPA_EAB_MANIFEST_PATH, FAA_CIVIL_PENALTY_PATH, FAA_CIVIL_PENALTY_MANIFEST_PATH, STB_DECISIONS_PATH, STB_DECISIONS_MANIFEST_PATH, OALJ_DECISIONS_PATH, OALJ_DECISIONS_MANIFEST_PATH, FMC_ORDERS_PATH, FMC_ORDERS_MANIFEST_PATH, FTC_ORDERS_PATH, FTC_ORDERS_MANIFEST_PATH, NLRB_DECISIONS_PATH, NLRB_DECISIONS_MANIFEST_PATH, FLRA_DECISIONS_PATH, FLRA_DECISIONS_MANIFEST_PATH, ECAB_DECISIONS_PATH, ECAB_DECISIONS_MANIFEST_PATH, FCC_EB_ORDERS_PATH, FCC_EB_ORDERS_MANIFEST_PATH, NMB_DETERMINATIONS_PATH, NMB_DETERMINATIONS_MANIFEST_PATH, EEOC_APPELLATE_PATH, EEOC_APPELLATE_MANIFEST_PATH, TTAB_DECISIONS_PATH, TTAB_DECISIONS_MANIFEST_PATH, IBLA_DECISIONS_PATH, IBLA_DECISIONS_MANIFEST_PATH, CCB_DETERMINATIONS_PATH, CCB_DETERMINATIONS_MANIFEST_PATH, USCG_ALJ_DECISIONS_PATH, USCG_ALJ_DECISIONS_MANIFEST_PATH, CBCA_DECISIONS_PATH, CBCA_DECISIONS_MANIFEST_PATH, MSPB_DECISIONS_PATH, MSPB_DECISIONS_MANIFEST_PATH, FERC_ISSUANCES_PATH, FERC_ISSUANCES_MANIFEST_PATH, CFTC_REPARATIONS_PATH, CFTC_REPARATIONS_MANIFEST_PATH, PMA_SSED_PATH, PMA_SSED_MANIFEST_PATH, CBER_REVIEWS_PATH, CBER_REVIEWS_MANIFEST_PATH, NIOSH_FFFIPP_PATH, NIOSH_FFFIPP_MANIFEST_PATH, DHS_OIG_REPORTS_PATH, DHS_OIG_REPORTS_MANIFEST_PATH, DOT_OIG_REPORTS_PATH, DOT_OIG_REPORTS_MANIFEST_PATH, DOJ_OIG_REPORTS_PATH, DOJ_OIG_REPORTS_MANIFEST_PATH, TREASURY_OIG_REPORTS_PATH, TREASURY_OIG_REPORTS_MANIFEST_PATH, NTSB_ORDERS_PATH, NTSB_ORDERS_MANIFEST_PATH, FORM_483_PATH, FORM_483_MANIFEST_PATH, GMP_PATH, GMP_MANIFEST_PATH, GMP_MD_PATH, GMP_MD_MANIFEST_PATH, SAMPLE_PATH, FIRM_CHECK_PATH, X402LIST_PATH, ERC8004_PATH, AGENT_REGISTRATION_PATH, AGENT_REGISTRATION_WELL_KNOWN_PATH, WELL_KNOWN_PATH, OPENAPI_PATH, LLMS_PATH, MCP_PATH] });
+  sendJson(res, 404, { error: "not_found", paths: [TICKS_PATH, TICKS_MANIFEST_PATH, MANIFEST_PATH, CATALOG_PATH, IMPORT_ALERTS_PATH, IMPORT_ALERTS_MANIFEST_PATH, MARINERS_PATH, MARINERS_MANIFEST_PATH, MARINERS_D11_PATH, MARINERS_D11_MANIFEST_PATH, MARINERS_D7_PATH, MARINERS_D7_MANIFEST_PATH, MARINERS_D8_PATH, MARINERS_D8_MANIFEST_PATH, MARINERS_D1_PATH, MARINERS_D1_MANIFEST_PATH, MARINERS_D5_PATH, MARINERS_D5_MANIFEST_PATH, MARINERS_D9_PATH, MARINERS_D9_MANIFEST_PATH, MARINERS_D14_PATH, MARINERS_D14_MANIFEST_PATH, MARINERS_D17_PATH, MARINERS_D17_MANIFEST_PATH, WARNING_LETTERS_PATH, WARNING_LETTERS_MANIFEST_PATH, UNTITLED_LETTERS_PATH, UNTITLED_LETTERS_MANIFEST_PATH, AWA_PATH, AWA_MANIFEST_PATH, SWISSPAR_PATH, SWISSPAR_MANIFEST_PATH, PCAC_PATH, PCAC_MANIFEST_PATH, FTC_WL_PATH, FTC_WL_MANIFEST_PATH, CFPB_ORDERS_PATH, CFPB_ORDERS_MANIFEST_PATH, OCC_CD_PATH, OCC_CD_MANIFEST_PATH, FDIC_ORDERS_PATH, FDIC_ORDERS_MANIFEST_PATH, FRB_ORDERS_PATH, FRB_ORDERS_MANIFEST_PATH, NCUA_ORDERS_PATH, NCUA_ORDERS_MANIFEST_PATH, FINCEN_ORDERS_PATH, FINCEN_ORDERS_MANIFEST_PATH, FERC_ORDERS_PATH, FERC_ORDERS_MANIFEST_PATH, OFAC_ORDERS_PATH, OFAC_ORDERS_MANIFEST_PATH, BIS_ORDERS_PATH, BIS_ORDERS_MANIFEST_PATH, CFTC_ORDERS_PATH, CFTC_ORDERS_MANIFEST_PATH, FIFRA_ORDERS_PATH, FIFRA_ORDERS_MANIFEST_PATH, DENOVO_ORDERS_PATH, DENOVO_ORDERS_MANIFEST_PATH, TTB_OIC_PATH, TTB_OIC_MANIFEST_PATH, AIR_LETTERS_PATH, AIR_LETTERS_MANIFEST_PATH, SUPERFUND_RODS_PATH, SUPERFUND_RODS_MANIFEST_PATH, ICO_MPN_PATH, ICO_MPN_MANIFEST_PATH, CMA_CA98_PATH, CMA_CA98_MANIFEST_PATH, EMA_REFERRALS_PATH, EMA_REFERRALS_MANIFEST_PATH, CDER_REVIEWS_PATH, CDER_REVIEWS_MANIFEST_PATH, NPDES_PERMITS_PATH, NPDES_PERMITS_MANIFEST_PATH, OFSTED_INSPECTIONS_PATH, OFSTED_INSPECTIONS_MANIFEST_PATH, OFWAT_ENFORCEMENT_PATH, OFWAT_ENFORCEMENT_MANIFEST_PATH, OFGEM_ENFORCEMENT_PATH, OFGEM_ENFORCEMENT_MANIFEST_PATH, GAIN_PATH, GAIN_MANIFEST_PATH, ORR_ENFORCEMENT_PATH, ORR_ENFORCEMENT_MANIFEST_PATH, PHMSA_ORDERS_PATH, PHMSA_ORDERS_MANIFEST_PATH, AAIB_REPORTS_PATH, AAIB_REPORTS_MANIFEST_PATH, CSB_REPORTS_PATH, CSB_REPORTS_MANIFEST_PATH, HHS_OIG_REPORTS_PATH, HHS_OIG_REPORTS_MANIFEST_PATH, EIS_REPORTS_PATH, EIS_REPORTS_MANIFEST_PATH, FSIS_HUMANE_PATH, FSIS_HUMANE_MANIFEST_PATH, EPA_CAFO_PATH, EPA_CAFO_MANIFEST_PATH, FMSHRC_ORDERS_PATH, FMSHRC_ORDERS_MANIFEST_PATH, MSHA_FATALS_PATH, MSHA_FATALS_MANIFEST_PATH, BSEE_REPORTS_PATH, BSEE_REPORTS_MANIFEST_PATH, OSHRC_ORDERS_PATH, OSHRC_ORDERS_MANIFEST_PATH, EPA_ALJ_PATH, EPA_ALJ_MANIFEST_PATH, EPA_EAB_PATH, EPA_EAB_MANIFEST_PATH, FAA_CIVIL_PENALTY_PATH, FAA_CIVIL_PENALTY_MANIFEST_PATH, STB_DECISIONS_PATH, STB_DECISIONS_MANIFEST_PATH, OALJ_DECISIONS_PATH, OALJ_DECISIONS_MANIFEST_PATH, FMC_ORDERS_PATH, FMC_ORDERS_MANIFEST_PATH, FTC_ORDERS_PATH, FTC_ORDERS_MANIFEST_PATH, NLRB_DECISIONS_PATH, NLRB_DECISIONS_MANIFEST_PATH, FLRA_DECISIONS_PATH, FLRA_DECISIONS_MANIFEST_PATH, ECAB_DECISIONS_PATH, ECAB_DECISIONS_MANIFEST_PATH, FCC_EB_ORDERS_PATH, FCC_EB_ORDERS_MANIFEST_PATH, NMB_DETERMINATIONS_PATH, NMB_DETERMINATIONS_MANIFEST_PATH, EEOC_APPELLATE_PATH, EEOC_APPELLATE_MANIFEST_PATH, TTAB_DECISIONS_PATH, TTAB_DECISIONS_MANIFEST_PATH, IBLA_DECISIONS_PATH, IBLA_DECISIONS_MANIFEST_PATH, CCB_DETERMINATIONS_PATH, CCB_DETERMINATIONS_MANIFEST_PATH, USCG_ALJ_DECISIONS_PATH, USCG_ALJ_DECISIONS_MANIFEST_PATH, CBCA_DECISIONS_PATH, CBCA_DECISIONS_MANIFEST_PATH, MSPB_DECISIONS_PATH, MSPB_DECISIONS_MANIFEST_PATH, FERC_ISSUANCES_PATH, FERC_ISSUANCES_MANIFEST_PATH, CFTC_REPARATIONS_PATH, CFTC_REPARATIONS_MANIFEST_PATH, PMA_SSED_PATH, PMA_SSED_MANIFEST_PATH, CBER_REVIEWS_PATH, CBER_REVIEWS_MANIFEST_PATH, NIOSH_FFFIPP_PATH, NIOSH_FFFIPP_MANIFEST_PATH, DHS_OIG_REPORTS_PATH, DHS_OIG_REPORTS_MANIFEST_PATH, DOT_OIG_REPORTS_PATH, DOT_OIG_REPORTS_MANIFEST_PATH, DOJ_OIG_REPORTS_PATH, DOJ_OIG_REPORTS_MANIFEST_PATH, TREASURY_OIG_REPORTS_PATH, TREASURY_OIG_REPORTS_MANIFEST_PATH, NTSB_ORDERS_PATH, NTSB_ORDERS_MANIFEST_PATH, DOI_OIG_REPORTS_PATH, DOI_OIG_REPORTS_MANIFEST_PATH, DOL_OIG_REPORTS_PATH, DOL_OIG_REPORTS_MANIFEST_PATH, DOE_OHA_PSH_PATH, DOE_OHA_PSH_MANIFEST_PATH, OSC_DISCLOSURES_PATH, OSC_DISCLOSURES_MANIFEST_PATH, JTSB_REPORTS_PATH, JTSB_REPORTS_MANIFEST_PATH, USDA_OIG_REPORTS_PATH, USDA_OIG_REPORTS_MANIFEST_PATH, FORM_483_PATH, FORM_483_MANIFEST_PATH, GMP_PATH, GMP_MANIFEST_PATH, GMP_MD_PATH, GMP_MD_MANIFEST_PATH, SAMPLE_PATH, FIRM_CHECK_PATH, X402LIST_PATH, ERC8004_PATH, AGENT_REGISTRATION_PATH, AGENT_REGISTRATION_WELL_KNOWN_PATH, WELL_KNOWN_PATH, OPENAPI_PATH, LLMS_PATH, MCP_PATH] });
 }
 
 export function bindHost(): string {
@@ -11891,6 +12497,12 @@ if (isMain()) {
     console.error(`${DOJ_OIG_REPORTS_PATH} $${Number(amountAtomicFor("doj-oig-reports")) / 1e6} USDC`);
     console.error(`${TREASURY_OIG_REPORTS_PATH} $${Number(amountAtomicFor("treasury-oig-reports")) / 1e6} USDC`);
     console.error(`${NTSB_ORDERS_PATH} $${Number(amountAtomicFor("ntsb-orders")) / 1e6} USDC`);
+    console.error(`${DOI_OIG_REPORTS_PATH} $${Number(amountAtomicFor("doi-oig-reports")) / 1e6} USDC`);
+    console.error(`${DOL_OIG_REPORTS_PATH} $${Number(amountAtomicFor("dol-oig-reports")) / 1e6} USDC`);
+    console.error(`${DOE_OHA_PSH_PATH} $${Number(amountAtomicFor("doe-oha-psh")) / 1e6} USDC`);
+    console.error(`${OSC_DISCLOSURES_PATH} $${Number(amountAtomicFor("osc-disclosures")) / 1e6} USDC`);
+    console.error(`${JTSB_REPORTS_PATH} $${Number(amountAtomicFor("jtsb-reports")) / 1e6} USDC`);
+    console.error(`${USDA_OIG_REPORTS_PATH} $${Number(amountAtomicFor("usda-oig-reports")) / 1e6} USDC`);
     console.error(`${FORM_483_PATH} $${Number(amountAtomicFor("form-483")) / 1e6} USDC${form483IsPublic() ? "" : " (unlisted until a real 483 body is cached)"}`);
     console.error(`${GMP_PATH} $${Number(amountAtomicFor("gmp")) / 1e6} USDC${gmpIsPublic() ? "" : " (unlisted until a real GMP observation body is cached)"}`);
     console.error(`${GMP_MD_PATH} $${Number(amountAtomicFor("gmp-md")) / 1e6} USDC${gmpMdIsPublic() ? "" : " (unlisted until a real MD observation body is cached)"}`);
