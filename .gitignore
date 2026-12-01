@@ -79,6 +79,12 @@ build/dot-oig-reports.*
 build/doj-oig-reports.*
 build/treasury-oig-reports.*
 build/ntsb-orders.*
+build/doi-oig-reports.*
+build/dol-oig-reports.*
+build/doe-oha-psh.*
+build/osc-disclosures.*
+build/jtsb-reports.*
+build/usda-oig-reports.*
 build/inkling-doors.*
 build/collects/
 build/stranger-settle-alert.*
@@ -151,6 +157,12 @@ data/dot-oig-reports/
 data/doj-oig-reports/
 data/treasury-oig-reports/
 data/ntsb-orders/
+data/doi-oig-reports/
+data/dol-oig-reports/
+data/doe-oha-psh/
+data/osc-disclosures/
+data/jtsb-reports/
+data/usda-oig-reports/
 data/bsee-reports/
 data/oshrc-orders/
 data/epa-alj/
