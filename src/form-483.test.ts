@@ -195,6 +195,34 @@ async function main(): Promise<void> {
     else process.env.FORM_483_DIR = prevDir;
   }
 
+
+  const keepDir = mkdtempSync(join(tmpdir(), "form-483-keep-"));
+  const keepPrev = process.env.FORM_483_DIR;
+  const htmlPrev = process.env.FORM_483_HTML_DIR;
+  process.env.FORM_483_DIR = keepDir;
+  delete process.env.FORM_483_HTML_DIR;
+  const seed = await collectForm483({ htmlDir: fixtures, limit: 10, pauseMs: 0 });
+  writeFileSync(join(keepDir, "snapshot.json"), JSON.stringify(seed));
+  const before = seed.letters.length;
+  assert.ok(before >= 2, "seed bag for the 403 listing test");
+  const origFetch = globalThis.fetch;
+  globalThis.fetch = (async () =>
+    new Response("Page Not Found", { status: 403, headers: { "content-type": "text/html" } })) as typeof fetch;
+  try {
+    const kept = await collectForm483({ pauseMs: 0 });
+    assert.equal(kept.letters.length, before, "403 listing must not shrink the cached bag");
+    assert.ok(kept.letters.some((l) => l.mediaId === "193964" && isReal483Body(l.body)));
+    assert.ok(kept.letters.some((l) => l.mediaId === "193728" && isReal483Body(l.body)));
+    assert.equal(kept.letters.some((l) => l.mediaId === "194143"), false, "listing failure does not invent new bodies");
+    assert.match(String(kept.reason ?? ""), /kept cached/i);
+  } finally {
+    globalThis.fetch = origFetch;
+    if (keepPrev === undefined) delete process.env.FORM_483_DIR;
+    else process.env.FORM_483_DIR = keepPrev;
+    if (htmlPrev === undefined) delete process.env.FORM_483_HTML_DIR;
+    else process.env.FORM_483_HTML_DIR = htmlPrev;
+  }
+
   console.log("form-483 parser tests ok");
 }
 

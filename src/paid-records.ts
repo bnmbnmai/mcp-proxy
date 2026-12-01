@@ -103,6 +103,8 @@ export const EXTRACTED_BODY_SKUS = [
   "osc-disclosures",
   "jtsb-reports",
   "usda-oig-reports",
+  "nsia-reports",
+  "taic-reports",
 ] as const;
 
 export type ExtractedBodySku = (typeof EXTRACTED_BODY_SKUS)[number];
@@ -229,6 +231,8 @@ export const DOE_OHA_PSH_TYPE = "doe-oha-psh";
 export const OSC_DISCLOSURES_TYPE = "osc-disclosures";
 export const JTSB_REPORTS_TYPE = "jtsb-reports";
 export const USDA_OIG_REPORTS_TYPE = "usda-oig-reports";
+export const NSIA_REPORTS_TYPE = "nsia-reports";
+export const TAIC_REPORTS_TYPE = "taic-reports";
 export const CFPB_ORDER_TYPE = "cfpb-order";
 export const OFAC_ORDER_TYPE = "ofac-order";
 export const FRB_ORDER_TYPE = "frb-order";
@@ -329,6 +333,8 @@ export const DOE_OHA_PSH_SOURCE = "https://www.energy.gov/oha/listings/security-
 export const OSC_DISCLOSURES_SOURCE = "https://osc.gov/cases";
 export const JTSB_REPORTS_SOURCE = "https://jtsb.mlit.go.jp/airrep.html";
 export const USDA_OIG_REPORTS_SOURCE = "https://www.oig.usda.gov/reports/list/audit";
+export const NSIA_REPORTS_SOURCE = "https://www.nsia.no/Aviation/Published-reports";
+export const TAIC_REPORTS_SOURCE = "https://taic.org.nz/inquiries-recommendations?type=investigation&field_status%5B260%5D=260";
 export const CFPB_ORDER_SOURCE = "https://www.consumerfinance.gov/enforcement/actions/";
 export const OFAC_ORDER_SOURCE = "https://ofac.treasury.gov/civil-penalties-and-enforcement-information";
 export const FRB_ORDER_SOURCE = "https://www.federalreserve.gov/supervisionreg/enforcementactions.htm";
@@ -1445,6 +1451,20 @@ export function paidUsdaOigReportsBody<T extends CardPayload>(
   opts?: PaidBodyOpts,
 ): T & PaidBodyWindowEnvelope {
   return paidCardBody(payload, USDA_OIG_REPORTS_TYPE, USDA_OIG_REPORTS_SOURCE, opts);
+}
+
+export function paidNsiaReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, NSIA_REPORTS_TYPE, NSIA_REPORTS_SOURCE, opts);
+}
+
+export function paidTaicReportsBody<T extends CardPayload>(
+  payload: T,
+  opts?: PaidBodyOpts,
+): T & PaidBodyWindowEnvelope {
+  return paidCardBody(payload, TAIC_REPORTS_TYPE, TAIC_REPORTS_SOURCE, opts);
 }
 
 export function paidIcoMpnBody<T extends CardPayload>(payload: T, opts?: PaidBodyOpts): T & PaidBodyWindowEnvelope {

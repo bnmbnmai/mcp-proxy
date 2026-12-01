@@ -19,6 +19,8 @@ import { parseIndex as parseDoe } from "./collects/doe-oha-psh.js";
 import { parseIndex as parseOsc } from "./collects/osc-disclosures.js";
 import { parseIndex as parseJtsb } from "./collects/jtsb-reports.js";
 import { parseIndex as parseUsda } from "./collects/usda-oig-reports.js";
+import { parseIndex as parseNsia } from "./collects/nsia-reports.js";
+import { parseIndex as parseTaic } from "./collects/taic-reports.js";
 import { isDojReportPath } from "./doj-oig-reports.js";
 import { collectTreasuryOigReports, isTreasuryNon508Placeholder, TREASURY_PLACEHOLDER_BYTES } from "./treasury-oig-reports.js";
 import type { Listing } from "./collects/collect-kit.js";
@@ -61,6 +63,8 @@ async function main(): Promise<void> {
   assertParse("osc-disclosures", "index.html", parseOsc);
   assertParse("jtsb-reports", "index.html", parseJtsb);
   assertParse("usda-oig-reports", "index.html", parseUsda);
+  assertParse("nsia-reports", "index.html", parseNsia);
+  assertParse("taic-reports", "index.html", parseTaic);
 
   const doj = parseDoj(fixture("doj-oig-reports", "index.html"));
   assert.ok(doj.every((row) => isDojReportPath(row.pageUrl)), "DOJ rows stay on /reports/<slug>");

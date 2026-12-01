@@ -85,6 +85,9 @@ build/doe-oha-psh.*
 build/osc-disclosures.*
 build/jtsb-reports.*
 build/usda-oig-reports.*
+build/nsia-reports.*
+build/taic-reports.*
+build/official-index-door.test.*
 build/inkling-doors.*
 build/collects/
 build/stranger-settle-alert.*
@@ -163,6 +166,8 @@ data/doe-oha-psh/
 data/osc-disclosures/
 data/jtsb-reports/
 data/usda-oig-reports/
+data/nsia-reports/
+data/taic-reports/
 data/bsee-reports/
 data/oshrc-orders/
 data/epa-alj/
